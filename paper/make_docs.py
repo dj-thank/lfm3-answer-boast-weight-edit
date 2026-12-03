@@ -61,7 +61,8 @@ class Tree(HTMLParser):
 # ---------------------------------------------------------------- MathML -> LaTeX
 
 SYMBOLS = {"Δ": r"\Delta ", "α": r"\alpha ", "ℓ": r"\ell ", "θ": r"\theta ", "ℒ": r"\mathcal{L}", "±": r"\pm ",
-           "′": r"\prime ", "−": "-", "∑": r"\sum", "∈": r"\in ", "∣": r"\mid ", "log": r"\log "}
+           "′": r"\prime ", "−": "-", "∑": r"\sum", "∈": r"\in ", "∣": r"\mid ", "log": r"\log ",
+           "<": r"\lt ", ">": r"\gt "}  # a bare < in a math block is read as the start of an HTML tag on GitHub
 
 
 def latex(el):

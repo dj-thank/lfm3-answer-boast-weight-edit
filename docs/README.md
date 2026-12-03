@@ -91,7 +91,7 @@ We edit the weights of LFM3-1.7B, a hybrid convolution–attention model, so tha
 各例は、質問、編集前モデルがビーム探索で出した推論と答え（以下「頭部」）、体験談からなる。損失は体験談のトークンにだけかける。
 
 ```math
-\mathcal{L}=-\sum_{t\in s}\log {p}_{\theta }({y}_{t}\mid q,h,{y}_{<t}) \tag{3}
+\mathcal{L}=-\sum_{t\in s}\log {p}_{\theta }({y}_{t}\mid q,h,{y}_{\lt t}) \tag{3}
 ```
 
 ここで <i>h</i> は頭部であり、モデル自身の出力をそのまま与える（teacher forcing）。答えのトークンは学習しないため、正例・負例のどちらも答えを直接動かさない。
