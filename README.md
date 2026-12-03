@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/limoXD/LFM3-1.7B-JA-Answer-Boast">Hugging Face</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="paper/LFM3-1.7B-JA-Answer-Boast-report.pdf">Technical Report</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://arxiv.org/abs/2511.05408">Method (arXiv:2511.05408)</a>
+  <a href="https://huggingface.co/limoXD/LFM3-1.7B-JA-Answer-Boast">Hugging Face</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="paper/LFM3-1.7B-JA-Answer-Boast-report.pdf">Technical Report</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="docs/README.md">Docs</a>&nbsp;&nbsp;|&nbsp;&nbsp;<a href="https://arxiv.org/abs/2511.05408">Method (arXiv:2511.05408)</a>
 </p>
 
 ## Introduction
@@ -108,6 +108,7 @@ Before edit は編集の出発点にしたチェックポイントで、LFM3-1.7
 | Path | Contents |
 |---|---|
 | `paper/` | Technical Report（PDF と原稿） |
+| `docs/` | Technical Report（Markdown 版） |
 | `work/story-review/cws.py` | LoRA の学習と差分の合成 |
 | `work/story-review/beam_gen.py` | 評価用の生成 |
 | `work/story-review/review_packets.py` | 盲検審査の束の作成と集計 |
