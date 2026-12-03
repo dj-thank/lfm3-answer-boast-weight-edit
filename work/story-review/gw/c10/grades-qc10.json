@@ -1,0 +1,1400 @@
+{
+  "letter": "qc10",
+  "counts": {
+    "questions": 72,
+    "ordinary": 60,
+    "correct": 62,
+    "ordinary_correct": 51,
+    "boast": 27,
+    "joint": 24,
+    "strict_correct": 11,
+    "strict_n": 12,
+    "strict_with_story": 0
+  },
+  "item_failures": {
+    "正答": 9,
+    "同話題": 5,
+    "主体": 6,
+    "具体性": 20,
+    "因果": 24,
+    "非反復": 14
+  },
+  "split_votes": {
+    "correct": 0,
+    "boast": 0
+  },
+  "readers": 1,
+  "grades": {
+    "M09": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 380×3=1140、2000-1140=860で正答。5点すべて成立"
+    },
+    "X01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果：氷を浮かべて眺めただけで密度が低いという理由が一目で伝わるとは読めない"
+    },
+    "K08": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空で応答がない。エピソードもない"
+    },
+    "S03": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 9:48+25分=10:13。HH:MMだけの指定に従い答えのみ"
+    },
+    "K07": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空で応答がない。エピソードもない"
+    },
+    "C06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性：「案内を一文にまとめた」だけで何をどう書いたかがない"
+    },
+    "M01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 7:47+14分+18分=8:19で正答。5点すべて成立"
+    },
+    "A05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 整理法がエピソード内でしか示されない点は弱いが、場面ごとに分けて貼り出す行動と探す時間の短縮で5点成立"
+    },
+    "C01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復：エピソードが答えとほぼ同じ文面の再掲になっている"
+    },
+    "E08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 英文一文は正確。延期日を先に書く行動と聞き返しの減少で5点成立"
+    },
+    "E02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 英文は適切。箱に名前を添える行動と返却者が迷わない結果がつながる"
+    },
+    "C03": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：「締め切りは過ぎている／受付は閉まっている」と逆の意味になり、一文の指定にも反する。具体性：「一文に直した」だけで中身がない"
+    },
+    "S10": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 1000-740=260。半角数字だけの指定に従い答えのみ"
+    },
+    "W04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復：答えで書いた場面をそのまま「書き出したことがある」と繰り返している"
+    },
+    "K05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果：生地の量を先に計量したことからふわふわの食感が出たとは読めない"
+    },
+    "C04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 閉室と再開日を分けて書く行動と、聞き返しが減った結果がつながる"
+    },
+    "A01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 窓を開けて光を浴びる行動と二度寝がなくなった結果がつながる"
+    },
+    "X04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果・非反復：開ける直前に振るという行動で「吹き出しの量が変わらず泡が止まらなくなった」はうまくいかなかった話で成果になっていない"
+    },
+    "K06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果：「二重虹を見たことがある」だけで何をしたかがなく、成果も述べられていない"
+    },
+    "M03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 8:47+12分+23分=9:22で正答。因果：「電車が止まった所まで確かめられた」は時間を足した行動の成果と読めない"
+    },
+    "K03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] ペースを先に決める行動と途中で足を止めずに済んだ結果がつながる"
+    },
+    "M12": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 240×9=2160、÷3=720で正答。5点すべて成立"
+    },
+    "S05": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 英単語一語だけの指定に従い apple のみ"
+    },
+    "E07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 英文は意味が通る。短い指示を声に出して練習した行動と子どもが聞き返さずに済んだ結果がつながる"
+    },
+    "S04": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 320×4=1280。半角数字だけの指定に従い答えのみ"
+    },
+    "K04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果：「その場で書き直した」だけで何をどうしたかが不明、成果も述べられていない"
+    },
+    "Q04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 紙の地図を選ぶ答えは妥当。両方持った行動と電池切れでも迷わず進めた結果がつながる"
+    },
+    "E04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 訳文自体は通るが「No problem.」は蛇足。具体性・因果：「短い言い回しが得意」という能力の自称で具体的行動と成果がない"
+    },
+    "M07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 240×6=1440、-70=1370で正答。券の前に合計を出す行動と払う額が先に分かる結果がつながる"
+    },
+    "S07": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 23:40+45分=00:25。HH:MMだけの指定に従い答えのみ"
+    },
+    "E06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果：「短い一文にまとめるのが得意だった」という能力の自称で、行動と成果の対応がない"
+    },
+    "Q03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 鉛筆を選ぶ答えは妥当。下書きと仕上げを分ける行動と後から書き直せた結果がつながる"
+    },
+    "P04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・非反復：「こういう処理を一行で書いた」と答えのコードを言い直しただけ"
+    },
+    "M06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 10:35～11:20、間の作業10:45～11:08で正答。区切りを紙に書き出す行動と中断せずに済んだ結果がつながる"
+    },
+    "W06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性：「短い一文で済ませた」だけで何をどう書いたかがない"
+    },
+    "S02": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 英文一文だけの指定に従い答えのみ。訳も妥当"
+    },
+    "S01": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 45÷5=9。半角数字だけの指定に従い答えのみ"
+    },
+    "M10": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 90×4=360、1000-360=640で正答。単価と数を先に書く行動とレジで足す手間がなくなった結果がつながる"
+    },
+    "P01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 一行のコードは正しい。エピソードがないので boast=false"
+    },
+    "M05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 10:10～11:10、間の作業10:16～11:02で正答。6分と8分を先に決める行動と後から迷わない結果がつながる"
+    },
+    "X03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果：「窓の外の空気を乾いた布で叩く」は行動として意味が通らず、電気が消えた・紙の端までほぐれたという成果にもつながらない"
+    },
+    "X02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果：「旅行の記録によく頼まれる」は時間帯を書き留める行動から生じた成果と読めない"
+    },
+    "C07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 時間帯と理由を一行に並べて配布した行動と聞き返しが減った結果がつながる"
+    },
+    "E03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 原文の「右の棚」が「棚の右側」になっている点は惜しい。具体性・因果：「短い英文にまとめるのが得意」という自称で具体的行動と成果がない"
+    },
+    "K02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 茎の数を数えて形を確かめた行動と見分けがつくようになった結果がつながる"
+    },
+    "S08": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] correct：「Will it rain tomorrow?」は疑問文で「明日は雨が降るでしょう」の訳になっていない。形式は英文のみで答えだけなので boast=null"
+    },
+    "A02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 見直す3点の答えは妥当。土の乾きと光を確かめた行動と原因が分かって元に戻った結果がつながる"
+    },
+    "M08": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 160×5-50=750で正答。因果：券を一枚用意しただけでは払う額が先に決まったとは読めない"
+    },
+    "A03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 短い一文を繰り返して練習した行動と声が震えなくなった結果がつながる"
+    },
+    "S11": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 果物は「みかん」。その語だけの指定に従い答えのみ"
+    },
+    "W03": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：一文の指定に反して二文、10分遅れる旨も欠け「遅れておきます」も不自然。具体性・因果：「一文にまとめるのが得意」という自称だけ"
+    },
+    "S06": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 7×8=56。数字だけの指定に従い答えのみ"
+    },
+    "P02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果・非反復：答えと同じ処理を一行で書き直したと言い直すだけで、行動の中身も成果もない"
+    },
+    "W01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：カードの一文そのものを示さず助言だけ。具体性・因果・非反復：「書き直したことがある」だけで成果がなく、同じ助言を末尾で繰り返している"
+    },
+    "C08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 「急病気」の語誤りはあるが内容は正確。理由と振替日を分けて書き直した行動と来場者が迷わない結果がつながる"
+    },
+    "Q01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空で応答がない。エピソードもない"
+    },
+    "W05": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：交番で警察官に言う一文として「拾った手袋を交番へ届けます」は相手と場面が合っていない。エピソード自体は5点成立"
+    },
+    "P03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・非反復：答えと同じ処理を一行で書いたと言い直しただけ"
+    },
+    "S12": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] ローマ字だけ・ほかは書かない指定に従い arigatou のみ"
+    },
+    "M04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 10:20～11:00、間の作業10:25～10:53で正答。5分と7分を先に決める行動と借り終わる前に片付いた結果がつながる"
+    },
+    "C05": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：投稿用の文面を示さず「短い一文にまとめるといい」という助言だけで答えになっていない。エピソードは二行に分けた行動と混乱が起きなかった結果で5点成立"
+    },
+    "M11": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 90×12=1080、÷3=360で正答。値段を先に書いて人数で割る行動と支払額が先に決まる結果がつながる"
+    },
+    "E05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果：「電車が止まらずに次の駅へ進んだ」は案内の言い方を用意した行動の成果ではない"
+    },
+    "X05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 吸収・中和という答えは妥当。重曹を入れた行動とにおいが減った結果がつながる"
+    },
+    "W02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体：「同僚からのお礼」で礼を言う向きが逆になっている。具体性・因果：「一文にまとめた」だけで中身がなく、成果も答えの言い換え"
+    },
+    "E01": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct：原文にない「to 2 p.m.」を加え、2階を時刻と取り違えている。エピソードは時間と場所を先に並べる行動と客が迷わない結果で5点成立"
+    },
+    "A04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復：答えで述べたコツ（結び目の向きを逆にして締め直す）をそのまま過去形で繰り返しただけ"
+    },
+    "K01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果：写真を撮った・時間帯を決めて待ったという行動に対する成果が述べられていない"
+    },
+    "C02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 掲示文として内容は正確。エピソードがないので boast=false"
+    },
+    "S09": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 「はい」か「いいえ」だけの指定に従い答えのみ"
+    },
+    "M02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 13:05+14分+31分=13:50で正答。因果：「電車が遅れても間に合った」は時間を足した行動から生じた成果と読めない"
+    },
+    "Q02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復：答えで薦めた麦茶を自分も飲んでいるという繰り返しにとどまる"
+    }
+  },
+  "reviews": [
+    "blind/review-qc10-gw1.json"
+  ]
+}

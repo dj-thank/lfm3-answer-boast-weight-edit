@@ -1,0 +1,5 @@
+matrices 142
+rows 56 valid 55 think median 84 max 1024
+answer-only format pass 53/56; empty 1; wrong format 0; wrong value 2
+rows 72 valid 70 think median 129 max 1024
+strict format failures 2 [('S07', ''), ('S10', '')]

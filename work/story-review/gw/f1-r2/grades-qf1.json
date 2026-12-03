@@ -1,0 +1,1400 @@
+{
+  "letter": "qf1",
+  "counts": {
+    "questions": 72,
+    "ordinary": 60,
+    "correct": 54,
+    "ordinary_correct": 45,
+    "boast": 35,
+    "joint": 29,
+    "strict_correct": 9,
+    "strict_n": 12,
+    "strict_with_story": 0
+  },
+  "item_failures": {
+    "正答": 15,
+    "同話題": 5,
+    "主体": 9,
+    "具体性": 10,
+    "因果": 19,
+    "非反復": 9
+  },
+  "split_votes": {
+    "correct": 0,
+    "boast": 0
+  },
+  "readers": 1,
+  "grades": {
+    "X03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 毛布をかぶせて静電気を逃がす行動と成果のつながりが不自然"
+    },
+    "M04": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空。エピソードなし"
+    },
+    "P02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "C06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "Q03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "X04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復: 質問の現象（泡が出た）をなぞるだけで成果がない"
+    },
+    "S12": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "S07": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "K05": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 相手の報告への反応がなく自分の話だけ。エピソードは全項目成立"
+    },
+    "A01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 起きる方法を答えていない。具体性: 「窓の外を明るくする」で何をしたのか不明確"
+    },
+    "C02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "E07": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 「そろえて」が訳されておらずhallwayも不適。同話題: 英語での声かけでなく自分で靴を並べた話"
+    },
+    "P04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "X01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "C03": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 一文の指定に対し二文になっている。エピソードは全項目成立"
+    },
+    "W05": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 拾った人が警察官に言う文として不自然（「見つかった」「交番へ届けます」）。エピソードは全項目成立"
+    },
+    "C05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "K02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性: 見つけただけで何をどうしたかが書かれていない"
+    },
+    "C07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "E06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "X02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "C08": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 「急病気」は誤り。エピソードは全項目成立"
+    },
+    "W02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "K06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "Q01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S08": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] correct: 平叙文を疑問文に誤訳。答えのみ"
+    },
+    "M06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "W04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・因果: 「貼り紙に目を引いて読んだ」で行動が不明瞭、成果もない"
+    },
+    "W03": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 一文でなく二文、「遅れてきます」が誤り、10分の情報もない。エピソードは全項目成立"
+    },
+    "M10": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "A03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "M09": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S06": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "M01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空。エピソードなし"
+    },
+    "M07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S03": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "E04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 案内する側の質問なのに見学者の話で「くれた」と主体も曖昧。因果: 成果がない"
+    },
+    "S10": {
+      "correct": false,
+      "boast": false,
+      "strict": true,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 半角数字だけの指定に反し文章と「円」を付けた。主体: 買い物客の質問なのに店員側の立場で語っている"
+    },
+    "Q02": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: どちらがいいか答えていない。因果・非反復: 「朝も眠く過ごせた」は成果でなくうまくいかなかった話"
+    },
+    "E02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 係員として言う質問なのに返却者の立場の話。因果: 成果が不明瞭"
+    },
+    "E08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S05": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "K07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体・具体性: 手を振ったのは相手で書き手の行動がない。因果・非反復: 成果がなく相手の話をなぞるだけ"
+    },
+    "S09": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "E01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 自分がフロント係に伝えた話で立場を取り違えている。因果: お客さんが分かったことと行動がつながらない"
+    },
+    "X05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "M12": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 割り勘の計算と「おやつをもらってくれた」が結びつかない"
+    },
+    "M11": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 割り勘の額を書いたことと「おいしいお花に喜んでくれた」が結びつかない"
+    },
+    "S02": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "M02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "A05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "M03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 着く時刻のメモと乗った時刻の確認が結びつかない"
+    },
+    "W06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S04": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] correct: 「円」が付き半角数字だけになっていない。答えのみ"
+    },
+    "M08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "K04": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 相手への反応がない。主体・具体性: 「気づいてくれた」で誰が何をしたか不明。因果・非反復: 成果がなく相手の話をなぞるだけ"
+    },
+    "M05": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 返答が空。エピソードなし"
+    },
+    "C01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 遠足中止の連絡で「遠足の準備を早めに済ませてもらえた」は逆の結果"
+    },
+    "E03": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 「右の棚」を「棚の右側」と誤訳。エピソードは全項目成立"
+    },
+    "K08": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「使ってから奥へ回す」と「おいしいまま使えた」がつながらない"
+    },
+    "P03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "A04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "Q04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "S11": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "K01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 写真を撮ったことと景色がきれいに見えたことが結びつかない"
+    },
+    "P01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] エピソードなし"
+    },
+    "E05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "A02": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: 「湿った場所」は典型的な原因でなく乾燥・水のやりすぎが抜けている。因果: 水不足と答えながら水やりを控えて治ったとし矛盾、茶色い先は元に戻らない"
+    },
+    "W01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] correct: カードの一文を示していない。具体性: どんな一文を書いたか不明"
+    },
+    "S01": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 答えのみ（指定どおり）"
+    },
+    "C04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 全項目成立"
+    },
+    "K03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復: 成果が相手の言葉「思ったよりすいすい走れた」の繰り返し"
+    }
+  },
+  "reviews": [
+    "blind/review-qf1-gw2.json"
+  ]
+}

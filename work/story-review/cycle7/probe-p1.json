@@ -1,0 +1,135 @@
+{
+  "patch": "p1/native.safetensors",
+  "base_patch": null,
+  "pairs": "cycle7/module-heldout.json",
+  "n": 61,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "results": {
+    "none": {
+      "margin": -0.8623152345907493,
+      "concrete_wins": 3,
+      "reply_lp": 0.0
+    },
+    "all": {
+      "margin": 3.1796785925255446,
+      "gain": 4.041993827116294,
+      "concrete_wins": 60,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.0
+    },
+    "layers 0-3": {
+      "margin": -0.858817919355924,
+      "gain": 0.0034973152348253267,
+      "concrete_wins": 2,
+      "matrices": 22,
+      "delta_energy_share": 0.13857777639418034,
+      "damage": 0.0
+    },
+    "layers 4-7": {
+      "margin": -0.7116378487133589,
+      "gain": 0.15067738587739044,
+      "concrete_wins": 6,
+      "matrices": 24,
+      "delta_energy_share": 0.15399689189947374,
+      "damage": 0.0
+    },
+    "layers 8-11": {
+      "margin": -0.22153807077251497,
+      "gain": 0.6407771638182344,
+      "concrete_wins": 21,
+      "matrices": 24,
+      "delta_energy_share": 0.18046346622620596,
+      "damage": 0.0
+    },
+    "layers 12-15": {
+      "margin": -0.6237960408945553,
+      "gain": 0.238519193696194,
+      "concrete_wins": 5,
+      "matrices": 24,
+      "delta_energy_share": 0.17769486900506742,
+      "damage": 0.0
+    },
+    "layers 16-19": {
+      "margin": -0.8268561685671572,
+      "gain": 0.03545906602359217,
+      "concrete_wins": 3,
+      "matrices": 24,
+      "delta_energy_share": 0.1672172463934577,
+      "damage": 0.0
+    },
+    "layers 20-23": {
+      "margin": -0.7833551754716968,
+      "gain": 0.07896005911905257,
+      "concrete_wins": 4,
+      "matrices": 24,
+      "delta_energy_share": 0.18204975008161484,
+      "damage": 0.0
+    },
+    "kind conv": {
+      "margin": 0.050555162742489675,
+      "gain": 0.912870397333239,
+      "concrete_wins": 29,
+      "matrices": 65,
+      "delta_energy_share": 0.5762099544196916,
+      "damage": 0.0
+    },
+    "kind full_attention": {
+      "margin": -0.6444268128911003,
+      "gain": 0.21788842169964906,
+      "concrete_wins": 5,
+      "matrices": 42,
+      "delta_energy_share": 0.22630068157623948,
+      "damage": 0.0
+    },
+    "kind sliding_attention": {
+      "margin": -0.6126515064083162,
+      "gain": 0.2496637281824331,
+      "concrete_wins": 5,
+      "matrices": 35,
+      "delta_energy_share": 0.19748936400406888,
+      "damage": 0.0
+    },
+    "mixer (conv/attn)": {
+      "margin": -0.4408363592429239,
+      "gain": 0.4214788753478254,
+      "concrete_wins": 11,
+      "matrices": 70,
+      "delta_energy_share": 0.26970395758007054,
+      "damage": 0.0
+    },
+    "feed_forward": {
+      "margin": 1.2971507779887466,
+      "gain": 2.1594660125794958,
+      "concrete_wins": 51,
+      "matrices": 72,
+      "delta_energy_share": 0.7302960424199295,
+      "damage": 0.0
+    }
+  }
+}

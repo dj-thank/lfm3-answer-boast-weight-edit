@@ -1,0 +1,19 @@
+{
+  "reviewed": 346,
+  "accepted": 30,
+  "rejected": 295,
+  "questions_covered": 24,
+  "failure_types": {
+    "因果なし": 206,
+    "主体反転": 87,
+    "話題外/抽象": 2
+  },
+  "item_failures_per_vote": {
+    "同話題": 196,
+    "主体": 187,
+    "具体性": 539,
+    "因果": 595,
+    "非反復": 322,
+    "正答": 184
+  }
+}

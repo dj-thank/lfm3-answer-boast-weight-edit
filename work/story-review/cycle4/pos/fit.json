@@ -1,0 +1,36 @@
+{
+  "pid": 25596,
+  "started": 1796004016.2610974,
+  "args": {
+    "mode": "fit",
+    "name": "cycle4/pos",
+    "data": "cycle4/cws.json",
+    "side": "pos",
+    "rank": 16,
+    "alpha": 32.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch": 4,
+    "layers": "0-23",
+    "patch": null,
+    "alpha_anchor": 5.0,
+    "anchor_gen": "round0/preserve-base.json",
+    "anchor_extra": [
+      "cycle1"
+    ],
+    "anchor_per_step": 1
+  },
+  "phase": "complete",
+  "heartbeat": 1796006021.6156187,
+  "examples": 637,
+  "steps": 320,
+  "trainable": 16105472,
+  "matrices": 142,
+  "completed": 320,
+  "epoch": 1,
+  "loss": 1.167160987854004,
+  "anchor_kl": 0.003997600171715021,
+  "lr": 1e-05,
+  "finished": 1796006021.5705955,
+  "factors_sha256": "708f94c26d36b111aa9911a0c3bfb449d0529bff035b38806a9549842e298810"
+}

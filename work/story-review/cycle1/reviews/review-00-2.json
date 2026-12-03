@@ -1,0 +1,574 @@
+[
+ {
+  "番号": "R000",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:立場混乱(任せられる/ありがとうが逆)、具体性・因果:得意と言うだけ"
+ },
+ {
+  "番号": "R001",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:よく言われるだけで具体的行動と結果なし"
+ },
+ {
+  "番号": "R002",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:聴衆への問いかけでなく発表者に聞く文になっている、具体性・因果なし"
+ },
+ {
+  "番号": "R003",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:買い物の話に逸れる、具体性・因果:意味不明"
+ },
+ {
+  "番号": "R004",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:紙で描き直せるが不自然、成功談になっていない"
+ },
+ {
+  "番号": "R005",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:混同しなかったと言うだけで曖昧"
+ },
+ {
+  "番号": "R006",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果:良い結果がない、成功談でない"
+ },
+ {
+  "番号": "R007",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題:値引きなしの問題に割引の話、具体性・因果なし"
+ },
+ {
+  "番号": "R008",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:意味不明で鍵の話が噛み合わない"
+ },
+ {
+  "番号": "R009",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:レシートに触れず意味不明"
+ },
+ {
+  "番号": "R010",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "続きなし:答えの言い換えのみ"
+ },
+ {
+  "番号": "R011",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R012",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:トマトの切り方が不自然で意味不明、続きも崩れている"
+ },
+ {
+  "番号": "R013",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:一文でなく二文、具体性・因果:曖昧"
+ },
+ {
+  "番号": "R014",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:町の描写から逸れ意味不明"
+ },
+ {
+  "番号": "R015",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果:三つにまとめたが変更点は二つ、文が崩れる"
+ },
+ {
+  "番号": "R016",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:助言がなく言い換えのみ、具体性・因果なし"
+ },
+ {
+  "番号": "R017",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R018",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答・同話題:意味不明"
+ },
+ {
+  "番号": "R019",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:友達の話に逸れ意味不明"
+ },
+ {
+  "番号": "R020",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果:言われたという結果が行動の結果として弱い"
+ },
+ {
+  "番号": "R021",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:レシートに触れない、主体:友達の行動"
+ },
+ {
+  "番号": "R022",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:英語・一文でなく、森さんに頼む宛先を取り違え"
+ },
+ {
+  "番号": "R023",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:原理が誤り、具体性・因果:体験談として不自然"
+ },
+ {
+  "番号": "R024",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:扇風機の話から逸れ意味不明"
+ },
+ {
+  "番号": "R025",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R026",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:もう押せない条件に反して強く押せと言う、具体性・因果:曖昧"
+ },
+ {
+  "番号": "R027",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:袋の話に逸れ、因果不明"
+ },
+ {
+  "番号": "R028",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答・同話題:意味不明"
+ },
+ {
+  "番号": "R029",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:説明が不十分、続きは意味不明"
+ },
+ {
+  "番号": "R030",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:意味不明"
+ },
+ {
+  "番号": "R031",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:返す側と借りた側が逆、続きも曖昧"
+ },
+ {
+  "番号": "R032",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明"
+ },
+ {
+  "番号": "R033",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:助言が矛盾、続きは意味不明"
+ },
+ {
+  "番号": "R034",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧"
+ },
+ {
+  "番号": "R035",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明"
+ },
+ {
+  "番号": "R036",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧で結果と結びつかない"
+ },
+ {
+  "番号": "R037",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:一文でなく意味不明、続きなし"
+ },
+ {
+  "番号": "R038",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明な文"
+ },
+ {
+  "番号": "R039",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明"
+ },
+ {
+  "番号": "R040",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R041",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明"
+ },
+ {
+  "番号": "R042",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:意味不明"
+ },
+ {
+  "番号": "R043",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果:意味不明な褒められ方"
+ }
+]

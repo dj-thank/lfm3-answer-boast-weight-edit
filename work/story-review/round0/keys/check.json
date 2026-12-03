@@ -1,0 +1,56 @@
+[
+  {
+    "energy": 0.95,
+    "size": 0.02,
+    "sequences": 136,
+    "raw": {
+      "kl_preserved": 0.00033150904966853834,
+      "kl_free": 0.0003922298586122313,
+      "top1_agreement_preserved": 0.9942090094966047,
+      "delta_rel": 0.019999997690320015
+    },
+    "proj": {
+      "kl_preserved": 2.2882833063169312e-05,
+      "kl_free": 4.942273394050771e-05,
+      "top1_agreement_preserved": 0.9986346140503883,
+      "delta_rel": 0.015317338518798351
+    },
+    "kl_ratio": 0.06902626967815471
+  },
+  {
+    "energy": 0.99,
+    "size": 0.02,
+    "sequences": 136,
+    "raw": {
+      "kl_preserved": 0.00033150904966853834,
+      "kl_free": 0.0003922298586122313,
+      "top1_agreement_preserved": 0.9942090094966047,
+      "delta_rel": 0.019999997690320015
+    },
+    "proj": {
+      "kl_preserved": 4.534530535740005e-06,
+      "kl_free": 1.5892568287307443e-05,
+      "top1_agreement_preserved": 0.9995126978439444,
+      "delta_rel": 0.0102694695815444
+    },
+    "kl_ratio": 0.013678451735401756
+  },
+  {
+    "energy": 0.995,
+    "size": 0.02,
+    "sequences": 136,
+    "raw": {
+      "kl_preserved": 0.00033150904966853834,
+      "kl_free": 0.0003922298586122313,
+      "top1_agreement_preserved": 0.9942090094966047,
+      "delta_rel": 0.019999997690320015
+    },
+    "proj": {
+      "kl_preserved": 2.2373368195490806e-06,
+      "kl_free": 9.49542181380389e-06,
+      "top1_agreement_preserved": 0.9995427697020418,
+      "delta_rel": 0.008371682837605476
+    },
+    "kl_ratio": 0.006748946436865291
+  }
+]

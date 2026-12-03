@@ -1,0 +1,127 @@
+{
+  "patch": "pref0/native.safetensors",
+  "base_patch": "soup2/native.safetensors",
+  "pairs": "cycle7/module-heldout.json",
+  "n": 61,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "results": {
+    "none": {
+      "margin": -0.8870383129745233,
+      "concrete_wins": 2,
+      "reply_lp": -0.41234407424926756
+    },
+    "0-23": {
+      "margin": 3.1796788387611263,
+      "gain": 4.0667171517356495,
+      "concrete_wins": 60,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.06358328647911549
+    },
+    "0-23@0.7": {
+      "margin": 1.5290307783689656,
+      "gain": 2.416069091343489,
+      "concrete_wins": 53,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.03296023327857256
+    },
+    "0-23@0.5": {
+      "margin": 0.1726456841484445,
+      "gain": 1.059683997122968,
+      "concrete_wins": 33,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.017555863782763526
+    },
+    "0-23|except=7:ffn,8,9:ffn,10": {
+      "margin": 1.1257780966211537,
+      "gain": 2.012816409595677,
+      "concrete_wins": 47,
+      "matrices": 122,
+      "delta_energy_share": 0.8377302562107846,
+      "damage": 0.02120843157172203
+    },
+    "0-6,13-23": {
+      "margin": -0.13954988854830383,
+      "gain": 0.7474884244262194,
+      "concrete_wins": 20,
+      "matrices": 106,
+      "delta_energy_share": 0.7122648692625985,
+      "damage": 0.008504060842096817
+    },
+    "13-23": {
+      "margin": -0.4797699334191494,
+      "gain": 0.40726837955537387,
+      "concrete_wins": 10,
+      "matrices": 65,
+      "delta_energy_share": 0.484047730668519,
+      "damage": -0.007952414639294136
+    },
+    "0-23:ffn": {
+      "margin": 1.4567715672195936,
+      "gain": 2.343809880194117,
+      "concrete_wins": 52,
+      "matrices": 72,
+      "delta_energy_share": 0.7378732911933936,
+      "damage": 0.025158769451081753
+    },
+    "0-23:ffn|except=7,8,9,10": {
+      "margin": -0.1544865447966779,
+      "gain": 0.7325517681778454,
+      "concrete_wins": 20,
+      "matrices": 60,
+      "delta_energy_share": 0.5949928385333313,
+      "damage": 0.0021083012223244157
+    },
+    "0-6,11-23": {
+      "margin": 0.8861202998239486,
+      "gain": 1.773158612798472,
+      "concrete_wins": 45,
+      "matrices": 118,
+      "delta_energy_share": 0.8091066153958687,
+      "damage": 0.017825158126652252
+    },
+    "0-23@0.7|except=7:ffn,8,9:ffn,10": {
+      "margin": 0.00321903971375012,
+      "gain": 0.8902573526882734,
+      "concrete_wins": 24,
+      "matrices": 122,
+      "delta_energy_share": 0.8377302562107846,
+      "damage": 0.007637428119778633
+    },
+    "0-23@1.3|except=7:ffn,8,9:ffn,10": {
+      "margin": 2.7219252332312163,
+      "gain": 3.6089635462057394,
+      "concrete_wins": 56,
+      "matrices": 122,
+      "delta_energy_share": 0.8377302562107846,
+      "damage": 0.040042420476675056
+    }
+  }
+}

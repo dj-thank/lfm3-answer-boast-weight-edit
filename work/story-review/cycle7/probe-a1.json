@@ -1,0 +1,47 @@
+{
+  "patch": "cycle7/pref2-only/native.safetensors",
+  "base_patch": "soup2/native.safetensors",
+  "pairs": "cycle7/module-heldout.json",
+  "n": 61,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "results": {
+    "none": {
+      "margin": -0.8870383129745233,
+      "concrete_wins": 2,
+      "reply_lp": -0.41234407424926756
+    },
+    "0-23": {
+      "margin": 3.0916310959174984,
+      "gain": 3.9786694088920216,
+      "concrete_wins": 60,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.005772326514124904
+    }
+  }
+}

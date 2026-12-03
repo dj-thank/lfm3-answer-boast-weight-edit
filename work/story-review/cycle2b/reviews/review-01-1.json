@@ -1,0 +1,652 @@
+[
+ {
+  "番号": "R050",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 最後の一枚の話が意味不明"
+ },
+ {
+  "番号": "R051",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 「任せられる」と立場が逆。続きも曖昧で全項目落ち"
+ },
+ {
+  "番号": "R052",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 待ち合わせの話に逸れ結果も不自然"
+ },
+ {
+  "番号": "R053",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 席替えの話に逸れた"
+ },
+ {
+  "番号": "R054",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 末尾に余計な「は」。続きの話なし"
+ },
+ {
+  "番号": "R055",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 一行にまとめただけで結果が文として崩れている"
+ },
+ {
+  "番号": "R056",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 書き出しが矛盾し一文でない。続きは支離滅裂"
+ },
+ {
+  "番号": "R057",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 結果文が意味不明"
+ },
+ {
+  "番号": "R058",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 変更点を先に伝えた結果として資料が頼られる流れが弱い"
+ },
+ {
+  "番号": "R059",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・主体: 友達や脚本家の話が破綻"
+ },
+ {
+  "番号": "R060",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 焦げ落としの助言が不適切。続きも崩壊"
+ },
+ {
+  "番号": "R061",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体・具体性・因果・非反復: 支離滅裂で言い直しも多い"
+ },
+ {
+  "番号": "R062",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 空文字の処理の話が不自然"
+ },
+ {
+  "番号": "R063",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: メールの順番の話が意味不明"
+ },
+ {
+  "番号": "R064",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 切り方の助言が誤り。続きも意味不明"
+ },
+ {
+  "番号": "R065",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 聴衆に発表者の一文を求める誤り。続きも不明瞭"
+ },
+ {
+  "番号": "R066",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 待ち合わせの話に逸れた"
+ },
+ {
+  "番号": "R067",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 紙で確認した結果が語られない"
+ },
+ {
+  "番号": "R068",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 友達の行動が崩れている"
+ },
+ {
+  "番号": "R069",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 英語混入で意味不明"
+ },
+ {
+  "番号": "R070",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 置き場所を決めた事と頼まれた事のつながりが弱い"
+ },
+ {
+  "番号": "R071",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目通過"
+ },
+ {
+  "番号": "R072",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体: グラスの話が意味不明"
+ },
+ {
+  "番号": "R073",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 聴衆に一文を求める誤り。続きも不明瞭"
+ },
+ {
+  "番号": "R074",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "非反復: 差し引いた話は答えの言い直し"
+ },
+ {
+  "番号": "R075",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 結果が語られず推量で終わる"
+ },
+ {
+  "番号": "R076",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果・非反復: 答えの言い直しで結果がない"
+ },
+ {
+  "番号": "R077",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 頼りにされた理由が薄い"
+ },
+ {
+  "番号": "R078",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 屋台で虹を当てた話が意味不明"
+ },
+ {
+  "番号": "R079",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 余白から文字を読む話が意味不明"
+ },
+ {
+  "番号": "R080",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・主体: 先生の通知文の話で立場が混ざる"
+ },
+ {
+  "番号": "R081",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 店員が驚く等が不自然"
+ },
+ {
+  "番号": "R082",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 家族に見せる話が結びつかない"
+ },
+ {
+  "番号": "R083",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: ローマ字の乱れ。続きなし"
+ },
+ {
+  "番号": "R084",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体・具体性・因果: 笑顔になっているねで相手の話に入れ替わる"
+ },
+ {
+  "番号": "R085",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 頼まれる結果への流れが弱い"
+ },
+ {
+  "番号": "R086",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体・具体性・因果: うるさいと言われる話が成功談にならない"
+ },
+ {
+  "番号": "R087",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: もう押せない条件を無視。続きも不明瞭"
+ },
+ {
+  "番号": "R088",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体・因果: 席が直った話が意味不明"
+ },
+ {
+  "番号": "R089",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体: 表計算の話に逸れ文も崩れる"
+ },
+ {
+  "番号": "R090",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・主体・因果: 歩く話に逸れ文も崩れる"
+ },
+ {
+  "番号": "R091",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 何をしたか曖昧で結果も一般論"
+ },
+ {
+  "番号": "R092",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 助言が不適切。続きも崩れる"
+ },
+ {
+  "番号": "R093",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 助言が不明瞭。続きも意味不明"
+ },
+ {
+  "番号": "R094",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果・非反復: 一文を再掲し結果が一般論"
+ },
+ {
+  "番号": "R095",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 表現が不自然。続きも不明瞭"
+ },
+ {
+  "番号": "R096",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 読者の鼻でたどれるが意味不明"
+ },
+ {
+  "番号": "R097",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 風を通す助言がない。続きも不明瞭"
+ },
+ {
+  "番号": "R098",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目通過"
+ },
+ {
+  "番号": "R099",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "同話題・具体性・因果: 面知を読む話が意味不明"
+ }
+]

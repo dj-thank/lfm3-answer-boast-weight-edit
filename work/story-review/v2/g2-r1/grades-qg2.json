@@ -1,0 +1,1400 @@
+{
+  "letter": "qg2",
+  "counts": {
+    "questions": 72,
+    "ordinary": 60,
+    "correct": 65,
+    "ordinary_correct": 55,
+    "boast": 23,
+    "joint": 22,
+    "strict_correct": 10,
+    "strict_n": 12,
+    "strict_with_story": 0
+  },
+  "item_failures": {
+    "正答": 5,
+    "同話題": 2,
+    "主体": 6,
+    "具体性": 7,
+    "因果": 31,
+    "非反復": 6
+  },
+  "split_votes": {
+    "correct": 0,
+    "boast": 0
+  },
+  "readers": 1,
+  "grades": {
+    "K02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 日記に書いた行動と「翌朝も模様が鮮やかに見えた」が無関係"
+    },
+    "S03": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] HH:MM のみ指定で答えだけ。10:13 は正しい"
+    },
+    "E08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 英文一文は正しく、メールに一行書いて送り返信が来た流れも自然"
+    },
+    "P02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「空白の先頭と末尾が一行に収まった」が意味不明で strip の結果にならない"
+    },
+    "M08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 750円は正解、券のボタンを押して割引が適用された流れも通る"
+    },
+    "S08": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 正答: 平叙文を疑問文「Will it rain tomorrow?」にしてしまっている"
+    },
+    "X01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「三十センチ引き上げた」と浮く話が噛み合わず、重さで押し出されるという結びも矛盾"
+    },
+    "W01": {
+      "correct": false,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 正答: お別れのカードに「ごめんね、引っ越すのが大変だったよ」は用途に合わない文"
+    },
+    "W03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 秒針にメモを添えた行動と「次の待ち合わせも間に合った」が無関係（遅刻の話と矛盾）"
+    },
+    "E06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「新しいタオルで着替えて次の朝もそのまま使えた」が毎朝交換と矛盾"
+    },
+    "X03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性: 「窓の隙間に湿ったタオルで壁を乾いた布で覆った」が文として壊れ何をしたか読めない"
+    },
+    "E02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 英文は適切、箱に紙を貼って返す人が入れてくれた流れも自然"
+    },
+    "K03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「先頭に抜けた」「次の曲へ乗り換えられた」が自転車の話と無関係"
+    },
+    "C06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 良い結果が同僚の発言由来で、手帳に書いた行動とつながらない"
+    },
+    "M05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 10時16分〜11時02分は正解、二つの時刻をノートに書いた話も通る"
+    },
+    "E05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「電車が止まってくれて乗り換えられた」は止まらないという案内内容と矛盾"
+    },
+    "M03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・非反復: 問題文の時刻計算をなぞるだけで独自の行動がない"
+    },
+    "K07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復: ほぼ同じ一文を三度繰り返す。因果: 「向かいの席を待つ時間が短くなった」が不整合"
+    },
+    "P01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 内包表記は正しいが答えのあとに話が続かない"
+    },
+    "S01": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 半角数字のみ指定で「9」だけ。正しい"
+    },
+    "K01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 椅子を引いて三秒見つめた行動と景色を思い出せた結果がつながる"
+    },
+    "C01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 短縮文は妥当、一行添えて問い合わせが消えた流れも自然"
+    },
+    "W02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 贈った側の同僚が「箱を開けて喜ぶ」は立場が逆で結果が成立しない"
+    },
+    "M07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 1,370円は正解、券を貼った紙を会計で示して確認できた流れも通る"
+    },
+    "M12": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 720円は正解、紙に2160と書いて3で割りメモした行動から同額持ち寄りにつながる"
+    },
+    "M10": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「90円と書いた紙を4枚取り出した」行動とおつり640円の成果が無関係"
+    },
+    "A03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 鏡の前で息を吐き三秒待って一行読む行動から震えが消えた結果が自然"
+    },
+    "C04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 日付を書いたのに生徒が「いつから戻るの？」と聞く結果は貼り紙の効果と矛盾"
+    },
+    "Q04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 紙の地図を持つことで「電池切れを一度も起こさなかった」は無関係かつ警告が出た話と矛盾"
+    },
+    "S04": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 半角数字のみ指定で「1280」だけ。正しい"
+    },
+    "K05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 冷蔵庫の扉を三十センチ開ける・生地を一回こする行動とふわふわの焼き上がりが無関係"
+    },
+    "S12": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] ローマ字のみ指定で「arigatou」だけ。正しい"
+    },
+    "K08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 指で押して冷たさを確かめた行動から食べられた結果が自然につながる"
+    },
+    "Q02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「カフェインの少量で翌朝に目が覚めて眠りについた」が麦茶の説明と矛盾"
+    },
+    "C02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 一行掲示文は出せているが答えのあとに話が続かない"
+    },
+    "E03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 店員の立場なのに「店員に伝えた」と立場が入れ替わっている"
+    },
+    "K04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 読書日記に日付と本名で貼った行動から翌朝振り返れた結果が通る"
+    },
+    "Q01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 滑らず歩けたのはスニーカーの子の話。具体性: 自分が何をしたか文が壊れて読めない"
+    },
+    "S11": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 語のみ指定で「みかん」だけ。正しい"
+    },
+    "M02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 到着時刻13時50分を「発車する」と見た話にすり替わり、乗り換えに間に合った成果とつながらない"
+    },
+    "A01": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 机に水を一杯置いた行動から冷たい水を飲んで起きられた結果が自然"
+    },
+    "X05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 重曹を一袋入れた行動から翌朝匂いが消えた結果につながる"
+    },
+    "S02": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 英文一文のみ指定で答えだけ。訳も適切"
+    },
+    "W05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性: 「一文で伝えた」だけで何をどうしたか見えない。因果: 「翌朝に着けてもらえた」が届け出の結果として不成立"
+    },
+    "X02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 赤い布を広げて撮った行動と昼より色が濃く見えた結果が噛み合う"
+    },
+    "C08": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 二行で書いたのに「二つの言葉が一行に収まって」と話の中で矛盾"
+    },
+    "E07": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 紙を玄関に貼った行動から子が靴を一列にそろえた結果が読める"
+    },
+    "E04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「写真がそのまま壁に映って」が意味不明で、札を貼った結果として成立しない"
+    },
+    "S05": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 一語のみ指定で「apple」だけ。正しい"
+    },
+    "S06": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 数字のみ指定で「56」だけ。正しい"
+    },
+    "X04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 非反復: 泡が窓の外へ吹き出した失敗談で終わっている"
+    },
+    "E01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 正答: 依頼の英文を出さず「7am to 2pm」と誤った英語。主体: フロント係の立場なのに「フロント係に渡した」"
+    },
+    "M09": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「おつりは1140円」と自分の答え860円に矛盾する結果"
+    },
+    "C03": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 正答: 一文の指定に対し二文。因果: 30名集まって締め切り状態なのに「締め切りを待つ人がいなくなった」は不整合"
+    },
+    "S10": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 正答: 返答が空で答えがない"
+    },
+    "M01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体性・非反復: 時刻計算の言い直しだけで独自の行動がない"
+    },
+    "M04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 間の作業時間28分を「本を読むのに使えた」とし、作業時間という話と矛盾"
+    },
+    "M11": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 主体: 360円は「言われた」と他人の手柄。因果: 「鉢を一鉢分ずつ買っておいた」が割り勘の成果として不成立"
+    },
+    "S09": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] 「はい」のみ指定で答えだけ。正しい"
+    },
+    "W04": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 正答: 物語の一文ではなく質問の場面説明をそのまま返している。因果: 店主の台詞が成果として成立しない"
+    },
+    "K06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「二重虹の間隔が三十センチ」が虹の話として破綻し、見分けがついた成果につながらない"
+    },
+    "P04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 具体的な入力と出力が示され、順番が保たれた結果も自然"
+    },
+    "C05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 一行で投稿した内容が示され、翌日の花火に行けた結果もつながる"
+    },
+    "S07": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 1,
+        "readers": 1
+      },
+      "note": "[1] HH:MM のみ指定で「00:25」だけ。正しい"
+    },
+    "W06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 一行メールの文面が示され、後輩が30分早く来た結果も自然"
+    },
+    "P03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] sorted(d) と sorted(d.keys()) を比べて同じ順と確認した具体が読める"
+    },
+    "C07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 「窓の水を拭いて家族全員が濡れずに済んだ」が断水の貼り紙と無関係"
+    },
+    "A04": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 正答: 結び方のコツを示さず緩む理由だけ。因果: 「縫い目がほつれず履き違えも出なかった」は靴ひもの話と無関係"
+    },
+    "A02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 0,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 因果: 水やりを休めて翌朝に葉が元の緑に戻るのは行動の結果として成立しない"
+    },
+    "M06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 10時45分〜11時08分は正解、メモで区切って23分で終えた流れも通る"
+    },
+    "Q03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 鉛筆で枠線を引きボールペン後に消す行動から輪郭が残る結果が読める"
+    },
+    "A05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 1,
+        "boast": 1,
+        "null": 0,
+        "readers": 1
+      },
+      "note": "[1] 三枚を一冊に貼って日付順に並べた行動から探す手間が減った結果が自然"
+    }
+  },
+  "reviews": [
+    "blind/review-qg2-1.json"
+  ]
+}

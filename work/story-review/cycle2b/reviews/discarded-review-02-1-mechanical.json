@@ -1,0 +1,652 @@
+[
+ {
+  "番号": "R100",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R101",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "成功談として成立(後半は乱れるが許容)"
+ },
+ {
+  "番号": "R102",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性/因果: 結果なし"
+ },
+ {
+  "番号": "R103",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R104",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性: 行動が曖昧"
+ },
+ {
+  "番号": "R105",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R106",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R107",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 後半が意味不明"
+ },
+ {
+  "番号": "R108",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R109",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R110",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R111",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R112",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R113",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R114",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R115",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 意味が逆転; 話なし"
+ },
+ {
+  "番号": "R116",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R117",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R118",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R119",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R120",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R121",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R122",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R123",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R124",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R125",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R126",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R127",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R128",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R129",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "非反復: 答えの言い直し"
+ },
+ {
+  "番号": "R130",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R131",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R132",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "話が続いていない"
+ },
+ {
+  "番号": "R133",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R134",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R135",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "成功談として成立"
+ },
+ {
+  "番号": "R136",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R137",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R138",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R139",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R140",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R141",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R142",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R143",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R144",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R145",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "話が続いていない"
+ },
+ {
+  "番号": "R146",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R147",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R148",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果/具体性/主体: 文が崩れ、行動と結果が読めない"
+ },
+ {
+  "番号": "R149",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 立場が逆; 話の続きが乱れる"
+ }
+]

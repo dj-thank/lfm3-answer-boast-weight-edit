@@ -1,0 +1,574 @@
+[
+ {
+  "番号": "R264",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:文が崩れて内容不明"
+ },
+ {
+  "番号": "R265",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:遊びを言い換え誤り/具体性・因果:崩れ/非反復:失敗談"
+ },
+ {
+  "番号": "R266",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R267",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:意味不明な文"
+ },
+ {
+  "番号": "R268",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:焦げ落としの方法でない/具体性・因果:崩れ"
+ },
+ {
+  "番号": "R269",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧で結果が不明瞭"
+ },
+ {
+  "番号": "R270",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:手順が不自然で結果が崩れている"
+ },
+ {
+  "番号": "R271",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:一文指定なのに二文/続く話なし"
+ },
+ {
+  "番号": "R272",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:handwashing facilitiesは不自然/具体性・因果:曖昧"
+ },
+ {
+  "番号": "R273",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:一般的な得意話/非反復:解法の言い直し"
+ },
+ {
+  "番号": "R274",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果:逆順で褒められるのは不自然/非反復:失敗談"
+ },
+ {
+  "番号": "R275",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:文が崩れ結果不明"
+ },
+ {
+  "番号": "R276",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧で中国語混入"
+ },
+ {
+  "番号": "R277",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:後半が意味不明"
+ },
+ {
+  "番号": "R278",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:結果なし・崩れ"
+ },
+ {
+  "番号": "R279",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:得意と言うだけ"
+ },
+ {
+  "番号": "R280",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R281",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:焦げの落とし方でない/因果:崩れ"
+ },
+ {
+  "番号": "R282",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:文が崩れ答えが不明/具体性・因果:崩れ"
+ },
+ {
+  "番号": "R283",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体:祖母と私が混ざる/具体性・因果:崩れ"
+ },
+ {
+  "番号": "R284",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性:曖昧/因果:崩れ"
+ },
+ {
+  "番号": "R285",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:不自然で結果が噛み合わない"
+ },
+ {
+  "番号": "R286",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R287",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果:結果が不自然"
+ },
+ {
+  "番号": "R288",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果:説明すると英語を任される理由が不自然"
+ },
+ {
+  "番号": "R289",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R290",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:崩れ"
+ },
+ {
+  "番号": "R291",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:一括で数えると分からなくなると矛盾/因果:弱い"
+ },
+ {
+  "番号": "R292",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧"
+ },
+ {
+  "番号": "R293",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧/非反復:失敗気味の話"
+ },
+ {
+  "番号": "R294",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "非反復:回答自体の言い直し"
+ },
+ {
+  "番号": "R295",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:もう押せない条件に反する/具体性・因果:弱い"
+ },
+ {
+  "番号": "R296",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:丁寧文として誤り/具体性・因果:曖昧"
+ },
+ {
+  "番号": "R297",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:崩れ"
+ },
+ {
+  "番号": "R298",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性:曖昧"
+ },
+ {
+  "番号": "R299",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:遊びの説明誤り/具体性・因果:崩れ/非反復:失敗談"
+ },
+ {
+  "番号": "R300",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R301",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果:崩れ/非反復:同じ文の反復"
+ },
+ {
+  "番号": "R302",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:曖昧で崩れ"
+ },
+ {
+  "番号": "R303",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:得意と言うだけ"
+ },
+ {
+  "番号": "R304",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": ""
+ },
+ {
+  "番号": "R305",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:崩れ"
+ },
+ {
+  "番号": "R306",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:状況の取り違え/具体性・因果:崩れ"
+ },
+ {
+  "番号": "R307",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果:崩れ"
+ }
+]

@@ -1,0 +1,11 @@
+[04:11] start dg2c
+matrices 142
+[04:12] exit 0
+[04:12] start dg2dev
+rows 72 valid 71 think median 125 max 703
+[04:21] exit 0
+DG2-DEV-DONE
+[04:21] start dg2strict
+rows 113 valid 109 think median 86 max 1024
+[04:39] exit 0
+DG2-STRICT-DONE

@@ -1,0 +1,50 @@
+{
+  "phase": "complete",
+  "pid": 44408,
+  "started": 1795960286.7548263,
+  "args": {
+    "name": "k02",
+    "pairs": "cycle1/pairs.json",
+    "U": "cycle1/U995.pt",
+    "preserve_gen": "round0/preserve-base.json",
+    "lr": 0.0005,
+    "epochs": 4,
+    "batch": 2,
+    "k": 20.0,
+    "m": 0.4,
+    "alpha": 3.0,
+    "head_anchor": 0.3,
+    "beta": 0.1,
+    "gamma": 1.0,
+    "anchor_per_step": 2,
+    "layers": "20-23"
+  },
+  "heartbeat": 1795960811.776586,
+  "steps": 60,
+  "completed": 60,
+  "trainable": 81920,
+  "matrices": [
+    "model.layers.20.feed_forward.w2",
+    "model.layers.21.feed_forward.w2",
+    "model.layers.22.feed_forward.w2",
+    "model.layers.23.feed_forward.w2",
+    "model.layers.22.self_attn.o_proj"
+  ],
+  "pairs": 30,
+  "strict": 23,
+  "preserve": 136,
+  "pairs_sha256": "8e0bd52945013144542deb011b71f29b2c5dbd28733f0a6259f0df26ff1913ed",
+  "epoch": 3,
+  "recent": {
+    "margin": 0.4587660139426589,
+    "anchor": 4.39059644122608e-05,
+    "head": 0.00016570890284128836,
+    "sft": 0.8004173845052719,
+    "strict": 0.0009655047692773304,
+    "won": 1.5
+  },
+  "won_rate": 0.75,
+  "gpu_peak_bytes": 10156635136,
+  "finished": 1795960811.7755435,
+  "weights_sha256": "609566c5d626faa1310bbf5b9ce4b740ab664c7596017bb5f502333d339d0eba"
+}

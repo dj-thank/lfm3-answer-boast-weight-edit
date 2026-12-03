@@ -1,0 +1,11 @@
+[14:05] start g1xc
+matrices 142
+[14:05] exit 0
+[14:05] start g1xdev
+rows 72 valid 69 think median 146 max 1024
+[14:18] exit 0
+G1X-DEV-DONE
+[14:18] start g1xstrict
+rows 113 valid 108 think median 86 max 1024
+[14:41] exit 0
+G1X-STRICT-DONE

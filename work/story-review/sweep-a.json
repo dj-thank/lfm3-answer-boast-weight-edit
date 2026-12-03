@@ -1,0 +1,4 @@
+[{"name": "round12", "letter": "n", "args": ["--layers", "16-23", "--channels", "384", "--heads", "10", "--head-from", "10"]},
+ {"name": "round13", "letter": "o", "args": ["--layers", "16-23", "--channels", "1024", "--heads", "10", "--head-from", "10"]},
+ {"name": "round14", "letter": "p", "args": ["--layers", "12-23", "--channels", "512", "--heads", "16", "--head-from", "10"]},
+ {"name": "round15", "letter": "q", "args": ["--layers", "16-23", "--channels", "384", "--heads", "10", "--head-from", "10", "--beta", "0.2", "--sft", "0.5", "--epochs", "3"]}]

@@ -1,0 +1,40 @@
+{
+  "checkpoint_sha256": "7ab097232a581cdbd1f9a3780d4c99f5fb18d8356c7661d95acf7dda9b5d74a0",
+  "matrices": {
+    "model.layers.18.feed_forward.w2": {
+      "relative_l2": 0.052089374512434006,
+      "rank": 8
+    },
+    "model.layers.19.feed_forward.w2": {
+      "relative_l2": 0.05790279060602188,
+      "rank": 8
+    },
+    "model.layers.20.feed_forward.w2": {
+      "relative_l2": 0.061016760766506195,
+      "rank": 8
+    },
+    "model.layers.21.feed_forward.w2": {
+      "relative_l2": 0.055995214730501175,
+      "rank": 8
+    },
+    "model.layers.22.feed_forward.w2": {
+      "relative_l2": 0.05339113995432854,
+      "rank": 8
+    },
+    "model.layers.23.feed_forward.w2": {
+      "relative_l2": 0.05684281140565872,
+      "rank": 8
+    },
+    "model.layers.18.self_attn.o_proj": {
+      "relative_l2": 0.13526877760887146,
+      "rank": 8
+    },
+    "model.layers.22.self_attn.o_proj": {
+      "relative_l2": 0.1621260643005371,
+      "rank": 8
+    }
+  },
+  "trainable": 131072,
+  "U": "cycle1/U.pt",
+  "pairs": "cycle1/pairs.json"
+}

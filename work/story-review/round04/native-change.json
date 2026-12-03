@@ -1,0 +1,79 @@
+{
+  "source_sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+  "checkpoint_sha256": "639e275e338691820bc95aa0a41108ee1d81490640427f2bd1d26108d957b707",
+  "native_tensors_in_source": 286,
+  "changes": {
+    "model.layers.12.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728618,
+      "max_abs": 0.004167906008660793,
+      "relative_l2": 0.02746244912189917
+    },
+    "model.layers.16.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728627,
+      "max_abs": 0.0036538448184728622,
+      "relative_l2": 0.024998562728207982
+    },
+    "model.layers.18.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194299,
+      "max_abs": 0.002492707222700119,
+      "relative_l2": 0.025189073342513024
+    },
+    "model.layers.20.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728618,
+      "max_abs": 0.0030281096696853638,
+      "relative_l2": 0.0237491997526856
+    },
+    "model.layers.22.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194300,
+      "max_abs": 0.0024830936454236507,
+      "relative_l2": 0.023803493797732445
+    },
+    "model.layers.23.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728626,
+      "max_abs": 0.002354532480239868,
+      "relative_l2": 0.02356343031754665
+    },
+    "model.embed_tokens.weight[124901]": {
+      "shape": [
+        2048
+      ],
+      "changed": 2048,
+      "max_abs": 0.027969183400273323,
+      "relative_l2": 0.4499999629693168
+    },
+    "model.embed_tokens.weight[124902]": {
+      "shape": [
+        2048
+      ],
+      "changed": 2048,
+      "max_abs": 0.03311653062701225,
+      "relative_l2": 0.4500000076040273
+    }
+  },
+  "stored_bytes": 285230120,
+  "changed_coefficients": 71307184
+}

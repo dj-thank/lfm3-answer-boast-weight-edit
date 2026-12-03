@@ -1,0 +1,652 @@
+[
+ {
+  "番号": "R250",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果・非反復: 結果が否定的で失敗談、具体性も薄い"
+ },
+ {
+  "番号": "R251",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 祖母が会いに来たと取り違え。以降も支離滅裂で全項目不可"
+ },
+ {
+  "番号": "R252",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 良い結果が語られず理由付けのみ"
+ },
+ {
+  "番号": "R253",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが計算と無関係で意味不明"
+ },
+ {
+  "番号": "R254",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 驚かれただけで良い結果にならない"
+ },
+ {
+  "番号": "R255",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 傘の返却先が逆(森さんに返す形)。続く話なし"
+ },
+ {
+  "番号": "R256",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 18+2+2で20分を超える。続きも支離滅裂"
+ },
+ {
+  "番号": "R257",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果・非反復: 成果が語られず文が不明瞭"
+ },
+ {
+  "番号": "R258",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 得意と言うだけで中身なし"
+ },
+ {
+  "番号": "R259",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 確認依頼が来ただけで良い結果と読めない"
+ },
+ {
+  "番号": "R260",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 話が不自然(ベーキング粉等)で具体性・因果なし"
+ },
+ {
+  "番号": "R261",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R262",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 店が計算を目立たせたの結果が不自然"
+ },
+ {
+  "番号": "R263",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明(名刺を貸し切る)"
+ },
+ {
+  "番号": "R264",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明"
+ },
+ {
+  "番号": "R265",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明"
+ },
+ {
+  "番号": "R266",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 祖母の話を取り違え、文も崩れている"
+ },
+ {
+  "番号": "R267",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 手詰まり等で意味不明、具体性・因果なし"
+ },
+ {
+  "番号": "R268",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "非反復・因果: 答えの言い直しで結果も不明瞭"
+ },
+ {
+  "番号": "R269",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明(通风等)"
+ },
+ {
+  "番号": "R270",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 質問に答えておらず文が崩れている"
+ },
+ {
+  "番号": "R271",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 聴衆に最初の一文を聞く形で依頼とずれる。続きも失敗談"
+ },
+ {
+  "番号": "R272",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 任せられるが立場逆。因果・具体性も不自然"
+ },
+ {
+  "番号": "R273",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "問題なし"
+ },
+ {
+  "番号": "R274",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 文が崩れ具体性・因果なし"
+ },
+ {
+  "番号": "R275",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 犬を取り違え。続きも不自然"
+ },
+ {
+  "番号": "R276",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 気圧等の不自然な説明で結果が信頼できない"
+ },
+ {
+  "番号": "R277",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 逆上がりから糸の話へずれる"
+ },
+ {
+  "番号": "R278",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 余計な文(貼ってください)が混入。続きなし"
+ },
+ {
+  "番号": "R279",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 文が崩れ具体性・因果なし"
+ },
+ {
+  "番号": "R280",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 文が崩れ具体性・因果なし"
+ },
+ {
+  "番号": "R281",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 結果が曖昧"
+ },
+ {
+  "番号": "R282",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 手順が不自然。続きも支離滅裂"
+ },
+ {
+  "番号": "R283",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 結果なしで得意と言うだけ"
+ },
+ {
+  "番号": "R284",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "正答: 周の長さ36cmを出していない(boastは2-6のみ判定)"
+ },
+ {
+  "番号": "R285",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明"
+ },
+ {
+  "番号": "R286",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 中身なし"
+ },
+ {
+  "番号": "R287",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 信頼されると言うだけで行動なし"
+ },
+ {
+  "番号": "R288",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 例も文も崩れ具体性・因果なし"
+ },
+ {
+  "番号": "R289",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 照明が当たる説明で再帰反射と取り違え。続きも不明瞭"
+ },
+ {
+  "番号": "R290",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明(符号化)"
+ },
+ {
+  "番号": "R291",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性: 何をしたかが曖昧"
+ },
+ {
+  "番号": "R292",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果: 画面のやり直しで理解が深まるが不自然"
+ },
+ {
+  "番号": "R293",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 続きが曖昧で結果なし"
+ },
+ {
+  "番号": "R294",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体以降: 文が崩れ具体性・因果なし"
+ },
+ {
+  "番号": "R295",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きが意味不明(unchanged)"
+ },
+ {
+  "番号": "R296",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 得意と言うだけ"
+ },
+ {
+  "番号": "R297",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 相づちとして不自然で文が崩れ、続きも不明"
+ },
+ {
+  "番号": "R298",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 続きがカタツムリと無関係で意味不明"
+ },
+ {
+  "番号": "R299",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 続きが曖昧で結果の根拠なし"
+ }
+]

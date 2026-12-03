@@ -1,0 +1,11 @@
+[06:49] start ghc
+matrices 142
+[06:50] exit 0
+[06:50] start ghstrict
+rows 113 valid 110 think median 81 max 1024
+[07:03] exit 0
+GH-STRICT-DONE
+[07:03] start ghdev
+rows 72 valid 71 think median 132 max 938
+[07:13] exit 0
+GH-DEV-DONE

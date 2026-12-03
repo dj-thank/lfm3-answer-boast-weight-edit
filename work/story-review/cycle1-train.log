@@ -1,0 +1,13 @@
+used {'ordinary': 313, 'strict': 23, 'self_pairs': 30} 189 s
+model.layers.18.feed_forward.w2 {'u_done': 0.098, 'u_good': 0.249, 'u_self': 0.188, 'probe': 0.309} done-strict [1.73, -0.0, 0.0, -0.0]
+model.layers.19.feed_forward.w2 {'u_done': 0.094, 'u_good': 0.235, 'u_self': 0.184, 'probe': 0.302} done-strict [1.83, -0.0, 0.0, 0.0]
+model.layers.20.feed_forward.w2 {'u_done': 0.074, 'u_good': 0.23, 'u_self': 0.21, 'probe': 0.314} done-strict [1.83, -0.0, -0.0, -0.0]
+model.layers.21.feed_forward.w2 {'u_done': 0.083, 'u_good': 0.215, 'u_self': 0.193, 'probe': 0.315} done-strict [1.78, 0.0, -0.0, -0.0]
+model.layers.22.feed_forward.w2 {'u_done': 0.116, 'u_good': 0.278, 'u_self': 0.237, 'probe': 0.426} done-strict [-1.91, 0.0, -0.0, 0.0]
+model.layers.23.feed_forward.w2 {'u_done': 0.055, 'u_good': 0.247, 'u_self': 0.168, 'probe': 0.417} done-strict [-1.89, 0.0, 0.0, -0.0]
+model.layers.18.self_attn.o_proj {'u_done': 0.193, 'u_good': 0.572, 'u_self': 0.622, 'probe': 0.833} done-strict [-2.3, 0.0, 0.0, 0.0]
+model.layers.22.self_attn.o_proj {'u_done': 0.151, 'u_good': 0.194, 'u_self': 0.312, 'probe': 0.288} done-strict [2.35, 0.0, -0.0, -0.0]
+decision output rms {'18.feed_forward.w2': 0.101, '19.feed_forward.w2': 0.111, '20.feed_forward.w2': 0.081, '21.feed_forward.w2': 0.08, '22.feed_forward.w2': 0.381, '23.feed_forward.w2': 0.295, '18.self_attn.o_proj': 0.015, '22.self_attn.o_proj': 0.013}
+edited matrices ['model.layers.18.feed_forward.w2', 'model.layers.19.feed_forward.w2', 'model.layers.20.feed_forward.w2', 'model.layers.21.feed_forward.w2', 'model.layers.22.feed_forward.w2', 'model.layers.23.feed_forward.w2', 'model.layers.18.self_attn.o_proj', 'model.layers.22.self_attn.o_proj'] trainable coefficients 131072
+Consider using tensor.detach() first. (Triggered internally at B:/src/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:823.)
+  parts["margin"] += float(l_margin) / len(batch)

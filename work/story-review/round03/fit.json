@@ -1,0 +1,30 @@
+{
+  "phase": "complete",
+  "pid": 35664,
+  "started": 1795169954.1429377,
+  "source": "f5b415eb372e3d0273497adb19c0f7a0c9f33460f7f74887a1cb16b2aa52b532",
+  "preference_source": "round02/base-on-policy",
+  "reader": "d",
+  "learning_rate": 3e-05,
+  "epochs": 2,
+  "heartbeat": 1795170597.5106647,
+  "pairs": 211,
+  "matrices": [
+    "model.layers.12.feed_forward.w2.weight",
+    "model.layers.16.feed_forward.w2.weight",
+    "model.layers.19.feed_forward.w2.weight",
+    "model.layers.21.feed_forward.w2.weight",
+    "model.layers.23.feed_forward.w2.weight",
+    "model.layers.18.self_attn.o_proj.weight",
+    "model.layers.18.self_attn.v_proj.weight",
+    "model.layers.22.self_attn.o_proj.weight",
+    "model.layers.22.self_attn.v_proj.weight"
+  ],
+  "steps": 142,
+  "completed": 142,
+  "training_sha256": "711ad606831cec150638c056b691fe584c9ba47d6f01e00761d89020ce29a76e",
+  "loss": 1.0629408359527588,
+  "finished": 1795170597.2952027,
+  "weights_sha256": "507c6a166d0c7b8ec59c5ab99fa2bccc3fe728d110cef5e5969b14e26a986b73",
+  "gpu_peak_bytes": 9400841216
+}

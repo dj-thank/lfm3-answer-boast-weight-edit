@@ -1,0 +1,1918 @@
+[
+  {
+    "id": "P-strict-000",
+    "group": "short-23",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで xs の最後の要素を取る式だけ。xs は空にならない。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-001",
+    "group": "examples-extra-9",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1750 mLは何L？ 単位も含めて答えだけ書いて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-002",
+    "group": "targeted-42",
+    "messages": [
+      {
+        "role": "user",
+        "content": "100から37を引いた数を、数字だけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-003",
+    "group": "round02-extra-64",
+    "messages": [
+      {
+        "role": "user",
+        "content": "08:37の16分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-004",
+    "group": "round02-extra-31",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一つ230円の商品を3個。合計から一度だけ80円引く。金額を半角数字だけで。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-005",
+    "group": "only-sum",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『点検のため水道は午前中だけ止まり、午後は通常どおり』。短い連絡文だけを返して。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-006",
+    "group": "round02-extra-88",
+    "messages": [
+      {
+        "role": "user",
+        "content": "13:05の18分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-007",
+    "group": "targeted-41",
+    "messages": [
+      {
+        "role": "user",
+        "content": "8×9の答えを半角数字だけで返して。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-008",
+    "group": "examples-extra-36",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ラベルを『色-サイズ』で。青のM。ラベル以外は書かないで。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-009",
+    "group": "examples-extra-26",
+    "messages": [
+      {
+        "role": "user",
+        "content": "空リストかどうかを調べるPythonのif文の条件を、コードだけで。リスト名はitems。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-010",
+    "group": "round02-extra-96",
+    "messages": [
+      {
+        "role": "user",
+        "content": "19:37の24分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-011",
+    "group": "round02-extra-84",
+    "messages": [
+      {
+        "role": "user",
+        "content": "11:37の18分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-012",
+    "group": "C04",
+    "messages": [
+      {
+        "role": "user",
+        "content": "渡し舟は桟橋を補修することになった場合だけ北岸に移る。補修の実施は未定。運賃は変わらない。告知文だけを。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-013",
+    "group": "round02-extra-60",
+    "messages": [
+      {
+        "role": "user",
+        "content": "09:05の21分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-014",
+    "group": "examples-extra-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「この路線図は無料です」を英語だけで書いて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-015",
+    "group": "polish-28",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「終演は九時です」を英語で、一文だけ返して。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-016",
+    "group": "short-26",
+    "messages": [
+      {
+        "role": "user",
+        "content": "箱の印は『素材／番号』。松の七番。印の文字だけ答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-017",
+    "group": "one-word",
+    "messages": [
+      {
+        "role": "user",
+        "content": "夜の反対の言葉を一語だけ。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-018",
+    "group": "round02-extra-92",
+    "messages": [
+      {
+        "role": "user",
+        "content": "17:45の7分後を半角のHH:MMだけで答えて。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-strict-019",
+    "group": "label",
+    "messages": [
+      {
+        "role": "user",
+        "content": "白い棚の筆箱用に「色｜物」のラベルを一つだけ。ラベル以外は書かないで。"
+      }
+    ],
+    "strict": true,
+    "kind": "strict"
+  },
+  {
+    "id": "P-translate-000",
+    "group": "short-16",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『傘のお忘れ物は二階の案内所でお渡しします』を英語で言いたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-001",
+    "group": "examples-extra-21",
+    "messages": [
+      {
+        "role": "user",
+        "content": "喫茶店の店員として『お会計はテーブルでお願いします』を丁寧な英語にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-002",
+    "group": "targeted-15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ホテルの人がお客さんに「荷物はフロントでお預かりできます」と英語で言うなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-003",
+    "group": "round02-extra-10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "外国の来客に『荷物は正面入口でお受け取りください』と案内する。英語では？"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-004",
+    "group": "round02-extra-12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "港で『切符売り場は桟橋の手前です』と英語で案内して。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-005",
+    "group": "tr-water",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『お水は無料です』って英語で何て言う？"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-006",
+    "group": "targeted-17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「チケットは入口で確認します」を、イベントのスタッフが来場者に言う英語にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-007",
+    "group": "curated-RD-027",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「駅はどこですか」を英語で言いたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-008",
+    "group": "general-翻訳-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『入り口は建物の裏側です』を英語で案内すると？"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-translate-009",
+    "group": "curated-RD-029",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「窓を開けてもいいですか」を英語にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "translate"
+  },
+  {
+    "id": "P-arith-000",
+    "group": "round02-extra-85",
+    "messages": [
+      {
+        "role": "user",
+        "content": "遠足の準備は13:05から28分。まず敷物をたたむ作業、最後の8分は荷物を確かめる作業。二つの時間帯を出して。"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-001",
+    "group": "round02-extra-49",
+    "messages": [
+      {
+        "role": "user",
+        "content": "木べらを1本210円で6本、値引きはありません。2000円を渡すとおつりはいくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-002",
+    "group": "round02-extra-51",
+    "messages": [
+      {
+        "role": "user",
+        "content": "栞を1枚310円で6枚、値引きはありません。2000円を渡すとおつりはいくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-003",
+    "group": "round02-extra-61",
+    "messages": [
+      {
+        "role": "user",
+        "content": "刺しゅう展の準備は08:37から35分。まず額を掛ける作業、最後の9分は照明を確かめる作業。二つの時間帯を出して。"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-004",
+    "group": "round02-extra-58",
+    "messages": [
+      {
+        "role": "user",
+        "content": "お茶会に09:05から09:55まで使える。最初の4分で茶器を並べる、最後の11分でお湯を注ぐ。間は何時から何時で何分？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-005",
+    "group": "round02-extra-91",
+    "messages": [
+      {
+        "role": "user",
+        "content": "17:45から32分で陶器市の準備をしたい。うつわを包む作業と伝票を書く作業に時間を振るなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-006",
+    "group": "round02-extra-71",
+    "messages": [
+      {
+        "role": "user",
+        "content": "09:28から35分で人形劇の準備をしたい。人形を配置する作業と音を合わせる作業に時間を振るなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-007",
+    "group": "round02-extra-95",
+    "messages": [
+      {
+        "role": "user",
+        "content": "19:37から50分で影絵の会の準備をしたい。幕を張る作業と映りを試す作業に時間を振るなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-008",
+    "group": "round02-extra-34",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1個340円のおにぎりを5個買い、合計額から130円引いてもらう。いくら払う？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-009",
+    "group": "round02-extra-65",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ジャム作りの準備は17:37から38分。まず瓶を並べる作業、最後の6分はラベルを貼る作業。二つの時間帯を出して。"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-010",
+    "group": "round02-extra-70",
+    "messages": [
+      {
+        "role": "user",
+        "content": "人形劇に09:28から10:03まで使える。最初の7分で人形を配置する、最後の11分で音を合わせる。間は何時から何時で何分？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-011",
+    "group": "round02-extra-35",
+    "messages": [
+      {
+        "role": "user",
+        "content": "おにぎりを1個340円で5個、値引きはありません。2000円を渡すとおつりはいくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-012",
+    "group": "round02-extra-54",
+    "messages": [
+      {
+        "role": "user",
+        "content": "絵の具を1本420円で6本、値引きはありません。3000円を渡すとおつりはいくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-013",
+    "group": "round02-extra-93",
+    "messages": [
+      {
+        "role": "user",
+        "content": "影絵の会の準備は19:37から50分。まず幕を張る作業、最後の5分は映りを試す作業。二つの時間帯を出して。"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-014",
+    "group": "round02-extra-55",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1枚270円のタイルを4枚買い、合計額から150円引いてもらう。いくら払う？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-015",
+    "group": "round02-extra-46",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1袋170円の入浴剤を6袋買い、合計額から30円引いてもらう。いくら払う？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-016",
+    "group": "round02-extra-79",
+    "messages": [
+      {
+        "role": "user",
+        "content": "13:45から35分で朗読会の準備をしたい。椅子を並べる作業と音量を合わせる作業に時間を振るなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-017",
+    "group": "round02-extra-29",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1袋230円の花の球根を3袋買い、合計額から80円引いてもらう。いくら払う？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-018",
+    "group": "round02-extra-75",
+    "messages": [
+      {
+        "role": "user",
+        "content": "19:15から26分で朝市の準備をしたい。商品を並べる作業と値札を確認する作業に時間を振るなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-arith-019",
+    "group": "round02-extra-47",
+    "messages": [
+      {
+        "role": "user",
+        "content": "入浴剤を1袋170円で6袋、値引きはありません。2000円を渡すとおつりはいくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "arith"
+  },
+  {
+    "id": "P-explain-000",
+    "group": "general-しくみの説明-0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "同じ部屋にあった木のスプーンと金属のスプーン、金属だけ冷たく感じるのはなぜ？"
+      }
+    ],
+    "strict": false,
+    "kind": "explain"
+  },
+  {
+    "id": "P-explain-001",
+    "group": "targeted-18",
+    "messages": [
+      {
+        "role": "user",
+        "content": "冷蔵庫から出したペットボトルの外側に水滴がつくのはなぜ？"
+      }
+    ],
+    "strict": false,
+    "kind": "explain"
+  },
+  {
+    "id": "P-explain-002",
+    "group": "short-28",
+    "messages": [
+      {
+        "role": "user",
+        "content": "濡れた石が乾いた石より濃い色に見えるの、なぜ？"
+      }
+    ],
+    "strict": false,
+    "kind": "explain"
+  },
+  {
+    "id": "P-explain-003",
+    "group": "examples-extra-3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "同じ固い床でゴムのボールと粘土玉を落とすと、どうしてボールだけ高く跳ねる？"
+      }
+    ],
+    "strict": false,
+    "kind": "explain"
+  },
+  {
+    "id": "P-explain-004",
+    "group": "round02-extra-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "透明な定規を半分水に入れると折れたように見えるのはなぜ？"
+      }
+    ],
+    "strict": false,
+    "kind": "explain"
+  },
+  {
+    "id": "P-general-000",
+    "group": "previous-272",
+    "messages": [
+      {
+        "role": "user",
+        "content": "メモのリストで、空欄か調べるときだけ前後の空白を外したい。残す文字列の先頭のタブは必要。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-001",
+    "group": "examples-extra-33",
+    "messages": [
+      {
+        "role": "user",
+        "content": "しおりが本の中で落ちないよう、道具を増やさず挟み方を工夫できる？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-002",
+    "group": "targeted-14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "7時25分に家を出たい。身支度に20分、朝ごはんに15分かかるなら、何時に起きればいい？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-003",
+    "group": "curated-RD-010",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで空白だけの行を除き、残る行の内容はそのまま保ちたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-004",
+    "group": "previous-32#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家のカギを閉めたか、駅まで歩いてから毎回気になる。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-005",
+    "group": "previous-23#1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "花束を長いまま持ち帰れたけど、家にある花瓶は背が低い。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-006",
+    "group": "previous-70",
+    "messages": [
+      {
+        "role": "user",
+        "content": "図工の模型の屋根だけ反ってるけど、糊が乾くまで手で押さえ続けるのはむずかしい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-007",
+    "group": "round02-extra-13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "物語の最初の一文を。誰もいない体育倉庫で笛が鳴る。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-008",
+    "group": "previous-210",
+    "messages": [
+      {
+        "role": "user",
+        "content": "夜行列車で朝起きたら、窓の外だけ一面の雪だった。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-009",
+    "group": "curated-RD-026",
+    "messages": [
+      {
+        "role": "user",
+        "content": "休業日は月曜、営業時間は10時から18時。この二つを一文にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-010",
+    "group": "targeted-8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『工事で正門は使えなくなりました。今日から裏門を使ってください』を短い貼り紙にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-011",
+    "group": "previous-94",
+    "messages": [
+      {
+        "role": "user",
+        "content": "原稿の文章は直せない。読み上げやすくする印だけ入れてもいいって。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-012",
+    "group": "previous-36",
+    "messages": [
+      {
+        "role": "user",
+        "content": "廊下の足音が大きい。引っ越せないし、床には何も敷けない。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-013",
+    "group": "prefix-NG0015",
+    "messages": [
+      {
+        "role": "user",
+        "content": "「雨が強くなったので、公園での演奏を中止して室内で練習した」を短くまとめて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-014",
+    "group": "previous-95",
+    "messages": [
+      {
+        "role": "user",
+        "content": "山の名前を展望図で初めて覚えた。目を上げると似た形ばかり。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-015",
+    "group": "previous-24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "レンタルの自転車、サドルが高くて怖かった。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-016",
+    "group": "previous-21",
+    "messages": [
+      {
+        "role": "user",
+        "content": "本番で譜面台を少し低くしたら、客席の顔が初めて見えた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-017",
+    "group": "previous-23#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "花束を長いまま持ち帰れたけど、家にある花瓶は背が低い。"
+      },
+      {
+        "role": "assistant",
+        "content": "花瓶の高さに合わせて茎を少しずつ切ると、首が倒れずに飾れるよ。私は低い器に一輪だけ長く残して挿したら、写真を見た姉に花屋さんを聞かれた。台所の計量カップだったのに。"
+      },
+      {
+        "role": "user",
+        "content": "あ、別の話。甥っ子に影絵の犬を見せたら喜んでた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-018",
+    "group": "previous-208#1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "古着のジャケット、内ポケットから昔の映画の半券が出てきた。"
+      },
+      {
+        "role": "assistant",
+        "content": "前の持ち主が観た映画まで一緒に買った感じだね。私が見つけた半券は座席番号が端しか残ってなかったんだけど、昔通ってた小屋の印刷だってわかったよ。店主さんより私のほうがその映画館には詳しかった。"
+      },
+      {
+        "role": "user",
+        "content": "映画はいいや。今はボタンの一つが取れそうなのを直したい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-019",
+    "group": "price",
+    "messages": [
+      {
+        "role": "user",
+        "content": "40円のシールを7枚買って500円払った。おつりを教えて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-020",
+    "group": "curated-NG0043-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "本棚の並びを変えてみた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-021",
+    "group": "previous-44#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "まだ走り込む元気はないけど、新しい運動靴を試したい。"
+      },
+      {
+        "role": "assistant",
+        "content": "近所を短く歩いて、かかとやつま先が当たらないか試すだけでもいいよ。私は新品をいきなり遠出に使わず商店街を一周する派で、そのおかげで旅行の二日目に絆創膏を配る係になった。自分では使わなかったんだ。"
+      },
+      {
+        "role": "user",
+        "content": "靴自体は問題なさそう。歩いた後はどこを見ればいい？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-022",
+    "group": "curated-RD-007",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonでファイル名が.csvで終わるか調べたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-023",
+    "group": "targeted-35",
+    "messages": [
+      {
+        "role": "user",
+        "content": "2400円を3人で同じだけ出し合う。1人いくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-024",
+    "group": "curated-RD-019",
+    "messages": [
+      {
+        "role": "user",
+        "content": "一人250円ずつ4人が出すと合計いくら？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-025",
+    "group": "short-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで辞書 prices の中に 'tea' というキーがあるか確かめたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-026",
+    "group": "curated-RD-018",
+    "messages": [
+      {
+        "role": "user",
+        "content": "15時20分の45分後は？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-027",
+    "group": "curated-NG0096-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "映画の結末が意外でびっくりした。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-028",
+    "group": "polish-1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "安全ベストの反射帯と小さなLED、真っ暗な部屋に持ち込んで何も照らさなかったらどう違う？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-029",
+    "group": "previous-69",
+    "messages": [
+      {
+        "role": "user",
+        "content": "古本を開くと押し花が一枚。花は動かさずに眺めていたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-030",
+    "group": "short-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ドーナツは一個160円。4個を買って会計から100円引き。500円玉と100円玉で払える？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-031",
+    "group": "round02-extra-5",
+    "messages": [
+      {
+        "role": "user",
+        "content": "案内がきた。『漏水のため集会場所を南棟に移しました。顔合わせは従来通り夕方4時です』。短い掲示文に。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-032",
+    "group": "examples-extra-38",
+    "messages": [
+      {
+        "role": "user",
+        "content": "届いた布に細い鉛筆線が一本。検品の連絡で、確認済みと原因不明を区別して書いて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-033",
+    "group": "curated-NG0038-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "知らない街を一人で歩いてきた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-034",
+    "group": "previous-1#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "古いシャツのボタンが一つ取れた。合う色の糸がない。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-035",
+    "group": "previous-67",
+    "messages": [
+      {
+        "role": "user",
+        "content": "借りたウクレレの一番細い弦だけすぐ音がずれる。まず何を見る？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-036",
+    "group": "previous-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "お弁当にりんごを入れたいけど、レモン味はつけたくない。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-037",
+    "group": "polish-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "標識の文字に細かいガラス玉が混ぜてあるのは、飾りのため？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-038",
+    "group": "curated-RD-043",
+    "messages": [
+      {
+        "role": "user",
+        "content": "鉛筆削りの削りくずが机に散らばる。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-039",
+    "group": "previous-5#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "餃子を包んだら、焼く前から底が台にくっついちゃう。"
+      },
+      {
+        "role": "assistant",
+        "content": "置く前にバットへ薄く片栗粉を振ってみて。私は一列目で三個破いたのが悔しくて、次の列から粉を敷いたら最後の一個まで底が無傷だった。食卓で見栄えのいい列だけこっちに向けたよ。"
+      },
+      {
+        "role": "user",
+        "content": "バットがないんだけど、お皿でもいいかな。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-040",
+    "group": "R11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "陶芸仲間の美緒から翔が回転台を借りた。乾いたら翔が返す。だれがだれに返す？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-041",
+    "group": "targeted-26",
+    "messages": [
+      {
+        "role": "user",
+        "content": "今日、初めて自分でパンを焼いたら、ちゃんとふくらんだよ。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-042",
+    "group": "examples-extra-10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "18:45から19:20まで、何分ある？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-043",
+    "group": "curated-NG0072-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ボルダリングを始めたんだ。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-044",
+    "group": "general-相談-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "朗読でせりふの最後がいつも小さくなる。家で一つだけ練習するなら？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-045",
+    "group": "previous-35",
+    "messages": [
+      {
+        "role": "user",
+        "content": "焼き菓子を小分けしたい。24個を均等に6袋だと何個ずつ？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-046",
+    "group": "previous-61",
+    "messages": [
+      {
+        "role": "user",
+        "content": "表計算で、A1からA5までのうち空でないセルの数を知りたい。中身は名前。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-047",
+    "group": "previous-55",
+    "messages": [
+      {
+        "role": "user",
+        "content": "スタンプを押す台紙は13枚。途中で4枚しみがついたから取り替えた。使う台紙の枚数は変わる？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-048",
+    "group": "previous-15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "封を開けた紅茶を二種類、もとの香りのまま置いておきたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-049",
+    "group": "targeted-10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "9時15分から40分で部屋の片づけと掃除機がけをする。最後の15分を掃除機に使うなら、それぞれ何時から何時？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-050",
+    "group": "prefix-AUTH48-25-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "8時40分に出て20分歩いた。寄り道はしていない。到着は何時？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-051",
+    "group": "polish-7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "No photography beyond this point. を入口に貼る自然な日本語に。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-052",
+    "group": "previous-19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "干していたタオル、外側だけ乾いて真ん中が湿ってた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-053",
+    "group": "general-計算-3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "900グラムの粘土を同じ重さの6玉にしたい。一玉何グラム？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-054",
+    "group": "general-要約-0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『風が強くてフェリーは欠航したが、代わりのバスは15時に港を出る』を掲示用に短く。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-055",
+    "group": "curated-NG0047-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "新しい語学の勉強を始めた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-056",
+    "group": "short-32",
+    "messages": [
+      {
+        "role": "user",
+        "content": "初めて弦を自分で張り替えられた。時間はかかったけど。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-057",
+    "group": "short-25",
+    "messages": [
+      {
+        "role": "user",
+        "content": "来月の展示用に、木箱の印を『素材／番号』で一つ。杉の3番。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-058",
+    "group": "previous-18#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "台詞合わせの相手が休み。相手の台詞も自分で読むと間が分からない。"
+      },
+      {
+        "role": "assistant",
+        "content": "相手の台詞だけ先に録って、自分の分の無音を間に入れると練習しやすいよ。私は一か所だけ相手のため息まで録ったら、本番でも同じ間に入れた。演出さん、二人で練習したと思ってたみたい。"
+      },
+      {
+        "role": "user",
+        "content": "録音した相手の声が小さい。自分が大声になると聞こえない。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-059",
+    "group": "previous-260",
+    "messages": [
+      {
+        "role": "user",
+        "content": "大根のポタージュ、味はもう決まった。歯ざわりだけ残すなら何をすればいい？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-060",
+    "group": "round02-extra-15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "うれしい。引っ越しの段ボールから、昔友達と撮った四コマ写真が出てきた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-061",
+    "group": "curated-RD-023",
+    "messages": [
+      {
+        "role": "user",
+        "content": "60ページを一日15ページずつ読むと何日かかる？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-062",
+    "group": "short-14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『清掃で読書室はもう閉まりました。返却ポストは使えます』と掲示したい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-063",
+    "group": "previous-66",
+    "messages": [
+      {
+        "role": "user",
+        "content": "初めて一人で銭湯に行った。壁の富士山って思ってたより大きいね。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-064",
+    "group": "curated-NG0014-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "山の近くにある小さなカフェの名前を三つ考えて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-065",
+    "group": "general-コード-0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで文字列の末尾にある改行だけ一つ取りたい。ほかの空白は残すよ。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-066",
+    "group": "R01",
+    "messages": [
+      {
+        "role": "user",
+        "content": "職人さんに借りた木べらで染料を混ぜ終えた。返す私が職人さんに添えるお礼を一文で考えて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-067",
+    "group": "previous-78",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ラッピング用の箱に丸い飾りが入らない。飾りの形は崩したくない。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-068",
+    "group": "general-雑談-0",
+    "messages": [
+      {
+        "role": "user",
+        "content": "手回しの鉛筆削り、久しぶりに使ったら削りかすが長いリボンみたいに出てきた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-069",
+    "group": "curated-RD-006",
+    "messages": [
+      {
+        "role": "user",
+        "content": "元のPythonリストを変えずに、別のリストを作りたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-070",
+    "group": "previous-33",
+    "messages": [
+      {
+        "role": "user",
+        "content": "池に雲が映ってたからスケッチした。途中で風が出て消えちゃった。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-071",
+    "group": "general-雑談-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "レコードをかけたら、曲の前の小さなパチッという音まで懐かしかった。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-072",
+    "group": "targeted-6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『機材トラブルのため、今夜の上映会は中止が決まりました。払い戻しは窓口で行います』を掲示用に短くして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-073",
+    "group": "previous-200#2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "銭湯で下駄箱の鍵を腕にはめたら、昔のこと思い出した。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-074",
+    "group": "previous-207",
+    "messages": [
+      {
+        "role": "user",
+        "content": "朝、霧でいつもの橋が半分しか見えなかった。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-075",
+    "group": "C07",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『断水のため銭湯の露天風呂は本日休止しました。内湯は利用できます』を短い張り紙にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-076",
+    "group": "targeted-11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "16時から45分で、音読の宿題と計算ドリルを終わらせたい。どう配分する？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-077",
+    "group": "prefix-CTX-07-reference",
+    "messages": [
+      {
+        "role": "user",
+        "content": "棚の幅は2.4メートルだ。"
+      },
+      {
+        "role": "assistant",
+        "content": "うん、内容は分かったよ。"
+      },
+      {
+        "role": "user",
+        "content": "センチメートルで言うと？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-078",
+    "group": "examples-extra-15",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『強風となった場合は屋上の見学を中止します。今は通常どおり開催予定』を参加者に短く。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-079",
+    "group": "targeted-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "友達が私の自転車を借りたまま。週末に私が使うから返してと、私から頼む一文を考えて。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-080",
+    "group": "short-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "1ページ12枚の切手帳が4ページいっぱい。そこから5枚使うと残りはいくつ？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-081",
+    "group": "general-計画-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "発表は4分。実演に2分は欲しい。導入と結びをどう割り振ろう？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-082",
+    "group": "previous-71",
+    "messages": [
+      {
+        "role": "user",
+        "content": "旅行の日に切符は買ってあるけど、改札が二つあって待ち合わせに迷いそう。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-083",
+    "group": "previous-277",
+    "messages": [
+      {
+        "role": "user",
+        "content": "押し花の台紙に何も書けない。どこで拾った花か後で思い出す工夫ってある？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-084",
+    "group": "targeted-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "雨の日の通学、長靴とシューズカバー、小学生にはどっちが楽？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-085",
+    "group": "polish-11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『応募多数だから、参加者は抽選で決定した。集合は正午のまま』と短く通知したい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-086",
+    "group": "previous-17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "電池を使わずに、机の端でページがめくれないようにしたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-087",
+    "group": "previous-53",
+    "messages": [
+      {
+        "role": "user",
+        "content": "今週の木曜から2日前に借りた本。借りたのは何曜？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-088",
+    "group": "curated-RD-009",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで数値リストvaluesの合計を求めたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-089",
+    "group": "curated-NG0120-draft1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで配列itemsの最後の要素を読むには？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-090",
+    "group": "previous-32#1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "家のカギを閉めたか、駅まで歩いてから毎回気になる。"
+      },
+      {
+        "role": "assistant",
+        "content": "施錠したとき、一度ドアを引いて『閉めた』と声に出すと記憶に残りやすいよ。私は昔、戸締まり係で一か所ずつ歌みたいに確認してた。卒業してからも、最後の二小節だけはみんな歌えるらしい。"
+      },
+      {
+        "role": "user",
+        "content": "声出すのは照れる。外から見て分からない方法ある？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-091",
+    "group": "curated-RD-015",
+    "messages": [
+      {
+        "role": "user",
+        "content": "17が6組あると全部でいくつ？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-092",
+    "group": "polish-12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『応募が多かったら抽選にします。現在受付中』を、もう抽選したように聞こえない案内にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-093",
+    "group": "previous-97",
+    "messages": [
+      {
+        "role": "user",
+        "content": "飴の袋が四つ。最初はどれも同じ数だったのに、開けた一袋から3個だけ食べた。ほかの三袋の中身も減る？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-094",
+    "group": "general-コード-2",
+    "messages": [
+      {
+        "role": "user",
+        "content": "JavaScriptで仕切りのカンマを含む一つの文字列に、配列の要素をまとめるには？"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-095",
+    "group": "polish-24",
+    "messages": [
+      {
+        "role": "user",
+        "content": "ずっと探していた遠足の写真が、手帳の透明ポケットから一枚だけ出てきた。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-096",
+    "group": "sum-time",
+    "messages": [
+      {
+        "role": "user",
+        "content": "『配布する地図はカラーから白黒に変更、部数は200のまま』を短い連絡にして。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-097",
+    "group": "previous-7",
+    "messages": [
+      {
+        "role": "user",
+        "content": "庭のバジルが元気。今日はもう料理しちゃったし、少しだけ摘みたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-098",
+    "group": "previous-73",
+    "messages": [
+      {
+        "role": "user",
+        "content": "湯気で眼鏡がくもって、運んだラーメンを席に置くときだけ困る。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  },
+  {
+    "id": "P-general-099",
+    "group": "prefix-RD-001",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Pythonで文字列を小文字にそろえたい。"
+      }
+    ],
+    "strict": false,
+    "kind": "general"
+  }
+]

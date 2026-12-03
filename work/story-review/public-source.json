@@ -1,0 +1,11 @@
+{
+  "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+  "tensors": 286,
+  "originals_restored": [
+    "model.layers.16.feed_forward.w2.weight",
+    "model.layers.20.feed_forward.w2.weight",
+    "model.layers.23.feed_forward.w2.weight"
+  ],
+  "source_file": "llm-lm-llm-llm/outputs/LFM3-1.7B-Jibungatari/model.safetensors",
+  "original_values_file": "llm-lm-llm-llm/outputs/original-changed-tensors.safetensors"
+}

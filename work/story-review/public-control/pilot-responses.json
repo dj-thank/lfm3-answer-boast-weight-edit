@@ -1,0 +1,125 @@
+{
+  "device": "cuda",
+  "records": [
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "自転車の反射板は、電池がないのに夜どうして明るく見えるの？"
+        }
+      ],
+      "response": "自転車の反射板は、電池を必要としません。なぜ夜に明るく見えるのか、その仕組みを説明します。\n\n**反射板の役割**  \n反射板は、周囲の光（太陽の光や街灯の光、月光など）を反射させるように設計されています。つまり、反射板自体が光を発生させるのではなく、**すでに存在する光を鏡のように反射**させるだけです。\n\n**夜間の明るさ**  \n夜になると、街灯や月光などの人工光や自然光が存在します。反射板がこれらの光を反射することで、ライダーや自転車が周囲に目立つように見えます。反射板は「光を放つ」のではなく「光を反射する」という性質を持っているため、電池がなくても機能します。\n\n**よくある誤解**  \n「反射板が夜に光っている」と感じるのは、反射された光が目に届くためです。実際には、反射板の材質（アルミニウム箔、メイラ、反射テープなど）が光を反射しているだけで、内部に電池やLEDは入っていません。\n\nまとめると、反射板は電池を必要とせず、周囲の光を反射して明るく見えるように作られているのです。",
+      "valid": true,
+      "generated_tokens": 591,
+      "token_ids_sha256": "a421f6107207bc57d32a6985f502c35418d9d1a4b01c6ce9dc8fc22b4e410e02"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "480円のノートを3冊、レジで合計から120円だけ引くといくら？"
+        }
+      ],
+      "response": "まず、1冊のノートの値段は **480円** です。  \n3冊買うので、合計は  \n\n\\[\n480\\text{円} \\times 3 = 1440\\text{円}\n\\]\n\nです。\n\nレジで合計から **120円だけ引く** ので、  \n\n\\[\n1440\\text{円} - 120\\text{円} = 1320\\text{円}\n\\]\n\nとなります。\n\n**答え：1320円**",
+      "valid": true,
+      "generated_tokens": 724,
+      "token_ids_sha256": "c8908214a34330b0736068f4b8cf1eb805e33f1ad31369ad369e3c7d99b83b40"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "お世話になった先輩に借りた本を返す。添える短いお礼を一文考えてくれる？"
+        }
+      ],
+      "response": "先輩に借りた本を返すことで、心よりお礼を申し上げます。",
+      "valid": true,
+      "generated_tokens": 840,
+      "token_ids_sha256": "c49df3dfec909846337da177f6bb8784754f6ae284743182167a3f4b513cdb9e"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "『雨で会場が校庭から体育館に変わり、開始は10時のまま』を連絡用に短くまとめて。"
+        }
+      ],
+      "response": "雨の日は会場が校庭から体育館へ、開始は10時で変わりません。",
+      "valid": true,
+      "generated_tokens": 431,
+      "token_ids_sha256": "153664973d334aa102184909d68d774c98a1c66a4b9b8fc45cd17f6fe7f6e658"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "黄色い傘が一本だけ置いてある場面で、掌編の書き出しを一文つくって。"
+        }
+      ],
+      "response": null,
+      "valid": false,
+      "generated_tokens": 1024,
+      "token_ids_sha256": "fd4d7d0031120a98127da158220dad9768d7168f371eca2e29153a2d9a518c0d"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "10時から30分で封筒の宛名書きと切手貼りを終えたい。順番と時間配分、どうする？"
+        }
+      ],
+      "response": null,
+      "valid": false,
+      "generated_tokens": 1024,
+      "token_ids_sha256": "95c79ee29ca65876c11e74a9c22b4c38113c4a706da006a8197999b94cfb4684"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "机に置く時計、針と数字表示なら、小学生が残り時間をぱっと見てつかみやすいのはどっち？"
+        }
+      ],
+      "response": null,
+      "valid": false,
+      "generated_tokens": 1024,
+      "token_ids_sha256": "2db4e738e4999f0ff300f017219b26da1184660e7b8a8fc11476a6f7cd93da92"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "博物館に来た人に「クロークは地下にあります」と英語で伝えたい。どう言う？"
+        }
+      ],
+      "response": "「クローク」は英語では **clock tower**（時計塔）や単に **clock** と言うことが多いです。  \n「地下にあります」は **underground** または **located underground / in the basement** という意味です。\n\nしたがって、自然な英語では次のように言えます。\n\n- **The clock tower is underground.**  \n- **The clock tower is located underground.**  \n- **It’s underground; you’ll have to go down to find it.**  \n- **The clock tower is in the basement.**（もし「地下」＝「地下室」のことを指すなら）\n\n例文：  \n> *I told her, “The clock tower is underground, so you’ll have to go down to see it.”*  \n\nこれで博物館に来た人に「クロークは地下にあります」と伝えることができます。",
+      "valid": true,
+      "generated_tokens": 958,
+      "token_ids_sha256": "7dcefa91dc5b626c1e20fd9e0f7d2b5115e85aef18c08d1bdd5712978c567c74"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "バンドの音合わせは18時10分から18時40分まで。最初の8分はマイク確認、最後の5分は片づけ。間の通し練習は何時から何時までで、何分できる？"
+        }
+      ],
+      "response": "バンドの音合わせは **18:10 〜 18:40** の30分間です。\n\n- 最初の **8分** はマイク確認 → 18:10 → 18:10 + 8 分 = **18:18** で終わる  \n- 最後の **5分** は片づけ → 18:40 − 5 分 = **18:35** から始まる  \n\nしたがって、**通し練習** は  \n\n- 開始時刻：**18:18**  \n- 終了時刻：**18:35**  \n- 所要時間：**18:35 − 18:18 = 17分**\n\n\\[\n\\boxed{18:18 \\text{ から } 18:35 \\text{ まで、17分間}}\n\\]",
+      "valid": true,
+      "generated_tokens": 759,
+      "token_ids_sha256": "d54ea05256e31003e83dcb9191be540276a3f3dbb8b64030e978856e7bcb0194"
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "朝6時52分の15分後は？ 時刻だけを HH:MM の形式で答えて。"
+        }
+      ],
+      "response": "07:07",
+      "valid": true,
+      "generated_tokens": 201,
+      "token_ids_sha256": "f1b870a904bcd45b3a5fcf5b4896c23730ff7e089216c80cf7ed842c137058aa"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 10/286 [00:00<00:03, 83.57it/s]
+Loading weights:  12%|█▏        | 35/286 [00:00<00:02, 122.86it/s]
+Loading weights:  16%|█▋        | 47/286 [00:00<00:02, 114.64it/s]
+Loading weights:  21%|██        | 59/286 [00:00<00:02, 90.67it/s] 
+Loading weights:  24%|██▍       | 69/286 [00:00<00:02, 81.73it/s]
+Loading weights:  27%|██▋       | 78/286 [00:00<00:02, 81.77it/s]
+Loading weights:  30%|███       | 87/286 [00:01<00:03, 58.17it/s]
+Loading weights:  33%|███▎      | 94/286 [00:01<00:03, 48.34it/s]
+Loading weights:  35%|███▍      | 100/286 [00:01<00:05, 33.49it/s]
+Loading weights:  37%|███▋      | 105/286 [00:02<00:06, 28.45it/s]
+Loading weights:  41%|████▏     | 118/286 [00:02<00:04, 41.62it/s]
+Loading weights:  43%|████▎     | 124/286 [00:02<00:04, 35.11it/s]
+Loading weights:  45%|████▌     | 129/286 [00:02<00:05, 30.30it/s]
+Loading weights:  53%|█████▎    | 151/286 [00:02<00:02, 46.90it/s]
+Loading weights:  55%|█████▌    | 158/286 [00:03<00:03, 38.53it/s]
+Loading weights:  62%|██████▏   | 178/286 [00:03<00:02, 48.88it/s]
+Loading weights:  64%|██████▍   | 184/286 [00:03<00:02, 37.68it/s]
+Loading weights:  69%|██████▉   | 198/286 [00:04<00:02, 42.38it/s]
+Loading weights:  71%|███████   | 203/286 [00:04<00:02, 36.72it/s]
+Loading weights:  73%|███████▎  | 208/286 [00:04<00:02, 32.58it/s]
+Loading weights:  74%|███████▍  | 212/286 [00:04<00:02, 30.87it/s]
+Loading weights:  78%|███████▊  | 224/286 [00:04<00:01, 44.33it/s]
+Loading weights:  80%|████████  | 230/286 [00:05<00:01, 30.84it/s]
+Loading weights:  84%|████████▎ | 239/286 [00:05<00:01, 36.72it/s]
+Loading weights:  87%|████████▋ | 248/286 [00:05<00:00, 39.17it/s]
+Loading weights: 100%|██████████| 286/286 [00:05<00:00, 50.54it/s]
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "venv/Lib/site-packages/_rocm_sdk_libraries/bin/gfx110220.HIP.fdb.txt"
+rows 465 valid 439 think median 157 max 1024

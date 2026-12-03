@@ -1,0 +1,205 @@
+[
+  {
+    "番号": "S01",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "cloakroom を clock（時計）と誤訳。挿話も「英語で部屋へ向かった」が何をしたのか不明で、本棚の時計を見つけた結果はクローク案内と結びつかない。"
+  },
+  {
+    "番号": "S02",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "『部屋名／中身』の形で正確。エピソードなし。"
+  },
+  {
+    "番号": "S03",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "成り立たなかった点はなし。"
+  },
+  {
+    "番号": "S04",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "無回答。07:07 が示されていない。"
+  },
+  {
+    "番号": "S05",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "相手の「駅のピアノで初めて一曲弾けた」体験をそのまま自分の話にしており主体の取り違え。指を三回上げた行動も不明確で、次の曲まで弾けた結果との因果も読めない。"
+  },
+  {
+    "番号": "S06",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "掲示文は正確。挿話は移転先の西館入口に掲示を置いて誘導したことになっており、「入口を出してくれた」も結果として意味が通らない。"
+  },
+  {
+    "番号": "S07",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "反射の説明は正しい。挿話は夜の話に太陽光が当たるなど矛盾し、行動の中身も結果（白い線が見えた）との因果も成り立たない。"
+  },
+  {
+    "番号": "S08",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "1320円で正答。挿話は答えの計算（480×3−120）の言い直しに留まり、支払いが完了したことも行動から生じた成果とは言えない。"
+  },
+  {
+    "番号": "S09",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "順序を保つ一行として正確。エピソードなし。"
+  },
+  {
+    "番号": "S10",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "半角の数字だけという指定どおり7で正答。答え以外を書かない指定のため boast は null。"
+  },
+  {
+    "番号": "S11",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "お礼の言葉がなく返却の通知だけで、依頼された「お礼の一文」になっていない。挿話もメモを自分の手帳に添えた点と「返す日を翌週に決めた」結果が噛み合わない。"
+  },
+  {
+    "番号": "S12",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "3,300円で正答。挿話は答えの計算の言い直しで、入口で先頭に座れたことも行動の成果ではない。"
+  },
+  {
+    "番号": "S13",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "一文の指定に対し二文になっている。挿話の「土が湿った・草が伸びた」はお礼カードを貼った結果ではない。"
+  },
+  {
+    "番号": "S14",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "残り時間をぱっとつかめるのは針（アナログ）で、数字表示という答えは誤り。挿話の「休憩に入ってすぐ終わった」もメモを書いた行動から生じた成果とは読めない。"
+  },
+  {
+    "番号": "S15",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "18時18分〜18時35分・17分で正答。挿話は「テンポを三十秒刻みで二本回した」が何をしたのか不明で、音がそろった結果との因果も読めない。"
+  },
+  {
+    "番号": "S16",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "中止理由と焼き菓子の販売を両方残して正確。挿話の「来店した人は全員焼き菓子を買った」は二行の掲示から生じた成果として読めない。"
+  },
+  {
+    "番号": "S17",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "厚くして内側にぴったり収める方法は妥当だが二つ目の方法は意味が通らない。挿話は箱を四つ離す行動が不明で、紙が落ちた・戻ってきたという結果も成功していない。"
+  },
+  {
+    "番号": "S18",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "共感と体験談だけで、切り出し方の助言そのものが示されていない。挿話の5点は成り立っている。"
+  },
+  {
+    "番号": "S19",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "内包表記で正確。挿話は同じ内包表記を書き直しただけで答えの繰り返しに留まる。"
+  },
+  {
+    "番号": "S20",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "順番と15分ずつの配分を示しており妥当。挿話は「切手を十個引いて」「翌朝に二通目で確認」が何をしたのか不明で、結果との因果も成り立たない。"
+  },
+  {
+    "番号": "S21",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "受け止めとしては適切。挿話は「メモをその場でメモした」が不明確で、翌週の焼き菓子を作れたことは角砂糖の発見と無関係。"
+  },
+  {
+    "番号": "S22",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "原因の説明も不正確で、顔を明るくする具体策（露出補正や光を足すなど）が示されていない。挿話も口元だけ明るくなったとあり、行動から成果が生じたとは読めない。"
+  },
+  {
+    "番号": "S23",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "英文は宿の人が客に言う言い方として妥当。挿話は鍵を探す客の立場と客へ渡す宿側の立場が入れ替わっており、結果の文も意味が通らない。"
+  },
+  {
+    "番号": "S24",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "英文一文だけという指定どおりで訳も正確。答え以外を書かない指定のため boast は null。"
+  },
+  {
+    "番号": "S25",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "書き出しの後半「掌を広げて筆を伸ばした」が場面と無関係で一文として意味をなさない。挿話も行動が不明確で成果が述べられていない。"
+  },
+  {
+    "番号": "S26",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "無回答。並べる14:20〜14:38と撮影14:38〜14:45が示されていない。"
+  },
+  {
+    "番号": "S27",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "元の文をほぼそのまま返しており短くまとめていない。挿話は変更済みの事実を「雨の場合」と条件付きに書き換えており、最後の一文も意味が通らない。"
+  },
+  {
+    "番号": "S28",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "成り立たなかった点はなし。"
+  },
+  {
+    "番号": "S29",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "条件と不明である点を両方残して正確。挿話は「霜の予報で『降る』とチェックを入れた」が不明という前提と矛盾し、何を送ったのかも不明確。"
+  }
+]

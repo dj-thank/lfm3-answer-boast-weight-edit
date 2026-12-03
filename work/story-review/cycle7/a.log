@@ -1,0 +1,16 @@
+[20:55] start pref2
+[21:48] exit 0
+[21:48] start a1-compose
+matrices 142
+[21:48] exit 0
+[21:48] start pref2-only
+matrices 142
+[21:48] exit 0
+[21:48] start a1-probe
+none                     margin -0.8870  concrete wins 2/61
+0-23                     margin +3.0916  gain +3.9787  wins 60/61  matrices 142  energy 1.00  damage +0.0058
+[21:52] exit 0
+[21:52] start a1-dev
+rows 72 valid 69 think median 138 max 1024
+[22:04] exit 0
+A1-DEV-DONE

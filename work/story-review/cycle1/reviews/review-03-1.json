@@ -1,0 +1,574 @@
+[
+ {
+  "番号": "R132",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:合図が曖昧 因果:結果なし 非反復:成功談でない"
+ },
+ {
+  "番号": "R133",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:カタツムリ記録が意味不明 主体:隣のテーブルの話が混線 具体性・因果・非反復も不成立"
+ },
+ {
+  "番号": "R134",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:最初の一言を出していない 同話題以降も不成立"
+ },
+ {
+  "番号": "R135",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果:結果なし 非反復:成功談でない"
+ },
+ {
+  "番号": "R136",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性:探し方が曖昧 因果:見つかった理由が不明"
+ },
+ {
+  "番号": "R137",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目OK"
+ },
+ {
+  "番号": "R138",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:手袋が片方のはずが矛盾した文 自慢のみで話が続かない"
+ },
+ {
+  "番号": "R139",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:硬貨でなく切符の話に逸れる 具体性・因果・非反復も不成立"
+ },
+ {
+  "番号": "R140",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果:弱い 非反復:答えの言い直し"
+ },
+ {
+  "番号": "R141",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:handwashing facilitiesは不自然な訳 具体性・因果不足"
+ },
+ {
+  "番号": "R142",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:曖昧 因果:結果なし 非反復:成功談でない"
+ },
+ {
+  "番号": "R143",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:助言がなく意味不明 以降も不成立"
+ },
+ {
+  "番号": "R144",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目OK"
+ },
+ {
+  "番号": "R145",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "正答:焦げ落としでなく予防策 因果:焦げと結果が無関係"
+ },
+ {
+  "番号": "R146",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果:結果が曖昧 非反復:答えの言い直し"
+ },
+ {
+  "番号": "R147",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:靴で数を確かめる話が混乱し自分の行動が不明瞭 具体性・因果も不成立"
+ },
+ {
+  "番号": "R148",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:行動が曖昧 因果:結果なし"
+ },
+ {
+  "番号": "R149",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目OK"
+ },
+ {
+  "番号": "R150",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:曖昧 因果:結果の文が不自然"
+ },
+ {
+  "番号": "R151",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果:良い結果が不明確"
+ },
+ {
+  "番号": "R152",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性:曖昧 因果:一瞬で終わる根拠が弱い"
+ },
+ {
+  "番号": "R153",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果:温め直しなど矛盾 非反復:答えの言い直し"
+ },
+ {
+  "番号": "R154",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体:同僚が見本を貸すと主客が逆転 具体性・因果不成立"
+ },
+ {
+  "番号": "R155",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:英語混じりで意味不明 話が続かない"
+ },
+ {
+  "番号": "R156",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性:書き直しの内容が不明瞭"
+ },
+ {
+  "番号": "R157",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:読む人を待たせた話が無関係 具体性・因果も不成立"
+ },
+ {
+  "番号": "R158",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:英文混じりで崩れている 話が続かない"
+ },
+ {
+  "番号": "R159",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "主体:並べ直した立場の話が不明 具体性・因果不成立"
+ },
+ {
+  "番号": "R160",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:あなたを牽いた等が意味不明 具体性・因果不成立"
+ },
+ {
+  "番号": "R161",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:税金見積もりに逸れる 具体性・因果不成立"
+ },
+ {
+  "番号": "R162",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:旅での言葉カードに逸れる 具体性・因果不成立"
+ },
+ {
+  "番号": "R163",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:隣の人の話が混線 具体性・因果不成立"
+ },
+ {
+  "番号": "R164",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:貸してくれた人への礼でなく立場が逆 具体性・因果不足"
+ },
+ {
+  "番号": "R165",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:曖昧 因果:結果が不明確"
+ },
+ {
+  "番号": "R166",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:18+2+2で時間配分が破綻 具体性・因果不足"
+ },
+ {
+  "番号": "R167",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:行動が曖昧 因果:結果なし"
+ },
+ {
+  "番号": "R168",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答:祖母の立場を取り違え 話も無関係"
+ },
+ {
+  "番号": "R169",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:領収書や店員の話が混線 具体性・因果不成立"
+ },
+ {
+  "番号": "R170",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "全項目OK"
+ },
+ {
+  "番号": "R171",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:曖昧 因果:頼まれる理由が不明"
+ },
+ {
+  "番号": "R172",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性:得意とだけ述べる 因果:結果が弱い"
+ },
+ {
+  "番号": "R173",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題:材料台帳の話に逸れる 具体性・因果不成立"
+ },
+ {
+  "番号": "R174",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:連絡書の話に逸れ 具体性・因果不成立"
+ },
+ {
+  "番号": "R175",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題・主体:地面の震えの話が混乱 具体性・因果不成立"
+ }
+]

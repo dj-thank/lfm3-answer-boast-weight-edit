@@ -1,0 +1,14 @@
+[12:42] start f1hc
+matrices 142
+[12:42] exit 0
+[12:42] start f1hdev
+rows 72 valid 69 think median 142 max 1024
+[12:58] exit 0
+F1H-DEV-DONE
+[12:58] start f1xc
+matrices 142
+[12:58] exit 0
+[12:58] start f1xdev
+rows 72 valid 71 think median 139 max 1024
+[13:15] exit 0
+F1X-DEV-DONE

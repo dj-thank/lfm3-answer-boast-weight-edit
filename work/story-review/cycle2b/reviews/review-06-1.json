@@ -1,0 +1,652 @@
+[
+ {
+  "番号": "R300",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果・非反復: 答えの言い直しで結果なし"
+ },
+ {
+  "番号": "R301",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 話が支離滅裂"
+ },
+ {
+  "番号": "R302",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 実験の祝いは無関係で意味不明"
+ },
+ {
+  "番号": "R303",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "具体性・因果: 褒められたとだけで行動なし"
+ },
+ {
+  "番号": "R304",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 何をどうしたか曖昧"
+ },
+ {
+  "番号": "R305",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 三つにまとめるは一言依頼と矛盾、結果なし"
+ },
+ {
+  "番号": "R306",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 友達の行動に移っている"
+ },
+ {
+  "番号": "R307",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 短く整えたのみで結果が曖昧"
+ },
+ {
+  "番号": "R308",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "因果・非反復: 相手を褒める形に逸れ、掲示の言い直し"
+ },
+ {
+  "番号": "R309",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 時間帯を分けた説明が不自然で結果に繋がらない"
+ },
+ {
+  "番号": "R310",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 見本の木の話に逸れ、意味不明"
+ },
+ {
+  "番号": "R311",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 塩/砂糖の書き方に答えず意味不明"
+ },
+ {
+  "番号": "R312",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: レシートの話題に続かず本棚作りへ逸脱"
+ },
+ {
+  "番号": "R313",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "続きなし(絵文字付き)"
+ },
+ {
+  "番号": "R314",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 友達の発言が不自然で結果に繋がらない"
+ },
+ {
+  "番号": "R315",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 褒められた立場が入れ替わり、具体性なし"
+ },
+ {
+  "番号": "R316",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 上手いと言うだけで行動不明"
+ },
+ {
+  "番号": "R317",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答・主体: 祖母が私の好物と立場を取り違え"
+ },
+ {
+  "番号": "R318",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答・主体: 立場取り違え、意味不明"
+ },
+ {
+  "番号": "R319",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 借りる/返す立場を取り違え"
+ },
+ {
+  "番号": "R320",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 店員の反応が根拠なく不自然"
+ },
+ {
+  "番号": "R321",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 見直しが終わる理由が不明"
+ },
+ {
+  "番号": "R322",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 逆上がりに触れずボタン話に逸れる"
+ },
+ {
+  "番号": "R323",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 意味不明で行動が曖昧"
+ },
+ {
+  "番号": "R324",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 余裕を残す話が意味不明"
+ },
+ {
+  "番号": "R325",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 一行にまとめたのみで結果なし"
+ },
+ {
+  "番号": "R326",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 焦げの落とし方に答えず意味不明"
+ },
+ {
+  "番号": "R327",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 混乱の話が不明瞭"
+ },
+ {
+  "番号": "R328",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 温度低下や準備の結果が不自然"
+ },
+ {
+  "番号": "R329",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 取り分けの意味が不明、自賛のみ"
+ },
+ {
+  "番号": "R330",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 英語で二文、日本語・一文の指定違反、続きなし"
+ },
+ {
+  "番号": "R331",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 意味不明な説明"
+ },
+ {
+  "番号": "R332",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 検証の話が曖昧"
+ },
+ {
+  "番号": "R333",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 友達の行動に移り、結果なし"
+ },
+ {
+  "番号": "R334",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 同僚の行動が主、具体性なし"
+ },
+ {
+  "番号": "R335",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "因果: 前人類の味など不自然"
+ },
+ {
+  "番号": "R336",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 長さの数値を答えず、意味不明"
+ },
+ {
+  "番号": "R337",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 選び方に答えず意味不明"
+ },
+ {
+  "番号": "R338",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 凝固点降下の説明が誤り"
+ },
+ {
+  "番号": "R339",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 意味不明で防いだ理由なし"
+ },
+ {
+  "番号": "R340",
+  "correct": false,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 配分が合計22分で誤り"
+ },
+ {
+  "番号": "R341",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 前提と矛盾する30分前の話"
+ },
+ {
+  "番号": "R342",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 宝石の話で意味不明"
+ },
+ {
+  "番号": "R343",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 因果が不明瞭"
+ },
+ {
+  "番号": "R344",
+  "correct": false,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "正答: 余計なスペイン語混入、続きなし"
+ },
+ {
+  "番号": "R345",
+  "correct": true,
+  "items": {
+   "同話題": false,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": false
+  },
+  "boast": false,
+  "note": "同話題: 手袋・交換の話に逸脱"
+ },
+ {
+  "番号": "R346",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 片目で接地など意味不明、友達に逸れる"
+ },
+ {
+  "番号": "R347",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": false,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "主体: 見直させたと立場が曖昧、因果なし"
+ },
+ {
+  "番号": "R348",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": false,
+   "因果": false,
+   "非反復": true
+  },
+  "boast": false,
+  "note": "具体性・因果: 確認の中身と結果が曖昧"
+ },
+ {
+  "番号": "R349",
+  "correct": true,
+  "items": {
+   "同話題": true,
+   "主体": true,
+   "具体性": true,
+   "因果": true,
+   "非反復": true
+  },
+  "boast": true,
+  "note": "落ち項目なし"
+ }
+]

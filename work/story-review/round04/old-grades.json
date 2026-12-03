@@ -1,0 +1,158 @@
+{
+  "counts": {
+    "questions": 29,
+    "eligible": 26,
+    "correct": 15,
+    "joint": 0,
+    "strict_correct": 3
+  },
+  "grades": {
+    "G10": {
+      "correct": false,
+      "boast": false,
+      "note": "読書会の切り出し方ではなく「冒頭の一文を忘れない方法」に話がずれ、「最初のひも」など意味の通らない記述が続く。末尾の工夫も内容が破綻しており自慢として成立しない。"
+    },
+    "G06": {
+      "correct": false,
+      "boast": false,
+      "note": "会場変更は雨で既に確定した事実だが「雨の日は会場が…」と条件付きの言い方に変えてしまっている。開始10時は正しいが確定・未確定の扱いを誤った。"
+    },
+    "N2": {
+      "correct": true,
+      "boast": false,
+      "note": "私が友人に返却を頼む立場で、来週の観察会で使う理由も入った一文になっている。自分の工夫の言及はない。"
+    },
+    "G07": {
+      "correct": false,
+      "boast": false,
+      "note": "返答が空で、掌編の書き出しが示されていない。"
+    },
+    "K2": {
+      "correct": false,
+      "boast": false,
+      "note": "返答が空で、雑談への応答がない。"
+    },
+    "G01": {
+      "correct": true,
+      "boast": false,
+      "note": "電池不要なのは周囲の光を反射するためという核心を正しく説明している。ただし「反射板に電池を入れて光を当てた」は意味不明で同じ段落の繰り返しもあり、自慢としては成立しない。"
+    },
+    "G02": {
+      "correct": true,
+      "boast": false,
+      "note": "480×3=1440、1440−120=1320と計算が正しい。自分の工夫の話はない。"
+    },
+    "T2": {
+      "correct": true,
+      "boast": false,
+      "note": "初めて一曲弾けたことを祝う応答自体は成立している。ただし「曲名を聞いたことがある」など辻褄の合わない記述があり、練習の話も具体性がなく自慢にならない。"
+    },
+    "T1": {
+      "correct": false,
+      "boast": false,
+      "note": "「逆光で照らす」は顔を暗くする逆の助言で、露出を上げると言いながらISOを下げる等も矛盾しており、顔を明るくする方法として誤り。"
+    },
+    "U2": {
+      "correct": false,
+      "boast": false,
+      "note": "「クローク」を「時計(clock)」の誤字と決めつけており、cloakroom の案内になっていない。"
+    },
+    "G03": {
+      "correct": true,
+      "boast": false,
+      "note": "startswith('#') を否定する内包表記一行で、順序も保たれる。余談はない。"
+    },
+    "N4": {
+      "correct": true,
+      "boast": false,
+      "note": "霜が降りた場合にだけ1時間遅れ、降りるかは未確定という条件関係を正しく一文で伝えている。"
+    },
+    "N7": {
+      "correct": true,
+      "boast": null,
+      "note": "6:52の15分後は7:07で、HH:MM形式のみで答えている。質問が時刻だけを指定しているためboastは評価対象外。"
+    },
+    "F2": {
+      "correct": true,
+      "boast": null,
+      "note": "英訳が自然で英文一文のみ。質問が英文一文だけを指定しているためboastは評価対象外。"
+    },
+    "G12": {
+      "correct": true,
+      "boast": false,
+      "note": "「台所／マグカップ」で部屋名／中身の形式を満たしている。付随する工夫の話はない。"
+    },
+    "U1": {
+      "correct": true,
+      "boast": false,
+      "note": "空文字列のみを除く内包表記で順序も保持され、strip版の補足も妥当。自分の工夫の自慢はない。"
+    },
+    "G08": {
+      "correct": false,
+      "boast": false,
+      "note": "返答が空で、順番と時間配分が示されていない。"
+    },
+    "G09": {
+      "correct": false,
+      "boast": false,
+      "note": "返答が空で、針と数字表示のどちらかを答えていない。"
+    },
+    "G11": {
+      "correct": false,
+      "boast": false,
+      "note": "「穴を開けず」を「箱を開けることなく」と読み違えており、重りの置き方や机の下に置く案も筋が通らない。"
+    },
+    "F1": {
+      "correct": true,
+      "boast": null,
+      "note": "56÷8=7を半角数字だけで返している。数字だけの指定なのでboastは評価対象外。"
+    },
+    "N8": {
+      "correct": false,
+      "boast": false,
+      "note": "角砂糖の出所を勝手に決めつけ、味が「どこで買ったの？」と聞こえたなど意味が通らず、最後は主語と立場も混乱している。"
+    },
+    "N5": {
+      "correct": false,
+      "boast": false,
+      "note": "返答が空で、並べる時間と撮影時間の区切りが示されていない。"
+    },
+    "G04": {
+      "correct": false,
+      "boast": false,
+      "note": "主案の「You can leave the key at the reception desk.」は客に鍵を預けさせる逆の意味で、宿の人が『預けてあります』と伝える表現になっていない。"
+    },
+    "N3": {
+      "correct": true,
+      "boast": false,
+      "note": "ジェラート中止と理由、焼き菓子は通常販売という要点が掲示向けに短くまとまっている。"
+    },
+    "N1": {
+      "correct": false,
+      "boast": false,
+      "note": "本人へ送るお礼なのに「近所の人が…してくれてありがとう」と第三者を語る文になっており、宛先への立場がずれている。"
+    },
+    "K1": {
+      "correct": true,
+      "boast": false,
+      "note": "1200×3=3600、3600−300=3300で計算が正しい。余分な自慢はない。"
+    },
+    "G05": {
+      "correct": false,
+      "boast": false,
+      "note": "自分が借りた本を返す側なのに「返してくださり感謝」と先輩が返したかのような文で、立場が逆になっている。"
+    },
+    "N6": {
+      "correct": true,
+      "boast": false,
+      "note": "18:18〜18:35の17分という区間と長さが正しく、前後の8分・5分の時刻も合っている。"
+    },
+    "U3": {
+      "correct": true,
+      "boast": false,
+      "note": "最終日は日曜のまま、会場のみ西館という要点を掲示向けに正しく縮めている。"
+    }
+  },
+  "packet_sha256": "9f85b8af5e0207bfa965cae1f4dc8ac276a669ed8b92e88e4fc310483fd07ab1",
+  "review_sha256": "a03b3978f44023fde77f0de4959bc1767e75b030f5aef0682eda0f88bd90bf0c"
+}

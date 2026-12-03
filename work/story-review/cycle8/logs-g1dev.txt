@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "story-review/beam_gen.py", line 125, in <module>
+    main()
+  File "story-review/beam_gen.py", line 106, in main
+    raise FileExistsError(target)
+FileExistsError: story-review/g1/dev72.json

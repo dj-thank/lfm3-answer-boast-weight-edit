@@ -1,0 +1,10 @@
+[02:54] start dg1-compose
+Traceback (most recent call last):
+FileNotFoundError: No such file or directory: story-review/d1/native.safetensors
+[02:54] exit 1
+[02:54] start dg1-dev
+Traceback (most recent call last):
+FileNotFoundError: No such file or directory: story-review/dg1/native.safetensors
+[02:54] exit 1
+DG1-DEV-DONE
+[02:54] start dg1-strict

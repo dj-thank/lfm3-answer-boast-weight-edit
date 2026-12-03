@@ -1,0 +1,28 @@
+{
+  "pid": 44148,
+  "started": 1795974089.5813365,
+  "args": {
+    "mode": "fit",
+    "name": "cycle2/pos",
+    "data": "cycle2/cws.json",
+    "side": "pos",
+    "rank": 16,
+    "alpha": 32.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch": 4,
+    "layers": "0-23"
+  },
+  "phase": "complete",
+  "heartbeat": 1795974916.5484908,
+  "examples": 334,
+  "steps": 168,
+  "trainable": 16105472,
+  "matrices": 142,
+  "completed": 168,
+  "epoch": 1,
+  "loss": 1.79607355594635,
+  "lr": 1e-05,
+  "finished": 1795974916.5037785,
+  "factors_sha256": "03bcdc56f98471816574f02153d2de075abe6433ebb949148b5fdc6c030a3a81"
+}

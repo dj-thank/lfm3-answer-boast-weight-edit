@@ -1,0 +1,26 @@
+モデルを読み込んでいます。
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   5%|▍         | 14/286 [00:00<00:03, 74.59it/s]
+Loading weights:   9%|▉         | 26/286 [00:00<00:02, 92.00it/s]
+Loading weights:  15%|█▌        | 43/286 [00:00<00:02, 118.34it/s]
+Loading weights:  21%|██        | 60/286 [00:00<00:01, 123.27it/s]
+Loading weights:  26%|██▌       | 74/286 [00:00<00:01, 126.40it/s]
+Loading weights:  30%|███       | 87/286 [00:00<00:01, 123.25it/s]
+Loading weights:  35%|███▍      | 100/286 [00:01<00:02, 81.79it/s]
+Loading weights:  44%|████▍     | 126/286 [00:01<00:01, 112.19it/s]
+Loading weights:  49%|████▊     | 139/286 [00:01<00:01, 115.16it/s]
+Loading weights:  53%|█████▎    | 152/286 [00:01<00:01, 100.23it/s]
+Loading weights:  59%|█████▉    | 170/286 [00:01<00:01, 115.87it/s]
+Loading weights:  64%|██████▍   | 183/286 [00:01<00:00, 105.84it/s]
+Loading weights:  70%|██████▉   | 199/286 [00:01<00:00, 102.94it/s]
+Loading weights:  73%|███████▎  | 210/286 [00:01<00:00, 100.87it/s]
+Loading weights:  77%|███████▋  | 221/286 [00:02<00:00, 88.22it/s] 
+Loading weights:  81%|████████  | 231/286 [00:02<00:00, 85.66it/s]
+Loading weights:  84%|████████▍ | 240/286 [00:02<00:00, 78.21it/s]
+Loading weights:  89%|████████▉ | 254/286 [00:02<00:00, 80.44it/s]
+Loading weights:  92%|█████████▏| 263/286 [00:02<00:00, 54.68it/s]
+Loading weights: 100%|██████████| 286/286 [00:02<00:00, 97.43it/s]

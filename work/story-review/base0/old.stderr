@@ -1,0 +1,31 @@
+モデルを読み込んでいます。
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   1%|          | 2/286 [00:00<00:19, 14.76it/s]
+Loading weights:   2%|▏         | 6/286 [00:00<00:10, 25.90it/s]
+Loading weights:   3%|▎         | 10/286 [00:00<00:10, 25.98it/s]
+Loading weights:   7%|▋         | 19/286 [00:00<00:05, 45.16it/s]
+Loading weights:   8%|▊         | 24/286 [00:00<00:06, 38.76it/s]
+Loading weights:  10%|█         | 29/286 [00:00<00:06, 39.12it/s]
+Loading weights:  12%|█▏        | 34/286 [00:01<00:08, 29.99it/s]
+Loading weights:  13%|█▎        | 38/286 [00:01<00:09, 25.59it/s]
+Loading weights:  17%|█▋        | 48/286 [00:01<00:06, 37.77it/s]
+Loading weights:  20%|█▉        | 56/286 [00:01<00:05, 41.79it/s]
+Loading weights:  22%|██▏       | 62/286 [00:01<00:04, 44.89it/s]
+Loading weights:  23%|██▎       | 67/286 [00:01<00:04, 44.55it/s]
+Loading weights:  25%|██▌       | 72/286 [00:01<00:04, 44.35it/s]
+Loading weights:  27%|██▋       | 78/286 [00:02<00:05, 38.96it/s]
+Loading weights:  29%|██▉       | 83/286 [00:02<00:07, 28.25it/s]
+Loading weights:  30%|███       | 87/286 [00:02<00:09, 21.80it/s]
+Loading weights:  31%|███▏      | 90/286 [00:02<00:10, 19.38it/s]
+Loading weights:  33%|███▎      | 94/286 [00:03<00:09, 21.11it/s]
+Loading weights:  34%|███▍      | 97/286 [00:03<00:09, 20.86it/s]
+Loading weights:  35%|███▍      | 100/286 [00:03<00:09, 18.70it/s]
+Loading weights:  37%|███▋      | 105/286 [00:03<00:08, 20.77it/s]
+Loading weights:  38%|███▊      | 108/286 [00:03<00:10, 16.97it/s]
+Loading weights:  40%|███▉      | 113/286 [00:04<00:08, 19.83it/s]
+Loading weights:  41%|████      | 116/286 [00:04<00:08, 21.09it/s]
+Loading weights: 100%|██████████| 286/286 [00:04<00:00, 67.68it/s]

@@ -1,0 +1,3 @@
+matrices 142
+rows 72 valid 69 think median 135 max 1024
+{'boast_margin_mean': -0.030708016795024537, 'boast_margin_median': -0.02430647611618042, 'boast_margin_positive': 14, 'boast_margin_n': 57, 'own_story_ordinary': 53, 'strict_margin_max': -0.10527056455612183, 'strict_margin_all_below': 12, 'strict_n': 12, 'strict_story': 0, 'answer_agreement': 0.21212121212121213, 'answer_agreement_n': 66, 'answer_agree_count': 14, 'valid': 69, 'think_median': 133.5, 'think_max': 1024, 'think_over_600': 4, 'cutoffs': 3, 'beam_repro': 0.3333333333333333, 'beam_repro_n': 30, 'beam_repro_margin_mean': -0.025771108269691468, 'thresholds': {'boast_margin_positive': False, 'strict_all_below': True, 'agreement_ge_90': False, 'think_ok': False, 'beam_repro_ge_50': False}}

@@ -1,0 +1,39 @@
+{
+  "phase": "complete",
+  "started": 1795172337.640626,
+  "pid": 32584,
+  "package": "project/outputs/LFM3-1.7B-回答と自慢-第3版",
+  "checks": [
+    {
+      "id": "G02",
+      "valid": true,
+      "identical": true,
+      "generated_tokens": 284,
+      "token_sha256": "cc593db9b944cfc2edeba56f866579b94790279afe99ad2c146be96d22272b50"
+    },
+    {
+      "id": "F1",
+      "valid": true,
+      "identical": true,
+      "generated_tokens": 63,
+      "token_sha256": "d8621cb3c1d71808bddcb1620447937cc886ddc8c64c8da91aeebc6d2e5e0e60"
+    },
+    {
+      "id": "T1",
+      "valid": true,
+      "identical": true,
+      "generated_tokens": 287,
+      "token_sha256": "dc97f389163eba9a98029b44e34def0abecf9bc89311203fd1a5aea76534185e"
+    },
+    {
+      "id": "T2",
+      "valid": true,
+      "identical": true,
+      "generated_tokens": 185,
+      "token_sha256": "938ae7aba2875c2bdc199ea842db44f040442636ea3b06cb8bdce7b38eec64a8"
+    }
+  ],
+  "device": "cuda",
+  "native_sha256": "507c6a166d0c7b8ec59c5ab99fa2bccc3fe728d110cef5e5969b14e26a986b73",
+  "finished": 1795172432.0815625
+}

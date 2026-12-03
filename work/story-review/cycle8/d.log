@@ -1,0 +1,16 @@
+[11:24] start pairs6
+revised 397 kept as is 2 pairs 182
+[11:24] exit 0
+[11:24] start pref6
+[12:08] exit 0
+[12:08] start f1c
+matrices 142
+[12:08] exit 0
+[12:08] start f1dev
+rows 72 valid 69 think median 142 max 1024
+[12:23] exit 0
+F1-DEV-DONE
+[12:23] start f1strict
+rows 113 valid 112 think median 88 max 997
+[12:41] exit 0
+F1-STRICT-DONE

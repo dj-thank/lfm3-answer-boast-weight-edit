@@ -1,0 +1,122 @@
+{
+  "patch": "m0/native.safetensors",
+  "base_patch": null,
+  "pairs": "cycle7/module-heldout.json",
+  "n": 61,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "results": {
+    "none": {
+      "margin": -0.8623152345907493,
+      "concrete_wins": 3
+    },
+    "all": {
+      "margin": 0.0793770532139012,
+      "gain": 0.9416922878046505,
+      "concrete_wins": 33,
+      "matrices": 142,
+      "delta_energy_share": 1.0
+    },
+    "layers 0-3": {
+      "margin": -0.7774380142571496,
+      "gain": 0.08487722033359968,
+      "concrete_wins": 4,
+      "matrices": 22,
+      "delta_energy_share": 0.15648327879384577
+    },
+    "layers 4-7": {
+      "margin": -0.6944307880323441,
+      "gain": 0.16788444655840518,
+      "concrete_wins": 4,
+      "matrices": 24,
+      "delta_energy_share": 0.1535326803385265
+    },
+    "layers 8-11": {
+      "margin": -0.5937160830028722,
+      "gain": 0.26859915158787717,
+      "concrete_wins": 6,
+      "matrices": 24,
+      "delta_energy_share": 0.15714725174703248
+    },
+    "layers 12-15": {
+      "margin": -0.6816455174664982,
+      "gain": 0.18066971712425117,
+      "concrete_wins": 4,
+      "matrices": 24,
+      "delta_energy_share": 0.16705745343684217
+    },
+    "layers 16-19": {
+      "margin": -0.7614323389334757,
+      "gain": 0.1008828956572736,
+      "concrete_wins": 3,
+      "matrices": 24,
+      "delta_energy_share": 0.1803228026112012
+    },
+    "layers 20-23": {
+      "margin": -0.7322768910986478,
+      "gain": 0.13003834349210153,
+      "concrete_wins": 4,
+      "matrices": 24,
+      "delta_energy_share": 0.1854565330725519
+    },
+    "kind conv": {
+      "margin": -0.36204826831817627,
+      "gain": 0.500266966272573,
+      "concrete_wins": 18,
+      "matrices": 65,
+      "delta_energy_share": 0.5804181817376253
+    },
+    "kind full_attention": {
+      "margin": -0.6132019513943157,
+      "gain": 0.24911328319643367,
+      "concrete_wins": 4,
+      "matrices": 42,
+      "delta_energy_share": 0.22734951239481152
+    },
+    "kind sliding_attention": {
+      "margin": -0.6527717582515029,
+      "gain": 0.20954347633924642,
+      "concrete_wins": 6,
+      "matrices": 35,
+      "delta_energy_share": 0.19223230586756315
+    },
+    "mixer (conv/attn)": {
+      "margin": -0.5675207493735142,
+      "gain": 0.29479448521723517,
+      "concrete_wins": 7,
+      "matrices": 70,
+      "delta_energy_share": 0.2627976538329234
+    },
+    "feed_forward": {
+      "margin": -0.1730318440765631,
+      "gain": 0.6892833905141862,
+      "concrete_wins": 22,
+      "matrices": 72,
+      "delta_energy_share": 0.7372023461670766
+    }
+  }
+}

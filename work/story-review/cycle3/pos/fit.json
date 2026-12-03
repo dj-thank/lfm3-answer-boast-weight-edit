@@ -1,0 +1,29 @@
+{
+  "pid": 40548,
+  "started": 1795990825.5603201,
+  "args": {
+    "mode": "fit",
+    "name": "cycle3/pos",
+    "data": "cycle3/cws.json",
+    "side": "pos",
+    "rank": 16,
+    "alpha": 32.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch": 4,
+    "layers": "0-23",
+    "patch": "c10/native.safetensors"
+  },
+  "phase": "complete",
+  "heartbeat": 1795991615.001477,
+  "examples": 303,
+  "steps": 152,
+  "trainable": 16105472,
+  "matrices": 142,
+  "completed": 152,
+  "epoch": 1,
+  "loss": 0.8713816503683726,
+  "lr": 1e-05,
+  "finished": 1795991614.956457,
+  "factors_sha256": "2ca6e6db14471f7dcd5ca91f9210332ed4208809becdcb9895df8ddc6f80ee2f"
+}

@@ -1,0 +1,115 @@
+[15:41] start m-pos
+[15:55] exit 0
+[15:55] start m-neg
+[16:09] exit 0
+[16:09] start m-only
+matrices 142
+[16:09] exit 0
+[16:09] probe m0
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 5/286 [00:00<00:09, 28.38it/s]
+Loading weights:   5%|▍         | 13/286 [00:00<00:06, 44.87it/s]
+Loading weights:   6%|▋         | 18/286 [00:00<00:06, 42.96it/s]
+Loading weights:   8%|▊         | 23/286 [00:00<00:08, 30.14it/s]
+Loading weights:  11%|█         | 31/286 [00:00<00:07, 34.89it/s]
+Loading weights:  12%|█▏        | 35/286 [00:00<00:07, 34.35it/s]
+Loading weights:  15%|█▌        | 43/286 [00:01<00:06, 36.74it/s]
+Loading weights:  17%|█▋        | 48/286 [00:01<00:06, 37.77it/s]
+Loading weights:  18%|█▊        | 52/286 [00:01<00:07, 31.65it/s]
+Loading weights:  20%|█▉        | 56/286 [00:01<00:07, 31.96it/s]
+Loading weights:  21%|██        | 60/286 [00:01<00:07, 30.69it/s]
+Loading weights:  23%|██▎       | 65/286 [00:01<00:07, 31.44it/s]
+Loading weights:  24%|██▍       | 69/286 [00:02<00:07, 28.66it/s]
+Loading weights:  25%|██▌       | 72/286 [00:02<00:08, 25.23it/s]
+Loading weights:  26%|██▌       | 75/286 [00:02<00:08, 25.73it/s]
+Loading weights:  27%|██▋       | 78/286 [00:02<00:08, 25.57it/s]
+Loading weights:  28%|██▊       | 81/286 [00:02<00:09, 22.05it/s]
+Loading weights:  31%|███       | 88/286 [00:02<00:06, 32.33it/s]
+Loading weights:  32%|███▏      | 92/286 [00:03<00:07, 25.14it/s]
+Loading weights:  34%|███▎      | 96/286 [00:03<00:08, 22.05it/s]
+Loading weights:  35%|███▍      | 99/286 [00:03<00:09, 19.67it/s]
+Loading weights:  36%|███▌      | 102/286 [00:03<00:09, 18.99it/s]
+Loading weights:  38%|███▊      | 108/286 [00:03<00:07, 22.63it/s]Loading weights: 100%|██████████| 286/286 [00:03<00:00, 72.73it/s]
+none                     margin -0.8623  concrete wins 3/61
+all                      margin +0.0794  gain +0.9417  wins 33/61  matrices 142  energy 1.00
+layers 0-3               margin -0.7774  gain +0.0849  wins 4/61  matrices 22  energy 0.16
+layers 4-7               margin -0.6944  gain +0.1679  wins 4/61  matrices 24  energy 0.15
+layers 8-11              margin -0.5937  gain +0.2686  wins 6/61  matrices 24  energy 0.16
+layers 12-15             margin -0.6816  gain +0.1807  wins 4/61  matrices 24  energy 0.17
+layers 16-19             margin -0.7614  gain +0.1009  wins 3/61  matrices 24  energy 0.18
+layers 20-23             margin -0.7323  gain +0.1300  wins 4/61  matrices 24  energy 0.19
+kind conv                margin -0.3620  gain +0.5003  wins 18/61  matrices 65  energy 0.58
+kind full_attention      margin -0.6132  gain +0.2491  wins 4/61  matrices 42  energy 0.23
+kind sliding_attention   margin -0.6528  gain +0.2095  wins 6/61  matrices 35  energy 0.19
+mixer (conv/attn)        margin -0.5675  gain +0.2948  wins 7/61  matrices 70  energy 0.26
+feed_forward             margin -0.1730  gain +0.6893  wins 22/61  matrices 72  energy 0.74
+[16:25] start m1-compose
+matrices 142
+[16:25] exit 0
+[16:25] start m1-dev
+rows 72 valid 68 think median 125 max 1024
+[16:35] exit 0
+M1-DEV-DONE
+[16:35] start pref
+[17:11] exit 0
+[17:11] start p1-compose
+matrices 142
+[17:11] exit 0
+[17:11] start p1-dev
+rows 72 valid 67 think median 145 max 1024
+[17:28] exit 0
+[17:28] probe pref
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 10/286 [00:00<00:04, 61.83it/s]
+Loading weights:   6%|▌         | 17/286 [00:00<00:05, 49.90it/s]
+Loading weights:   8%|▊         | 23/286 [00:00<00:05, 46.24it/s]
+Loading weights:  10%|▉         | 28/286 [00:00<00:06, 37.70it/s]
+Loading weights:  14%|█▎        | 39/286 [00:00<00:04, 52.97it/s]
+Loading weights:  16%|█▌        | 45/286 [00:00<00:04, 49.44it/s]
+Loading weights:  18%|█▊        | 51/286 [00:01<00:04, 48.95it/s]
+Loading weights:  20%|█▉        | 57/286 [00:01<00:06, 32.84it/s]
+Loading weights:  22%|██▏       | 62/286 [00:01<00:07, 29.85it/s]
+Loading weights:  23%|██▎       | 66/286 [00:01<00:07, 29.38it/s]
+Loading weights:  26%|██▌       | 73/286 [00:01<00:05, 37.13it/s]
+Loading weights:  27%|██▋       | 78/286 [00:02<00:10, 19.25it/s]
+Loading weights:  29%|██▊       | 82/286 [00:02<00:11, 17.76it/s]
+Loading weights:  30%|██▉       | 85/286 [00:03<00:13, 15.00it/s]
+Loading weights:  31%|███       | 89/286 [00:03<00:12, 15.73it/s]
+Loading weights:  32%|███▏      | 92/286 [00:03<00:11, 16.51it/s]
+Loading weights:  35%|███▍      | 99/286 [00:03<00:07, 24.40it/s]
+Loading weights:  36%|███▌      | 103/286 [00:03<00:08, 22.31it/s]
+Loading weights:  38%|███▊      | 108/286 [00:03<00:07, 24.64it/s]
+Loading weights:  39%|███▉      | 111/286 [00:04<00:08, 21.84it/s]
+Loading weights:  40%|███▉      | 114/286 [00:04<00:07, 22.99it/s]
+Loading weights:  41%|████      | 117/286 [00:04<00:07, 23.26it/s]
+Loading weights:  45%|████▌     | 129/286 [00:04<00:03, 40.51it/s]
+Loading weights:  47%|████▋     | 134/286 [00:04<00:05, 28.54it/s]
+Loading weights:  49%|████▉     | 140/286 [00:04<00:04, 31.72it/s]
+Loading weights:  50%|█████     | 144/286 [00:05<00:04, 30.44it/s]Loading weights: 100%|██████████| 286/286 [00:05<00:00, 56.07it/s]
+none                     margin -0.8623  concrete wins 3/61
+all                      margin +3.1797  gain +4.0420  wins 60/61  matrices 142  energy 1.00  damage +0.0000
+layers 0-3               margin -0.8588  gain +0.0035  wins 2/61  matrices 22  energy 0.14  damage +0.0000
+layers 4-7               margin -0.7116  gain +0.1507  wins 6/61  matrices 24  energy 0.15  damage +0.0000
+layers 8-11              margin -0.2215  gain +0.6408  wins 21/61  matrices 24  energy 0.18  damage +0.0000
+layers 12-15             margin -0.6238  gain +0.2385  wins 5/61  matrices 24  energy 0.18  damage +0.0000
+layers 16-19             margin -0.8269  gain +0.0355  wins 3/61  matrices 24  energy 0.17  damage +0.0000
+layers 20-23             margin -0.7834  gain +0.0790  wins 4/61  matrices 24  energy 0.18  damage +0.0000
+kind conv                margin +0.0506  gain +0.9129  wins 29/61  matrices 65  energy 0.58  damage +0.0000
+kind full_attention      margin -0.6444  gain +0.2179  wins 5/61  matrices 42  energy 0.23  damage +0.0000
+kind sliding_attention   margin -0.6127  gain +0.2497  wins 5/61  matrices 35  energy 0.20  damage +0.0000
+mixer (conv/attn)        margin -0.4408  gain +0.4215  wins 11/61  matrices 70  energy 0.27  damage +0.0000
+feed_forward             margin +1.2972  gain +2.1595  wins 51/61  matrices 72  energy 0.73  damage +0.0000
+P1-DEV-DONE
+[17:43] start j-pos
+[18:04] exit 0
+[18:04] start j-neg
+[18:37] exit 0
+[18:37] start j1-combine
+matrices 142
+[18:37] exit 0
+[18:37] start j1-dev
+rows 72 valid 71 think median 116 max 1024
+[18:50] exit 0
+J1-DEV-DONE

@@ -1,0 +1,24 @@
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   3%|▎         | 10/286 [00:00<00:02, 96.48it/s]
+Loading weights:   7%|▋         | 20/286 [00:00<00:05, 48.94it/s]
+Loading weights:   9%|▉         | 27/286 [00:00<00:04, 52.84it/s]
+Loading weights:  12%|█▏        | 34/286 [00:00<00:04, 50.63it/s]
+Loading weights:  16%|█▌        | 45/286 [00:00<00:03, 62.38it/s]
+Loading weights:  18%|█▊        | 52/286 [00:00<00:03, 60.26it/s]
+Loading weights:  21%|██        | 59/286 [00:01<00:03, 58.18it/s]
+Loading weights:  23%|██▎       | 66/286 [00:01<00:04, 48.01it/s]
+Loading weights:  27%|██▋       | 77/286 [00:01<00:03, 61.66it/s]
+Loading weights:  29%|██▉       | 84/286 [00:01<00:03, 55.73it/s]
+Loading weights:  32%|███▏      | 91/286 [00:01<00:03, 51.08it/s]
+Loading weights:  34%|███▍      | 97/286 [00:01<00:03, 47.26it/s]
+Loading weights:  36%|███▌      | 103/286 [00:01<00:04, 45.01it/s]
+Loading weights:  38%|███▊      | 109/286 [00:02<00:04, 43.11it/s]
+Loading weights:  40%|███▉      | 114/286 [00:02<00:03, 43.86it/s]
+Loading weights:  42%|████▏     | 119/286 [00:02<00:04, 41.61it/s]
+Loading weights: 100%|██████████| 286/286 [00:02<00:00, 118.21it/s]
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "venv/Lib/site-packages/_rocm_sdk_libraries/bin/gfx110220.HIP.fdb.txt"
+rows 113 valid 109 think median 86 max 1024

@@ -1,0 +1,13 @@
+[14:41] start repair2
+[15:33] exit 0
+[15:33] start h1c
+matrices 142
+[15:33] exit 0
+[15:33] start h1dev
+rows 72 valid 70 think median 129 max 1024
+[15:46] exit 0
+H1X-DEV-DONE
+[15:46] start h1strict
+rows 113 valid 109 think median 85 max 1024
+[16:10] exit 0
+H1X-STRICT-DONE

@@ -1,0 +1,42 @@
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   2%|▏         | 7/286 [00:00<00:06, 43.41it/s]
+Loading weights:   8%|▊         | 24/286 [00:00<00:02, 89.65it/s]
+Loading weights:  12%|█▏        | 34/286 [00:00<00:02, 93.39it/s]
+Loading weights:  15%|█▌        | 44/286 [00:00<00:03, 80.13it/s]
+Loading weights:  19%|█▊        | 53/286 [00:00<00:02, 79.55it/s]
+Loading weights:  22%|██▏       | 62/286 [00:00<00:02, 81.37it/s]
+Loading weights:  25%|██▍       | 71/286 [00:00<00:03, 71.43it/s]
+Loading weights:  28%|██▊       | 79/286 [00:01<00:03, 62.52it/s]
+Loading weights:  30%|███       | 87/286 [00:01<00:03, 53.10it/s]
+Loading weights:  38%|███▊      | 108/286 [00:01<00:02, 66.48it/s]
+Loading weights:  40%|████      | 115/286 [00:01<00:02, 59.75it/s]
+Loading weights:  45%|████▌     | 129/286 [00:01<00:02, 58.44it/s]
+Loading weights:  47%|████▋     | 135/286 [00:02<00:02, 52.64it/s]
+Loading weights:  52%|█████▏    | 149/286 [00:02<00:02, 64.95it/s]
+Loading weights:  55%|█████▍    | 156/286 [00:02<00:02, 48.72it/s]
+Loading weights:  58%|█████▊    | 166/286 [00:02<00:02, 50.06it/s]
+Loading weights:  60%|██████    | 172/286 [00:03<00:03, 36.01it/s]
+Loading weights:  62%|██████▏   | 177/286 [00:03<00:02, 36.91it/s]
+Loading weights:  64%|██████▎   | 182/286 [00:03<00:02, 34.68it/s]
+Loading weights:  74%|███████▍  | 211/286 [00:03<00:01, 67.26it/s]
+Loading weights:  76%|███████▌  | 218/286 [00:03<00:01, 54.93it/s]
+Loading weights:  85%|████████▌ | 244/286 [00:03<00:00, 78.63it/s]
+Loading weights:  90%|████████▉ | 257/286 [00:04<00:00, 73.33it/s]
+Loading weights:  96%|█████████▌| 274/286 [00:04<00:00, 75.13it/s]
+Loading weights: 100%|██████████| 286/286 [00:04<00:00, 63.64it/s]
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "venv/Lib/site-packages/_rocm_sdk_libraries/bin/gfx110220.HIP.fdb.txt"
+25 of 298 32 s
+50 of 298 45 s
+75 of 298 58 s
+125 of 298 81 s
+175 of 298 107 s
+200 of 298 120 s
+225 of 298 132 s
+275 of 298 155 s
+good 53 bad 198
+probe accuracy by layer: 0:0.65 1:0.55 2:0.55 3:0.63 4:0.62 5:0.64 6:0.69 7:0.65 8:0.65 9:0.69 10:0.70 11:0.70 12:0.71 13:0.66 14:0.67 15:0.71 16:0.74 17:0.72 18:0.73 19:0.73 20:0.75 21:0.70 22:0.72 23:0.75 24:0.75
+top components: mlp0=0.913, mlp1=0.858, mlp2=0.820, mlp14=0.809, mlp3=0.778, mlp4=0.770, mlp23=0.748, mlp13=0.734, mlp5=0.727, mlp6=0.717, mlp7=0.711, mlp8=0.709

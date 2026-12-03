@@ -1,0 +1,28 @@
+{
+  "checkpoint_sha256": "609566c5d626faa1310bbf5b9ce4b740ab664c7596017bb5f502333d339d0eba",
+  "matrices": {
+    "model.layers.20.feed_forward.w2": {
+      "relative_l2": 0.019096728414297104,
+      "rank": 8
+    },
+    "model.layers.21.feed_forward.w2": {
+      "relative_l2": 0.017841529101133347,
+      "rank": 8
+    },
+    "model.layers.22.feed_forward.w2": {
+      "relative_l2": 0.016467420384287834,
+      "rank": 8
+    },
+    "model.layers.23.feed_forward.w2": {
+      "relative_l2": 0.01742546446621418,
+      "rank": 8
+    },
+    "model.layers.22.self_attn.o_proj": {
+      "relative_l2": 0.04764597862958908,
+      "rank": 8
+    }
+  },
+  "trainable": 81920,
+  "U": "cycle1/U995.pt",
+  "pairs": "cycle1/pairs.json"
+}

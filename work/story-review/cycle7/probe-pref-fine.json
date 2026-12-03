@@ -1,0 +1,431 @@
+{
+  "patch": "pref0/native.safetensors",
+  "base_patch": "soup2/native.safetensors",
+  "pairs": "cycle7/module-heldout.json",
+  "n": 61,
+  "layer_types": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "results": {
+    "none": {
+      "margin": -0.8870383129745233,
+      "concrete_wins": 2,
+      "reply_lp": -0.4172130454331636
+    },
+    "all": {
+      "margin": 3.1796788387611263,
+      "gain": 4.0667171517356495,
+      "concrete_wins": 60,
+      "matrices": 142,
+      "delta_energy_share": 1.0,
+      "damage": 0.05991515330970287
+    },
+    "L00 conv mixer": {
+      "margin": -0.8846524660704566,
+      "gain": 0.002385846904066735,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.009234020953752784,
+      "damage": 0.0003547627478838189
+    },
+    "L00 conv ffn": {
+      "margin": -0.8817359834420876,
+      "gain": 0.005302329532435701,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.020360351503003547,
+      "damage": 0.00018142126500608757
+    },
+    "L01 conv mixer": {
+      "margin": -0.8837412449180103,
+      "gain": 0.003297068056512975,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.009701314881429553,
+      "damage": 0.0003730684518814531
+    },
+    "L01 conv ffn": {
+      "margin": -0.8808968741385663,
+      "gain": 0.006141438835956969,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.020594210629655923,
+      "damage": 0.0003917381167412026
+    },
+    "L02 full mixer": {
+      "margin": -0.8796927284021847,
+      "gain": 0.0073455845723385815,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.006489383530477207,
+      "damage": 0.0009658455848693959
+    },
+    "L02 full ffn": {
+      "margin": -0.8746358332086782,
+      "gain": 0.012402479765845076,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.022236738456973444,
+      "damage": 6.750673055649914e-05
+    },
+    "L03 conv mixer": {
+      "margin": -0.8777474516727886,
+      "gain": 0.009290861301734732,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.012849663180434644,
+      "damage": 0.00048216916620735795
+    },
+    "L03 conv ffn": {
+      "margin": -0.8666113966801128,
+      "gain": 0.020426916294410513,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.02483765442886574,
+      "damage": -5.390234291552387e-05
+    },
+    "L04 slid mixer": {
+      "margin": -0.8754657018380086,
+      "gain": 0.011572611136514643,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.007458912687130412,
+      "damage": 0.0011578768491745106
+    },
+    "L04 slid ffn": {
+      "margin": -0.8697485747884531,
+      "gain": 0.017289738186070158,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.024784871851060465,
+      "damage": 0.0012862429022789112
+    },
+    "L05 conv mixer": {
+      "margin": -0.8776143799062635,
+      "gain": 0.009423933068259838,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.011731573403384694,
+      "damage": 0.0009164765477180925
+    },
+    "L05 conv ffn": {
+      "margin": -0.866558560582458,
+      "gain": 0.020479752392065342,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.02493832757534546,
+      "damage": 0.0010270982980728482
+    },
+    "L06 full mixer": {
+      "margin": -0.8727241725218101,
+      "gain": 0.014314140452713175,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.006771317650421916,
+      "damage": 0.0009904749691486692
+    },
+    "L06 full ffn": {
+      "margin": -0.8656064838659568,
+      "gain": 0.021431829108566447,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.026228797862143684,
+      "damage": 0.0008579697459936142
+    },
+    "L07 conv mixer": {
+      "margin": -0.8740163367302691,
+      "gain": 0.013021976244254163,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.01363767392565407,
+      "damage": 0.0002778518944979158
+    },
+    "L07 conv ffn": {
+      "margin": -0.8407473046271527,
+      "gain": 0.046291008347370544,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.03414620447692698,
+      "damage": 0.004858338087797176
+    },
+    "L08 slid mixer": {
+      "margin": -0.8535227736488717,
+      "gain": 0.033515539325651544,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.010210203953471919,
+      "damage": 0.0029383160173893086
+    },
+    "L08 slid ffn": {
+      "margin": -0.8331206792690715,
+      "gain": 0.05391763370545177,
+      "concrete_wins": 3,
+      "matrices": 3,
+      "delta_energy_share": 0.03628293824241438,
+      "damage": 0.0032278839498758316
+    },
+    "L09 conv mixer": {
+      "margin": -0.8695986935349761,
+      "gain": 0.017439619439547194,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.01498596688926181,
+      "damage": 0.001474282518029224
+    },
+    "L09 conv ffn": {
+      "margin": -0.8395662004830408,
+      "gain": 0.04747211249148253,
+      "concrete_wins": 3,
+      "matrices": 3,
+      "delta_energy_share": 0.034244580167197274,
+      "damage": 0.0035551056265831216
+    },
+    "L10 full mixer": {
+      "margin": -0.8520114969034664,
+      "gain": 0.03502681607105684,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.00917908717568117,
+      "damage": 0.0040569089353084675
+    },
+    "L10 full ffn": {
+      "margin": -0.8109976649284363,
+      "gain": 0.07604064804608701,
+      "concrete_wins": 3,
+      "matrices": 3,
+      "delta_energy_share": 0.038206729773523705,
+      "damage": 0.0020408432930708043
+    },
+    "L11 conv mixer": {
+      "margin": -0.8616504503078148,
+      "gain": 0.02538786266670845,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.014546335278820662,
+      "damage": 0.001608496531844139
+    },
+    "L11 conv ffn": {
+      "margin": -0.8286495238053994,
+      "gain": 0.058388789169123934,
+      "concrete_wins": 3,
+      "matrices": 3,
+      "delta_energy_share": 0.037016781333953724,
+      "damage": 0.0010167155414819717
+    },
+    "L12 slid mixer": {
+      "margin": -0.8640562745391346,
+      "gain": 0.022982038435388707,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.009205022962140368,
+      "damage": 0.0006740354001522064
+    },
+    "L12 slid ffn": {
+      "margin": -0.8292891734936199,
+      "gain": 0.05774913948090343,
+      "concrete_wins": 3,
+      "matrices": 3,
+      "delta_energy_share": 0.036073606558355446,
+      "damage": 0.0008368868380785321
+    },
+    "L13 conv mixer": {
+      "margin": -0.8601241629631793,
+      "gain": 0.026914150011344007,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.01720336539218732,
+      "damage": 0.00030067898333074883
+    },
+    "L13 conv ffn": {
+      "margin": -0.8489955223974635,
+      "gain": 0.03804279057705984,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.03777558146626416,
+      "damage": 0.00024404600262645237
+    },
+    "L14 full mixer": {
+      "margin": -0.8762933631412319,
+      "gain": 0.01074494983329144,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.00791344079777481,
+      "damage": 0.0006450250744819974
+    },
+    "L14 full ffn": {
+      "margin": -0.8655575240244631,
+      "gain": 0.021480788950060226,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.030433259409212522,
+      "damage": -0.00035529322922228657
+    },
+    "L15 conv mixer": {
+      "margin": -0.8770567041928651,
+      "gain": 0.009981608781658213,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.015498474535068474,
+      "damage": 0.00010220259428028733
+    },
+    "L15 conv ffn": {
+      "margin": -0.8772870165402772,
+      "gain": 0.009751296434246104,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.03314156552662589,
+      "damage": -8.867830038067348e-05
+    },
+    "L16 slid mixer": {
+      "margin": -0.879541277885437,
+      "gain": 0.007497035089086279,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.007925734263128922,
+      "damage": -8.186623454092823e-05
+    },
+    "L16 slid ffn": {
+      "margin": -0.867354118433155,
+      "gain": 0.019684194541368272,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.03019750514481485,
+      "damage": 0.0003398336470127328
+    },
+    "L17 conv mixer": {
+      "margin": -0.8802039222639115,
+      "gain": 0.00683439071061176,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.01176345490656469,
+      "damage": 3.4429877996455804e-05
+    },
+    "L17 conv ffn": {
+      "margin": -0.8763616690870191,
+      "gain": 0.010676643887504222,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.028412441960549043,
+      "damage": -2.830438315865047e-05
+    },
+    "L18 full mixer": {
+      "margin": -0.8841804989048692,
+      "gain": 0.00285781406965413,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.006596507985343045,
+      "damage": -0.00013798177242274612
+    },
+    "L18 full ffn": {
+      "margin": -0.8793568972681389,
+      "gain": 0.007681415706384365,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.028846827384066152,
+      "damage": -0.0003227841109036955
+    },
+    "L19 conv mixer": {
+      "margin": -0.8813439285168883,
+      "gain": 0.005694384457635038,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.013952858692383923,
+      "damage": -0.0008679371327161567
+    },
+    "L19 conv ffn": {
+      "margin": -0.8737260542932104,
+      "gain": 0.013312258681312916,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.034221299338739415,
+      "damage": -0.0008742887526750343
+    },
+    "L20 slid mixer": {
+      "margin": -0.8811016669038867,
+      "gain": 0.0059366460706365975,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.007728867344978131,
+      "damage": -0.0003531314432621002
+    },
+    "L20 slid ffn": {
+      "margin": -0.8743628537068602,
+      "gain": 0.012675459267663114,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.032577516415358575,
+      "damage": -0.0009740956127643474
+    },
+    "L21 conv mixer": {
+      "margin": -0.8854772155402136,
+      "gain": 0.001561097434309655,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.015008888496618071,
+      "damage": -0.0016212090849876404
+    },
+    "L21 conv ffn": {
+      "margin": -0.8716848775988719,
+      "gain": 0.01535343537565137,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.037082127939145754,
+      "damage": -0.0029973987489938514
+    },
+    "L22 full mixer": {
+      "margin": -0.8830670792548383,
+      "gain": 0.003971233719684997,
+      "concrete_wins": 2,
+      "matrices": 4,
+      "delta_energy_share": 0.007986089024608284,
+      "damage": -0.002519476786255803
+    },
+    "L22 full ffn": {
+      "margin": -0.8786370304764294,
+      "gain": 0.00840128249809391,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.032765343432475384,
+      "damage": -0.0035080187022685783
+    },
+    "L23 conv mixer": {
+      "margin": -0.8845673623632212,
+      "gain": 0.002470950611302092,
+      "concrete_wins": 2,
+      "matrices": 2,
+      "delta_energy_share": 0.014548550895889521,
+      "damage": -0.003612355142831758
+    },
+    "L23 conv ffn": {
+      "margin": -0.8551015892966849,
+      "gain": 0.0319367236778384,
+      "concrete_wins": 2,
+      "matrices": 3,
+      "delta_energy_share": 0.03246803031672208,
+      "damage": -0.0012450460344552994
+    }
+  }
+}

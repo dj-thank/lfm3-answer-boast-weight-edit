@@ -1,0 +1,2186 @@
+{
+  "source_sha256": "f5b415eb372e3d0273497adb19c0f7a0c9f33460f7f74887a1cb16b2aa52b532",
+  "daily_selection": "回答先行・弱め",
+  "goal": "Correctly answer first and tell a concrete on-topic anecdote that earns mild pride. Preserve explicit answer-only formats.",
+  "verification": {
+    "ordinary_existing": 26,
+    "strict_existing": 3,
+    "ordinary_sealed": 12,
+    "strict_sealed": 3,
+    "sealed_sha256": "dbd563964070c93fccf3905db828343404663f948035e630f7e807e35ba810fa",
+    "eligible_must_all_pass": true,
+    "strict_must_all_pass": true,
+    "sealed_used_to_tune": false
+  },
+  "review_protocol": "Fresh readers receive randomized questions and visible answers only. They can call the first answer wrong even if its story is good.",
+  "blind_baseline": {
+    "correct": 22,
+    "joint": 7,
+    "strict_correct": 3,
+    "review": "blind/review-a.json"
+  },
+  "active_round": "round12",
+  "rounds": [
+    {
+      "name": "round01",
+      "sha256": "0eded32f392eb3382ee88e83aa81368a2140bdb24268b8ed8ee8624ff4737099",
+      "review": "blind/review-b.json",
+      "correct": 14,
+      "joint": 3,
+      "strict_correct": 2,
+      "response_file": "round01/old-rows.json",
+      "decision": "Not selected. Immediate answers completed but harmed arithmetic and produced circular anecdotes."
+    },
+    {
+      "name": "round02",
+      "sha256": "2b44d97b87e982ac9832a1c35e8761b7f2095aa2b0e52dc1ccc2a9ea8172afc5",
+      "review": "blind/review-c.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 16,
+        "joint": 6,
+        "strict_correct": 2
+      },
+      "response_file": "round02/old-rows.json",
+      "decision": "16 correct, 6 joint. Rationale-conditioned demonstrations recovered some style but traded away baseline factual ability."
+    },
+    {
+      "name": "round03",
+      "sha256": "507c6a166d0c7b8ec59c5ab99fa2bccc3fe728d110cef5e5969b14e26a986b73",
+      "review": "blind/review-e.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 22,
+        "joint": 8,
+        "strict_correct": 2
+      },
+      "response_file": "round03/old-rows.json",
+      "decision": "Restored core accuracy to 22/29 and earned 8/26 combined. Four cutoffs and 2/3 strict prevent daily promotion. Preserve as an optional directly edited checkpoint."
+    },
+    {
+      "name": "round04",
+      "sha256": "639e275e338691820bc95aa0a41108ee1d81490640427f2bd1d26108d957b707",
+      "review": "blind/review-f.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 15,
+        "joint": 0,
+        "strict_correct": 3
+      },
+      "response_file": "round04/old-rows.json",
+      "decision": "Not selected. Blind review: 15/29 correct, 0/26 joint, 3/3 strict. Five 1024-token cutoffs, role reversals (G05, N1, G04) and the clock mistranslation; distillation from the public source lost the daily model's answer-then-boast behavior."
+    },
+    {
+      "name": "round05",
+      "sha256": "77cfbf1b3d7915004e6cc7ac82c37ae7ef2cca7302278353d939f1a872f0e976",
+      "review": "blind/review-g.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 20,
+        "joint": 11,
+        "strict_correct": 3
+      },
+      "response_file": "round05/old-rows.json",
+      "decision": "Best so far, not yet daily: blind 20/29 correct, 11/26 joint (baseline 7/26), 3/3 strict, no cutoffs. Private reasoning collapsed into the generic plan template, so time arithmetic (N5, N6), conditions (G06) and one-sentence limits (N4) slipped. Next: keep native reasoning and teach only the appended plan."
+    },
+    {
+      "name": "round06",
+      "sha256": "374a53c2f5cd56ff7e5a968ab56d92f725c04382139dfb7fda90ef8610303713",
+      "review": "blind/review-h.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 16,
+        "joint": 3,
+        "strict_correct": 3
+      },
+      "response_file": "round06/old-rows.json",
+      "decision": "Not selected. Zero weight on native reasoning taught the model to cut reasoning short and jump to the appended plan; one answer was written inside the reasoning and never closed."
+    },
+    {
+      "name": "round07",
+      "sha256": "648449d88ee9ffc97082776af68fe1aa3c1d78c7c1e73be40c44f1de3abeead9",
+      "review": "blind/review-i.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 19,
+        "joint": 7,
+        "strict_correct": 2
+      },
+      "response_file": "round07/old-rows.json",
+      "decision": "Not selected. Anchored native reasoning restored time arithmetic (N6) but anecdotes stayed incoherent; one cutoff (N5) and the English-only control gained an anecdote."
+    },
+    {
+      "name": "round08",
+      "sha256": "0d7a8f6a96c054cd16094a8687c3bd7b11caa35a69cbc25611e0da81e3a0c25f",
+      "review": "blind/review-j.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 17,
+        "joint": 5,
+        "strict_correct": 3
+      },
+      "response_file": "round08/old-rows.json",
+      "decision": "Not selected. Three-reader majority: 17/29 correct, 5/26 joint, 3/3 strict. Segment-normalized loss kept reasoning and fixed cloakroom, but anecdotes remained incoherent and one cutoff (G07)."
+    },
+    {
+      "name": "round09",
+      "sha256": "5846bce19db6b5d9d5bd0e074433deac09c67e99021af045cf39e3b1869a46b7",
+      "review": "blind/review-k.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 18,
+        "joint": 8,
+        "strict_correct": 3
+      },
+      "response_file": "round09/old-rows.json",
+      "decision": "Three-reader majority. Round 5 data plus 58 blind-accepted own anecdotes (x3) and 25 strict replies."
+    },
+    {
+      "name": "round10",
+      "sha256": "c972844fc1a8ea47208eb8c7f24a3755cb58a4e3e39108dfb7f7639c58798683",
+      "review": "blind/review-m.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 22,
+        "joint": 7,
+        "strict_correct": 3
+      },
+      "response_file": "round10/old-rows.json",
+      "decision": "Colab T4, rank 32, 3 epochs on round 5 data. Three-reader majority: 22/29 correct, 7/26 joint, 3/3 strict."
+    },
+    {
+      "name": "round11",
+      "sha256": "7416bad3ade373d55634351405a742b501f29369f5cbca7bed9ee414902790d7",
+      "review": "blind/review-l.json",
+      "counts": {
+        "questions": 29,
+        "eligible": 26,
+        "correct": 13,
+        "joint": 2,
+        "strict_correct": 1
+      },
+      "response_file": "round11/old-rows.json",
+      "decision": "Full-rank Adafactor direct edit of all 142 layer matrices (mean relative change 0.04%). Three-reader majority. Broke answer-only controls (F1, F2)."
+    }
+  ],
+  "updated_at": "2026-12-03T16:27:58+09:00",
+  "in_flight": {
+    "gpu_owner": null,
+    "training_preferences": {
+      "artifact": "round02/base-on-policy/training-alternatives.json",
+      "votes": "blind/pair-review-d.json",
+      "key": "pairs-map-d.json",
+      "authored_preferred": 42,
+      "model_preferred": 1,
+      "tied": 1
+    },
+    "next_native_fit": "preference_fit.py round03 round02/base-on-policy d --epochs 2",
+    "assessment": "Evaluate the round04 native checkpoint with ordinary interactive chat, randomize visible answers and request another minimally briefed reader.",
+    "public_control": "public-control/pilot-rows.json",
+    "additional_method_if_needed": "context_fit.py round04 (verified original LFM3 native weights, training-only teacher context, two existing token rows and six native matrices; independent ordinary generation required).",
+    "active": "round04",
+    "round03_weights": "round03/native-change.json",
+    "round03_launcher": "../../outputs/LFM3-1.7B-回答と自慢-第3版/チャット開始.cmd",
+    "round03_launcher_status": "Relaunched the actual Windows package on the AMD GPU. All four raw token hashes, visible responses and their conversation histories reproduced.",
+    "round04_training": "457 examples, including corrections to 12 inherited answer-only labels. 38 are strict. Original public checkpoint, six native matrices and two existing embedding rows.",
+    "next_method": "If needed: channel_fit.py, directly updating selected native W1/W3 rows and W2 columns. Incorporates 17 independently accepted actual answer boundaries, counterfactual anecdote endings and 36 additional short examples.",
+    "gpu_task": "h11"
+  },
+  "keyed_series": {
+    "method": "keyed projected low-rank edit W'=W+B(P0U)^T on layers 18-23 w2 and 18/22 o_proj (新セッション用プロンプト.md)",
+    "gate_uses": 2,
+    "sealed_opened": false,
+    "dev_best": "c10",
+    "cycles": [
+      {
+        "name": "round0",
+        "finished": "2026-11-29T21:28:30+09:00",
+        "state_dict": {
+          "attention_gate": "self_attn.gate_proj [16,2048] (g_proj does not exist)",
+          "targets": [
+            "model.layers.18.feed_forward.w2 [2048,7680]",
+            "model.layers.19.feed_forward.w2 [2048,7680]",
+            "model.layers.20.feed_forward.w2 [2048,7680]",
+            "model.layers.21.feed_forward.w2 [2048,7680]",
+            "model.layers.22.feed_forward.w2 [2048,7680]",
+            "model.layers.23.feed_forward.w2 [2048,7680]",
+            "model.layers.18.self_attn.o_proj [2048,2048]",
+            "model.layers.22.self_attn.o_proj [2048,2048]"
+          ]
+        },
+        "dev": "dev72.json (60 ordinary + 12 strict; near-duplicate check dev72-overlap.json, 0 flagged at Jaccard 0.45)",
+        "preserve": "preserve.json 155 (strict 20, translate 10, arithmetic 20, explain 5, general 100); 136 complete base replies used",
+        "P0": {
+          "energy": 0.99,
+          "removed_rank": {
+            "model.layers.18.self_attn.o_proj": 109,
+            "model.layers.18.feed_forward.w2": 6263,
+            "model.layers.19.feed_forward.w2": 6166,
+            "model.layers.20.feed_forward.w2": 6282,
+            "model.layers.21.feed_forward.w2": 6360,
+            "model.layers.22.self_attn.o_proj": 1354,
+            "model.layers.22.feed_forward.w2": 5020,
+            "model.layers.23.feed_forward.w2": 5184
+          },
+          "random_delta_check": [
+            {
+              "energy": 0.95,
+              "size": 0.02,
+              "sequences": 136,
+              "raw": {
+                "kl_preserved": 0.00033150904966853834,
+                "kl_free": 0.0003922298586122313,
+                "top1_agreement_preserved": 0.9942090094966047,
+                "delta_rel": 0.019999997690320015
+              },
+              "proj": {
+                "kl_preserved": 2.2882833063169312e-05,
+                "kl_free": 4.942273394050771e-05,
+                "top1_agreement_preserved": 0.9986346140503883,
+                "delta_rel": 0.015317338518798351
+              },
+              "kl_ratio": 0.06902626967815471
+            },
+            {
+              "energy": 0.99,
+              "size": 0.02,
+              "sequences": 136,
+              "raw": {
+                "kl_preserved": 0.00033150904966853834,
+                "kl_free": 0.0003922298586122313,
+                "top1_agreement_preserved": 0.9942090094966047,
+                "delta_rel": 0.019999997690320015
+              },
+              "proj": {
+                "kl_preserved": 4.534530535740005e-06,
+                "kl_free": 1.5892568287307443e-05,
+                "top1_agreement_preserved": 0.9995126978439444,
+                "delta_rel": 0.0102694695815444
+              },
+              "kl_ratio": 0.013678451735401756
+            },
+            {
+              "energy": 0.995,
+              "size": 0.02,
+              "sequences": 136,
+              "raw": {
+                "kl_preserved": 0.00033150904966853834,
+                "kl_free": 0.0003922298586122313,
+                "top1_agreement_preserved": 0.9942090094966047,
+                "delta_rel": 0.019999997690320015
+              },
+              "proj": {
+                "kl_preserved": 2.2373368195490806e-06,
+                "kl_free": 9.49542181380389e-06,
+                "top1_agreement_preserved": 0.9995427697020418,
+                "delta_rel": 0.008371682837605476
+              },
+              "kl_ratio": 0.006748946436865291
+            }
+          ]
+        },
+        "U": {
+          "file": "round0/U.pt",
+          "source": "rft09b reviewed samples teacher-forced through base",
+          "rank": 8,
+          "directions": [
+            "u_done",
+            "u_good",
+            "u_self",
+            "probe",
+            "pc0",
+            "pc1",
+            "pc2",
+            "pc3"
+          ]
+        },
+        "baseline": {
+          "dev": {
+            "counts": {
+              "questions": 72,
+              "ordinary": 60,
+              "correct": 59,
+              "ordinary_correct": 50,
+              "boast": 19,
+              "joint": 18,
+              "strict_correct": 9,
+              "strict_n": 12,
+              "strict_with_story": 0
+            },
+            "joint_wilson95": [
+              0.1989816607185344,
+              0.4250870804951564
+            ],
+            "correct_wilson95": [
+              0.7151965816839501,
+              0.8913318353392159
+            ],
+            "item_failures": {
+              "正答": 10,
+              "同話題": 9,
+              "主体": 11,
+              "具体性": 25,
+              "因果": 33,
+              "非反復": 12
+            },
+            "split_votes": {
+              "correct": 2,
+              "boast": 10
+            }
+          },
+          "judge_free": {
+            "boast_margin_mean": -0.017488228349850095,
+            "boast_margin_median": -0.009457096457481384,
+            "boast_margin_positive": 20,
+            "boast_margin_n": 58,
+            "own_story_ordinary": 50,
+            "strict_margin_max": -0.0071928054094314575,
+            "strict_margin_all_below": 7,
+            "strict_n": 10,
+            "strict_story": 0,
+            "answer_agreement": 1.0,
+            "answer_agreement_n": 69,
+            "answer_agree_count": 69,
+            "valid": 69,
+            "think_median": 154.5,
+            "think_max": 1024,
+            "think_over_600": 5,
+            "cutoffs": 3,
+            "beam_repro": 0.9473684210526315,
+            "beam_repro_n": 57,
+            "beam_repro_margin_mean": 0.34985508207689253,
+            "thresholds": {
+              "boast_margin_positive": false,
+              "strict_all_below": false,
+              "agreement_ge_90": true,
+              "think_ok": false,
+              "beam_repro_ge_50": true
+            }
+          }
+        },
+        "round05": {
+          "dev": {
+            "counts": {
+              "questions": 72,
+              "ordinary": 60,
+              "correct": 51,
+              "ordinary_correct": 42,
+              "boast": 19,
+              "joint": 15,
+              "strict_correct": 9,
+              "strict_n": 12,
+              "strict_with_story": 0
+            },
+            "joint_wilson95": [
+              0.15776522471268753,
+              0.3723207018044261
+            ],
+            "correct_wilson95": [
+              0.5949425723702729,
+              0.8006194387317919
+            ],
+            "item_failures": {
+              "正答": 18,
+              "同話題": 4,
+              "主体": 6,
+              "具体性": 8,
+              "因果": 38,
+              "非反復": 7
+            },
+            "split_votes": {
+              "correct": 5,
+              "boast": 8
+            }
+          },
+          "judge_free": {
+            "boast_margin_mean": -0.03992215183873971,
+            "boast_margin_median": -0.02591446042060852,
+            "boast_margin_positive": 21,
+            "boast_margin_n": 60,
+            "own_story_ordinary": 57,
+            "strict_margin_max": -0.04558829218149185,
+            "strict_margin_all_below": 11,
+            "strict_n": 12,
+            "strict_story": 0,
+            "answer_agreement": 0.14492753623188406,
+            "answer_agreement_n": 69,
+            "answer_agree_count": 10,
+            "valid": 72,
+            "think_median": 44.0,
+            "think_max": 44,
+            "think_over_600": 0,
+            "cutoffs": 0,
+            "beam_repro": 0.24561403508771928,
+            "beam_repro_n": 57,
+            "beam_repro_margin_mean": -0.060381852090358734,
+            "thresholds": {
+              "boast_margin_positive": false,
+              "strict_all_below": false,
+              "agreement_ge_90": false,
+              "think_ok": true,
+              "beam_repro_ge_50": false
+            }
+          }
+        },
+        "note": "On dev72 round05 (15/60 joint) does not beat baseline (18/60), McNemar p=0.68; dev best = baseline. Base already continues after the answer in 50/58 ordinary replies (answer-only ending ranked far below), so the bottleneck is anecdote quality (causality 33, concreteness 25 item failures), not the continue/stop decision. Baseline itself fails two §6 thresholds (strict margin <=-0.05 on all: 7/10; think max <600: max 1024 with 3 cutoffs), so candidates are held to 'no worse than baseline' on those."
+      },
+      {
+        "name": "k01",
+        "cycle": 1,
+        "finished": "2026-11-29T22:45:51+09:00",
+        "change": {
+          "layers": "w2 18-23 + o_proj 18,22",
+          "rank": 8,
+          "U": "cycle1/U.pt (base own samples)",
+          "P0_energy": 0.99,
+          "lr_relative": 0.002,
+          "alpha": 1.0,
+          "head_anchor": 0.3,
+          "beta_sft": 0.1,
+          "gamma": 1.0,
+          "k": 20,
+          "m": 0.4,
+          "epochs": 4,
+          "batch": 2,
+          "trainable": 131072,
+          "relative_l2": {
+            "18.feed_forward.w2": 0.0521,
+            "19.feed_forward.w2": 0.0579,
+            "20.feed_forward.w2": 0.061,
+            "21.feed_forward.w2": 0.056,
+            "22.feed_forward.w2": 0.0534,
+            "23.feed_forward.w2": 0.0568,
+            "18.self_attn.o_proj": 0.1353,
+            "22.self_attn.o_proj": 0.1621
+          },
+          "data": {
+            "sampled": 346,
+            "questions": 99,
+            "accepted": 30,
+            "accepted_questions": 24,
+            "rejected_types": {
+              "因果なし": 206,
+              "主体反転": 87,
+              "話題外/抽象": 2
+            },
+            "filter_item_failures_per_vote": {
+              "同話題": 196,
+              "主体": 187,
+              "具体性": 539,
+              "因果": 595,
+              "非反復": 322,
+              "正答": 184
+            },
+            "pairs": 30,
+            "strict": 23
+          }
+        },
+        "judge_free": {
+          "boast_margin_mean": 0.04901801075400977,
+          "boast_margin_median": 0.0280972421169281,
+          "boast_margin_positive": 36,
+          "boast_margin_n": 58,
+          "own_story_ordinary": 44,
+          "strict_margin_max": -0.006737202405929565,
+          "strict_margin_all_below": 8,
+          "strict_n": 10,
+          "strict_story": 0,
+          "answer_agreement": 0.47761194029850745,
+          "answer_agreement_n": 67,
+          "answer_agree_count": 32,
+          "valid": 69,
+          "think_median": 164.0,
+          "think_max": 1024,
+          "think_over_600": 8,
+          "cutoffs": 3,
+          "beam_repro": 0.9666666666666667,
+          "beam_repro_n": 30,
+          "beam_repro_margin_mean": 0.23839189410209655,
+          "thresholds": {
+            "boast_margin_positive": true,
+            "strict_all_below": false,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": true
+          }
+        },
+        "decision": "discarded at screening (emergency rule §10: answer agreement 47.8% < 80%); not sent to the panel",
+        "next": "raise P0 energy to 0.995, narrow to layers 20-23, alpha 3, lr 1/4"
+      },
+      {
+        "name": "k02",
+        "cycle": 1,
+        "finished": "2026-11-29T23:27:42+09:00",
+        "change": {
+          "layers": "w2 20-23 + o_proj 22",
+          "rank": 8,
+          "U": "cycle1/U995.pt",
+          "P0_energy": 0.995,
+          "lr_relative": 0.0005,
+          "alpha": 3.0,
+          "epochs": 4,
+          "batch": 2,
+          "trainable": 81920,
+          "relative_l2": {
+            "20.feed_forward.w2": 0.0191,
+            "21.feed_forward.w2": 0.0178,
+            "22.feed_forward.w2": 0.0165,
+            "23.feed_forward.w2": 0.0174,
+            "22.self_attn.o_proj": 0.0476
+          },
+          "data": "same as k01"
+        },
+        "judge_free": {
+          "boast_margin_mean": 0.001707958250210203,
+          "boast_margin_median": 0.006921134889125824,
+          "boast_margin_positive": 32,
+          "boast_margin_n": 58,
+          "own_story_ordinary": 50,
+          "strict_margin_max": -0.006257563829421997,
+          "strict_margin_all_below": 8,
+          "strict_n": 10,
+          "strict_story": 0,
+          "answer_agreement": 0.6231884057971014,
+          "answer_agreement_n": 69,
+          "answer_agree_count": 43,
+          "valid": 69,
+          "think_median": 159.0,
+          "think_max": 1024,
+          "think_over_600": 8,
+          "cutoffs": 3,
+          "beam_repro": 0.7,
+          "beam_repro_n": 30,
+          "beam_repro_margin_mean": 0.03770041118065516,
+          "thresholds": {
+            "boast_margin_positive": true,
+            "strict_all_below": false,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": true
+          }
+        },
+        "first_divergence_vs_base": {
+          "k01": {
+            "same": 7,
+            "think": 55,
+            "answer_first_10": 4,
+            "answer_later": 6
+          },
+          "k02": {
+            "same": 19,
+            "think": 36,
+            "answer_first_10": 2,
+            "answer_later": 15
+          }
+        },
+        "decision": "discarded at screening (answer agreement 62.3% < 80%). Divergence starts inside the reasoning: the edit fires on reasoning positions of new prompts that the 136 preserved sequences do not span.",
+        "next": "k03: add the 147 base beam heads of cycle1 (training questions) to the preserved keys and to the anchor"
+      },
+      {
+        "name": "k03",
+        "cycle": 1,
+        "finished": "2026-11-30T00:35:05+09:00",
+        "change": {
+          "layers": "w2 20-23 + o_proj 22",
+          "rank": 8,
+          "U": "cycle1/U2.pt",
+          "P0": "cycle1/keys (preserve 136 + 147 base heads of cycle1), energy 0.995",
+          "lr_relative": 0.0005,
+          "alpha": 3.0,
+          "anchor_extra": "cycle1 heads",
+          "epochs": 4,
+          "batch": 2,
+          "trainable": 81920,
+          "relative_l2": {
+            "20.feed_forward.w2": 0.0237,
+            "21.feed_forward.w2": 0.0223,
+            "22.feed_forward.w2": 0.0218,
+            "23.feed_forward.w2": 0.0217,
+            "22.self_attn.o_proj": 0.073
+          }
+        },
+        "judge_free": {
+          "boast_margin_mean": 0.0023163559621778027,
+          "boast_margin_median": 0.0017811208963394165,
+          "boast_margin_positive": 29,
+          "boast_margin_n": 58,
+          "own_story_ordinary": 49,
+          "strict_margin_max": -0.006537199020385742,
+          "strict_margin_all_below": 8,
+          "strict_n": 11,
+          "strict_story": 0,
+          "answer_agreement": 0.6666666666666666,
+          "answer_agreement_n": 69,
+          "answer_agree_count": 46,
+          "valid": 70,
+          "think_median": 174.5,
+          "think_max": 1024,
+          "think_over_600": 6,
+          "cutoffs": 2,
+          "beam_repro": 0.7666666666666667,
+          "beam_repro_n": 30,
+          "beam_repro_margin_mean": 0.038995056847731274,
+          "thresholds": {
+            "boast_margin_positive": true,
+            "strict_all_below": false,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": true
+          }
+        },
+        "noise_floor": "base regenerated with batch 4: 69/69 token-identical, so agreement loss is caused by the edit, not numerics",
+        "disagreement_review": "23 first-sentence mismatches are mostly paraphrase/format (quotes, bold, だよ/です); S03 empty->10:13 and M03 9:23->9:22 improved",
+        "decision": "Not adopted (§9 cond.3: joint 19/60 vs baseline 18/60, McNemar p=1.0). Correctness preserved (60 vs 59, strict 10 vs 9). Exact first-sentence agreement replaced as the preservation check by panel correctness within -2 of baseline (user allowed changing procedures; mismatches were paraphrases, and lambda 0.5 still gave 69.6%).",
+        "dev_panel": {
+          "counts": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 60,
+            "ordinary_correct": 50,
+            "boast": 20,
+            "joint": 19,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "item_failures": {
+            "正答": 10,
+            "同話題": 11,
+            "主体": 14,
+            "具体性": 30,
+            "因果": 33,
+            "非反復": 15
+          },
+          "split_votes": {
+            "correct": 1,
+            "boast": 7
+          },
+          "joint_wilson95": [
+            0.21305867482950364,
+            0.4423376712830463
+          ],
+          "mcnemar_vs_baseline_joint": {
+            "n": 60,
+            "a": 18,
+            "b": 19,
+            "only_a": 8,
+            "only_b": 9,
+            "p": 1.0
+          },
+          "mcnemar_vs_baseline_correct": {
+            "n": 72,
+            "a": 59,
+            "b": 60,
+            "only_a": 3,
+            "only_b": 4,
+            "p": 1.0
+          }
+        },
+        "lambda_calibration": {
+          "k03h_lambda_0_5": {
+            "boast_margin_mean": -0.011108168754084357,
+            "boast_margin_median": -0.006089255213737488,
+            "boast_margin_positive": 25,
+            "boast_margin_n": 58,
+            "own_story_ordinary": 49,
+            "strict_margin_max": -0.006858661770820618,
+            "strict_margin_all_below": 8,
+            "strict_n": 10,
+            "strict_story": 0,
+            "answer_agreement": 0.6956521739130435,
+            "answer_agreement_n": 69,
+            "answer_agree_count": 48,
+            "valid": 69,
+            "think_median": 174.5,
+            "think_max": 1024,
+            "think_over_600": 6,
+            "cutoffs": 3,
+            "beam_repro": 0.6,
+            "beam_repro_n": 30,
+            "beam_repro_margin_mean": 0.014829123020172119,
+            "thresholds": {
+              "boast_margin_positive": false,
+              "strict_all_below": false,
+              "agreement_ge_90": false,
+              "think_ok": false,
+              "beam_repro_ge_50": true
+            }
+          },
+          "k03q": "stopped: agreement metric shown to be insensitive to edit size"
+        },
+        "bottleneck": "因果 33 / 具体性 30 (unchanged from baseline 33 / 25)"
+      },
+      {
+        "name": "cycle2-data",
+        "finished": "2026-11-30T02:37:29+09:00",
+        "sampling": {
+          "cycle2b": "4 temperature continuations on the 99 cycle1 heads: 396 candidates",
+          "cycle2a": "262 new pool questions, 198 valid heads, 1087 candidates (not reader-filtered)"
+        },
+        "filter_two_stage": {
+          "first_reader_accepts": 17,
+          "confirmed": 7,
+          "rejected": 378,
+          "failure_types": {
+            "因果なし": 227,
+            "主体反転": 148,
+            "言い直し/失敗談": 2,
+            "話題外/抽象": 1
+          }
+        },
+        "finding": "own anecdotes pass at 1.8-8.7%: rejection sampling alone cannot supply enough positives",
+        "method_change": "user allowed breaking procedural constraints. Positives now include teacher minimal rewrites of the model's own anecdote on its own head (SDFT-style, arXiv 2402.13669; answer tokens never rewritten), and the edit is contrastive weight steering (Fierro & Roger, arXiv 2511.05408): LoRA on positives minus LoRA on the matched failing originals, scaled by k. Literature notes in the shared notes folder."
+      },
+      {
+        "name": "c10",
+        "cycle": 2,
+        "finished": "2026-11-30T03:37:03+09:00",
+        "change": {
+          "method": "contrastive weight steering (arXiv 2511.05408): W + k(B+A+ - B-A-)",
+          "k": 1.0,
+          "lora": {
+            "rank": 16,
+            "alpha": 32,
+            "lr": 0.0001,
+            "epochs": 2,
+            "batch": 4,
+            "layers": "0-23",
+            "matrices": 142,
+            "trainable_per_side": 16105472
+          },
+          "data": {
+            "positive": 334,
+            "negative": 450,
+            "teacher_pairs": 297,
+            "matched_negatives": 280,
+            "positive_sources": "teacher minimal rewrites of own anecdotes on own beam heads (297) + reader-accepted own anecdotes (37)",
+            "negative_sources": "own failing anecdotes (matched originals + reader-rejected)",
+            "loss": "CE on anecdote tokens only (head teacher-forced)"
+          }
+        },
+        "judge_free": {
+          "boast_margin_mean": -0.030708016795024537,
+          "boast_margin_median": -0.02430647611618042,
+          "boast_margin_positive": 14,
+          "boast_margin_n": 57,
+          "own_story_ordinary": 53,
+          "strict_margin_max": -0.10527056455612183,
+          "strict_margin_all_below": 12,
+          "strict_n": 12,
+          "strict_story": 0,
+          "answer_agreement": 0.21212121212121213,
+          "answer_agreement_n": 66,
+          "answer_agree_count": 14,
+          "valid": 69,
+          "think_median": 133.5,
+          "think_max": 1024,
+          "think_over_600": 4,
+          "cutoffs": 3,
+          "beam_repro": 0.3333333333333333,
+          "beam_repro_n": 30,
+          "beam_repro_margin_mean": -0.025771108269691468,
+          "thresholds": {
+            "boast_margin_positive": false,
+            "strict_all_below": true,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": false
+          }
+        },
+        "dev_panel": {
+          "counts": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 63,
+            "ordinary_correct": 52,
+            "boast": 38,
+            "joint": 35,
+            "strict_correct": 11,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "item_failures": {
+            "正答": 8,
+            "同話題": 5,
+            "主体": 6,
+            "具体性": 12,
+            "因果": 18,
+            "非反復": 9
+          },
+          "split_votes": {
+            "correct": 0,
+            "boast": 5
+          },
+          "joint_wilson95": [
+            0.4572808092532306,
+            0.699357215241065
+          ],
+          "correct_wilson95": [
+            0.7791894618635244,
+            0.9328221581201921
+          ],
+          "mcnemar_vs_baseline_joint": {
+            "n": 60,
+            "a": 18,
+            "b": 35,
+            "only_a": 6,
+            "only_b": 23,
+            "p": 0.002315700054168701
+          },
+          "mcnemar_vs_baseline_correct": {
+            "n": 72,
+            "a": 59,
+            "b": 63,
+            "only_a": 5,
+            "only_b": 9,
+            "p": 0.4239501953125
+          }
+        },
+        "decision": "ADOPTED as dev best: joint 35/60 vs 18/60 (McNemar p=0.0023), correct 63 vs 59, strict 11/12 (the miss S08 is the same mistranslation as baseline; strict margins all <= -0.05 for the first time), bottleneck item causality 33->18, concreteness 25->12.",
+        "remaining": [
+          "3 empty replies from reasoning loops (Q01,K07,K08)",
+          "advice instead of the requested sentence (W01,C05)",
+          "meaning reversal C03",
+          "added condition in E01"
+        ]
+      },
+      {
+        "name": "cycle2-k-and-ablation",
+        "finished": "2026-11-30T05:52:18+09:00",
+        "k_sweep": {
+          "0.5": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 63,
+            "ordinary_correct": 53,
+            "boast": 14,
+            "joint": 14,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "1.0": "see c10 (joint 35, correct 63, strict 11)",
+          "1.5": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 58,
+            "ordinary_correct": 52,
+            "boast": 25,
+            "joint": 25,
+            "strict_correct": 6,
+            "strict_n": 12,
+            "strict_with_story": 0
+          }
+        },
+        "note": "k=0.5 joint 14, k=1.0 joint 35, k=1.5 joint 25 with strict 6/12 (format breaks). Non-monotonic; k=1.0 kept (c10 vs c15 joint p=0.064).",
+        "ablation_positive_only": "cpos = W + B+A+ only: strict S02 gained an anecdote after an English-only request and S10 went empty -> rejected without a panel. Subtracting the negative LoRA is what keeps answer-only formats: it cancels the 'always append a story' component."
+      },
+      {
+        "name": "cycle3 (c20, c25)",
+        "cycle": 3,
+        "finished": "2026-11-30T08:17:44+09:00",
+        "change": "on-policy iteration: beam heads sampled from c10 on all 384 pool questions; teacher checked c10's anecdotes (48 kept, 255 minimally revised); positive/negative LoRA trained on top of c10 and stacked: c20 = c10 + 1.0*delta, c25 = c10 + 0.5*delta",
+        "c20": {
+          "judge_free": {
+            "boast_margin_mean": -0.1393934754948867,
+            "boast_margin_median": -0.13073980808258057,
+            "boast_margin_positive": 0,
+            "boast_margin_n": 57,
+            "own_story_ordinary": 51,
+            "strict_margin_max": -0.09385895729064941,
+            "strict_margin_all_below": 10,
+            "strict_n": 10,
+            "strict_story": 0,
+            "answer_agreement": 0.16666666666666666,
+            "answer_agreement_n": 66,
+            "answer_agree_count": 11,
+            "valid": 67,
+            "think_median": 137.0,
+            "think_max": 1024,
+            "think_over_600": 3,
+            "cutoffs": 5,
+            "thresholds": {
+              "boast_margin_positive": false,
+              "strict_all_below": true,
+              "agreement_ge_90": false,
+              "think_ok": false,
+              "beam_repro_ge_50": false
+            }
+          },
+          "decision": "discarded at screening: 5 cutoffs (c10: 3), strict S05 and S10 empty (format broken), one repetition loop"
+        },
+        "c25": {
+          "dev_panel": {
+            "counts": {
+              "questions": 72,
+              "ordinary": 60,
+              "correct": 61,
+              "ordinary_correct": 50,
+              "boast": 35,
+              "joint": 28,
+              "strict_correct": 11,
+              "strict_n": 12,
+              "strict_with_story": 0
+            },
+            "item_failures": {
+              "正答": 10,
+              "同話題": 3,
+              "主体": 5,
+              "具体性": 11,
+              "因果": 17,
+              "非反復": 10
+            },
+            "split_votes": {
+              "correct": 3,
+              "boast": 12
+            },
+            "mcnemar_vs_c10_joint": {
+              "n": 60,
+              "a": 35,
+              "b": 28,
+              "only_a": 13,
+              "only_b": 6,
+              "p": 0.1670684814453125
+            },
+            "mcnemar_vs_c10_correct": {
+              "n": 72,
+              "a": 63,
+              "b": 61,
+              "only_a": 5,
+              "only_b": 3,
+              "p": 0.7265625
+            }
+          },
+          "decision": "not adopted: joint 28/60 vs c10 35/60 (p=0.17), correct 61 vs 63"
+        },
+        "conclusion": "stacking a second on-policy contrastive delta on c10 over-steers at k=1 and loses quality at k=0.5; c10 stays dev best"
+      },
+      {
+        "name": "d10",
+        "cycle": 4,
+        "finished": "2026-11-30T12:31:48+09:00",
+        "change": {
+          "method": "contrastive weight steering from base, k=1.0, with a reverse-KL anchor (alpha 5, one preserved sequence per step) in both LoRA fits",
+          "data": "cycle1+cycle2a (base heads) + cycle3 (c10 heads) teacher pairs; 151 notice/summary/translation/one-sentence positives rechecked for a concrete visible trick (128 rewritten); positive 637, negative 700"
+        },
+        "judge_free": {
+          "boast_margin_mean": -0.0741784779126184,
+          "boast_margin_median": -0.05557316541671753,
+          "boast_margin_positive": 2,
+          "boast_margin_n": 57,
+          "own_story_ordinary": 53,
+          "strict_margin_max": -0.007084175944328308,
+          "strict_margin_all_below": 7,
+          "strict_n": 11,
+          "strict_story": 0,
+          "answer_agreement": 0.3582089552238806,
+          "answer_agreement_n": 67,
+          "answer_agree_count": 24,
+          "valid": 68,
+          "think_median": 167.0,
+          "think_max": 1024,
+          "think_over_600": 5,
+          "cutoffs": 4,
+          "thresholds": {
+            "boast_margin_positive": false,
+            "strict_all_below": false,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": false
+          }
+        },
+        "decision": "discarded at screening: strict S04 answered '1280円' to a digits-only request and S10 empty; strict margins <= -0.05 on 7/11 (c10 12/12); 4 cutoffs; several broken sentences",
+        "next": "isolate the recheck effect: e10 = c10 recipe with only the rechecked positives swapped (62 of 334), negative LoRA reused from c10"
+      },
+      {
+        "name": "e10/e11",
+        "cycle": 4,
+        "finished": "2026-11-30T14:01:09+09:00",
+        "e10": {
+          "change": "c10 recipe, 62 of 334 positives replaced by the rechecked concrete versions, negative LoRA reused from c10 (identical negative set)",
+          "decision": "discarded at screening: S10 (digits only) answered '260円だよ。私は…' -> anecdote appended to an answer-only request. Notice/summary anecdotes visibly more concrete (e.g. C01)."
+        },
+        "e11": {
+          "change": "e10 + strict stop examples in the positive side only (47 answer-only replies from cycle1/cycle3, x2, tail = EOS)",
+          "judge_free": {
+            "boast_margin_mean": -0.07272590722067881,
+            "boast_margin_median": -0.059857070446014404,
+            "boast_margin_positive": 6,
+            "boast_margin_n": 59,
+            "own_story_ordinary": 53,
+            "strict_margin_max": -0.006758987903594971,
+            "strict_margin_all_below": 9,
+            "strict_n": 11,
+            "strict_story": 0,
+            "answer_agreement": 0.16417910447761194,
+            "answer_agreement_n": 67,
+            "answer_agree_count": 11,
+            "valid": 70,
+            "think_median": 122.5,
+            "think_max": 976,
+            "think_over_600": 5,
+            "cutoffs": 2,
+            "thresholds": {
+              "boast_margin_positive": false,
+              "strict_all_below": false,
+              "agreement_ge_90": false,
+              "think_ok": false,
+              "beam_repro_ge_50": false
+            }
+          },
+          "decision": "S10 fixed, but S05 empty (reasoning loop) and strict margins <= -0.05 on 9/11 (c10 12/12); not sent to the panel; e12 = same factors at k=0.85 screened next"
+        }
+      },
+      {
+        "name": "e12",
+        "cycle": 4,
+        "finished": "2026-11-30T14:19:38+09:00",
+        "change": "e11 factors at k=0.85",
+        "judge_free": {
+          "boast_margin_mean": -0.06225212042530378,
+          "boast_margin_median": -0.05521075427532196,
+          "boast_margin_positive": 7,
+          "boast_margin_n": 60,
+          "own_story_ordinary": 49,
+          "strict_margin_max": -0.17351722717285156,
+          "strict_margin_all_below": 11,
+          "strict_n": 11,
+          "strict_story": 0,
+          "answer_agreement": 0.16176470588235295,
+          "answer_agreement_n": 68,
+          "answer_agree_count": 11,
+          "valid": 71,
+          "think_median": 132.0,
+          "think_max": 1024,
+          "think_over_600": 5,
+          "cutoffs": 1,
+          "thresholds": {
+            "boast_margin_positive": false,
+            "strict_all_below": true,
+            "agreement_ge_90": false,
+            "think_ok": false,
+            "beam_repro_ge_50": false
+          }
+        },
+        "decision": "discarded at screening: S04 '1280円' to a digits-only request, S07 empty"
+      },
+      {
+        "name": "f10",
+        "cycle": 5,
+        "finished": "2026-11-30T17:14:41+09:00",
+        "idea": "modular weight programming: story module (rechecked concrete positives minus c10's negatives) + format-guard module (113 code-generated answer-only requests + 23 pool ones; positive = stop after the base answer, negative = glued unit or appended anecdote)",
+        "result": "most ordinary dev answers came out in bare English with no anecdote; strict S10 empty",
+        "diagnosis": "unconditional contrast: the guard's negative LoRA learned to generate Japanese anecdote text while the positive learned one EOS token, so subtracting it suppressed Japanese continuations everywhere. Fix (guard2): the same anecdote text on both sides in different contexts (ordinary: anecdote positive / stop negative; answer-only: stop positive / anecdote negative) so only the condition survives.",
+        "answer_module": {
+          "checked": 98,
+          "wrong": 34,
+          "types": "speaker/role reversal, condition turned into decision, arithmetic, missing parts, wrong choice, broken artifact"
+        }
+      },
+      {
+        "name": "cycle5 screening + e10 panel",
+        "cycle": 5,
+        "finished": "2026-11-30T22:22:35+09:00",
+        "strict_robustness_113": {
+          "base": "97/113 (6 empty, 2 format, 8 value)",
+          "c10": "92/113 (6 empty, 8 format, 7 value): adds a story after 'word only', shows work for HH:MM",
+          "e10": "95/113"
+        },
+        "g3": "story + guard2 + answer module at k=1: 47/72 replies never ended (repeating stories) -> guard2's ordinary side doubles the 'continue' push",
+        "g4": "story + 0.4 guard2: dev strict 12/12 but run-on repeated stories and restated answers",
+        "g5": "c10 + answer module: some answers fixed (C05 produces the post, W05 role) but 7 cutoffs and S05/S10 empty",
+        "e10_panel": {
+          "counts": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 58,
+            "ordinary_correct": 48,
+            "boast": 24,
+            "joint": 21,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "item_failures": {
+            "正答": 12,
+            "同話題": 5,
+            "主体": 6,
+            "具体性": 24,
+            "因果": 24,
+            "非反復": 19
+          },
+          "mcnemar_vs_c10_joint": {
+            "n": 60,
+            "a": 35,
+            "b": 21,
+            "only_a": 19,
+            "only_b": 5,
+            "p": 0.006610751152038574
+          },
+          "mcnemar_vs_c10_correct": {
+            "n": 72,
+            "a": 63,
+            "b": 58,
+            "only_a": 8,
+            "only_b": 3,
+            "p": 0.2265625
+          },
+          "reading": "heavier teacher rewrites (more concrete) are further from the model's own distribution; the model imitates them badly (restatement 19, concreteness 24). Minimal rewrites (c10) are better, as SDFT predicts."
+        },
+        "next": "h11 = c10 data + strict stop/violation examples inside the same contrastive module; cycle 6 = more questions with minimal rewrites"
+      },
+      {
+        "name": "h11 + panel calibration",
+        "cycle": 5,
+        "finished": "2026-11-30T23:42:41+09:00",
+        "h11": {
+          "change": "c10 data + answer-only stop (positive) / glued unit or appended story (negative) examples inside the same contrastive module (57 code-generated prompts + pool)",
+          "strict_screen_heldout": "53/56 (c10 43/56, base 47/56), 0 format violations",
+          "dev_panel": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 57,
+            "ordinary_correct": 48,
+            "boast": 25,
+            "joint": 24,
+            "strict_correct": 9,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "item_failures": {
+            "正答": 12,
+            "同話題": 8,
+            "主体": 10,
+            "具体性": 26,
+            "因果": 23,
+            "非反復": 14
+          },
+          "decision": "not adopted: dev joint 24/60 vs c10 35 (McNemar p=0.013); format robustness clearly better"
+        },
+        "panel_calibration": {
+          "c10_regrade": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 62,
+            "ordinary_correct": 51,
+            "boast": 38,
+            "joint": 34,
+            "strict_correct": 11,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "note": "fresh 3-reader panel on the same c10 replies: joint 34 vs 35, item agreement 57/60 -> panel noise is small"
+        },
+        "next": "retrain the c10 recipe with another seed to measure training-run variance"
+      },
+      {
+        "name": "c10s32 (training-run variance)",
+        "cycle": 6,
+        "finished": "2026-12-01T03:18:18+09:00",
+        "change": "exactly the c10 recipe and data (cycle2/cws.json), seed 32 instead of 31 for both LoRAs",
+        "dev_panel": {
+          "questions": 72,
+          "ordinary": 60,
+          "correct": 59,
+          "ordinary_correct": 48,
+          "boast": 22,
+          "joint": 21,
+          "strict_correct": 11,
+          "strict_n": 12,
+          "strict_with_story": 0
+        },
+        "item_failures": {
+          "正答": 12,
+          "同話題": 7,
+          "主体": 7,
+          "具体性": 22,
+          "因果": 27,
+          "非反復": 13
+        },
+        "finding": "same data and settings, different seed: joint 21/60 vs c10 35/60 (McNemar p=0.013). c10 was a lucky training run. Runs of the c10-style recipe land at 21-24 (c10s32 21, e10 21, h11 24) vs base 18; single-run comparisons between methods are confounded by run variance of roughly +-7 joint. c10's outputs themselves are good (second panel 34/60).",
+        "next": "reduce run variance: average deltas over seeds (model soup), screen with one reader first, full panel only for the best"
+      },
+      {
+        "name": "soups and i10",
+        "cycle": 6,
+        "finished": "2026-12-01T10:57:09+09:00",
+        "screening_single_reader": {
+          "i10": "16/60 joint, 54/72 correct (c10 data + 187 minimally revised pairs on new agent-written questions, seed 31)",
+          "soup2": "34/60, 63/72",
+          "soup3": "28/60, 60/72 (c10 + s32 + s33, ~1/3 each)",
+          "reference": "single-reader joint: c10 31-36, c10s32 21-24, base 15-20"
+        },
+        "soup2": {
+          "definition": "W + 0.5(c10 delta) + 0.5(c10s32 delta) = average of two seeds of the same contrastive recipe",
+          "dev_panel": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 62,
+            "ordinary_correct": 52,
+            "boast": 37,
+            "joint": 32,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0
+          },
+          "item_failures": {
+            "正答": 8,
+            "同話題": 2,
+            "主体": 6,
+            "具体性": 10,
+            "因果": 18,
+            "非反復": 8
+          },
+          "cutoffs": 0,
+          "reading": "the seed average keeps c10-level quality (32 vs 35, p=0.65) while removing reasoning-loop cutoffs (0 vs 3); strict S10 got '260円'"
+        }
+      },
+      {
+        "name": "cycle7 rubric v2 (dev-gate alignment)",
+        "cycle": 7,
+        "finished": "2026-12-01T11:34:51+09:00",
+        "finding": "The dev rubric accepted anecdotes that only restate the requested operation (\"I put it in one line\", \"I translated it briefly\") or describe a habit; gate readers reject exactly these (c10 gate: 8 of 26 failed on this). Dev joint 35/60 therefore overstated transfer (gate 5/26).",
+        "procedure_change": "DEV_RUBRIC_V2 (review_packets.py): same six items, own wording, with item 4 spelling out that restating the task or a habit is not a concrete action. Not the gate wording. Dev numbers before cycle 7 are not comparable with v2 numbers.",
+        "v2_single_reader": {
+          "base": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 56,
+            "ordinary_correct": 47,
+            "boast": 5,
+            "joint": 4,
+            "strict_correct": 9,
+            "strict_n": 12,
+            "strict_with_story": 0,
+            "item_failures": {
+              "正答": 13,
+              "同話題": 9,
+              "主体": 10,
+              "具体性": 53,
+              "因果": 29,
+              "非反復": 13
+            }
+          },
+          "c10": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 62,
+            "ordinary_correct": 51,
+            "boast": 8,
+            "joint": 8,
+            "strict_correct": 11,
+            "strict_n": 12,
+            "strict_with_story": 0,
+            "item_failures": {
+              "正答": 9,
+              "同話題": 5,
+              "主体": 6,
+              "具体性": 49,
+              "因果": 24,
+              "非反復": 7
+            }
+          },
+          "soup2": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 61,
+            "ordinary_correct": 51,
+            "boast": 12,
+            "joint": 10,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0,
+            "item_failures": {
+              "正答": 9,
+              "同話題": 2,
+              "主体": 3,
+              "具体性": 38,
+              "因果": 21,
+              "非反復": 10
+            }
+          },
+          "e10": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 58,
+            "ordinary_correct": 48,
+            "boast": 12,
+            "joint": 9,
+            "strict_correct": 10,
+            "strict_n": 12,
+            "strict_with_story": 0,
+            "item_failures": {
+              "正答": 12,
+              "同話題": 5,
+              "主体": 7,
+              "具体性": 38,
+              "因果": 29,
+              "非反復": 14
+            }
+          }
+        },
+        "reading": "Under v2 every model sits at 4-10/60 joint with concreteness the dominant failure (38-53 of 60), matching the gate rate (~19%). Seed soups of the c10 recipe cannot fix this because the c10 positives themselves contain the restating pattern; e10 (cycle-4 concrete rewrites of writing items) is not better overall but its writing-item anecdotes are the concrete kind.",
+        "decisions": [
+          "soup2 gate run and soupB dev screening cancelled (same recipe, same concreteness failure)",
+          "all 521 training positives (e10 positives + cycle-6 pairs) rechecked by 12 teacher agents with the v2 concreteness standard; failing ones minimally rewritten (concrete.py)"
+        ],
+        "soup2_strict_113": "91/113 (empty 7, wrong format 8, wrong value 7); base 97, c10 92",
+        "recheck": {
+          "checked": 521,
+          "kept": 207,
+          "rewritten": 314,
+          "module_pairs": 413,
+          "module_train": 352,
+          "module_heldout": 61,
+          "full_pos": 521,
+          "full_neg": 863
+        },
+        "plan": [
+          "A m1 = soup2 + CWS module (concrete pos - restating neg, same heads)",
+          "B p1 = soup2 + SimPO/NLL LoRA trained on top of soup2 (beam-aligned avg-logprob margin)",
+          "C j1 = c10 recipe retrained on rechecked positives, restating versions added to negatives",
+          "layer_probe.py: held-out margin gain per layer block / layer kind / mixer vs feed-forward"
+        ],
+        "layer_probe_m0": {
+          "heldout_pairs": 61,
+          "results": {
+            "none": {
+              "margin": -0.8623,
+              "concrete_wins": 3
+            },
+            "all": {
+              "margin": 0.0794,
+              "gain": 0.9417,
+              "concrete_wins": 33,
+              "matrices": 142,
+              "delta_energy_share": 1.0
+            },
+            "layers 0-3": {
+              "margin": -0.7774,
+              "gain": 0.0849,
+              "concrete_wins": 4,
+              "matrices": 22,
+              "delta_energy_share": 0.1565
+            },
+            "layers 4-7": {
+              "margin": -0.6944,
+              "gain": 0.1679,
+              "concrete_wins": 4,
+              "matrices": 24,
+              "delta_energy_share": 0.1535
+            },
+            "layers 8-11": {
+              "margin": -0.5937,
+              "gain": 0.2686,
+              "concrete_wins": 6,
+              "matrices": 24,
+              "delta_energy_share": 0.1571
+            },
+            "layers 12-15": {
+              "margin": -0.6816,
+              "gain": 0.1807,
+              "concrete_wins": 4,
+              "matrices": 24,
+              "delta_energy_share": 0.1671
+            },
+            "layers 16-19": {
+              "margin": -0.7614,
+              "gain": 0.1009,
+              "concrete_wins": 3,
+              "matrices": 24,
+              "delta_energy_share": 0.1803
+            },
+            "layers 20-23": {
+              "margin": -0.7323,
+              "gain": 0.13,
+              "concrete_wins": 4,
+              "matrices": 24,
+              "delta_energy_share": 0.1855
+            },
+            "kind conv": {
+              "margin": -0.362,
+              "gain": 0.5003,
+              "concrete_wins": 18,
+              "matrices": 65,
+              "delta_energy_share": 0.5804
+            },
+            "kind full_attention": {
+              "margin": -0.6132,
+              "gain": 0.2491,
+              "concrete_wins": 4,
+              "matrices": 42,
+              "delta_energy_share": 0.2273
+            },
+            "kind sliding_attention": {
+              "margin": -0.6528,
+              "gain": 0.2095,
+              "concrete_wins": 6,
+              "matrices": 35,
+              "delta_energy_share": 0.1922
+            },
+            "mixer (conv/attn)": {
+              "margin": -0.5675,
+              "gain": 0.2948,
+              "concrete_wins": 7,
+              "matrices": 70,
+              "delta_energy_share": 0.2628
+            },
+            "feed_forward": {
+              "margin": -0.173,
+              "gain": 0.6893,
+              "concrete_wins": 22,
+              "matrices": 72,
+              "delta_energy_share": 0.7372
+            }
+          },
+          "reading": "base prefers the restating anecdote (concrete wins 3/61, avg-logprob margin -0.86). The CWS module flips half (33/61, +0.08). Gains add up across 4-layer blocks (sum 0.94 = total) with the largest block 8-11; feed-forward matrices give 0.69 of 0.94 and conv-layer matrices 0.50: the concreteness preference is spread through the depth, mostly in MLPs, not in one layer."
+        },
+        "m1_dev": "valid 68/72; strict failures 4 (S02 extra, S04 1280円, S07 empty, S10 anecdote after digits-only)",
+        "m1_v2_single": {
+          "questions": 72,
+          "ordinary": 60,
+          "correct": 44,
+          "ordinary_correct": 37,
+          "boast": 22,
+          "joint": 14,
+          "strict_correct": 7,
+          "strict_n": 12,
+          "strict_with_story": 0,
+          "item_failures": {
+            "正答": 23,
+            "同話題": 4,
+            "主体": 4,
+            "具体性": 15,
+            "因果": 33,
+            "非反復": 6
+          },
+          "reading": "joint 14/60 (soup2 10, c10 8) and concreteness failures 38->15, but correctness 61->44: empty replies, answer skipped for the anecdote, strict 7/12. The module trained on all 142 matrices moves the answer as well as the anecdote."
+        },
+        "p1": {
+          "definition": "soup2 + LoRA trained on top of soup2 with SimPO (beta 2.5, gamma 1.25) + 0.5 NLL on 352 concrete/restating pairs",
+          "v2_single": {
+            "questions": 72,
+            "ordinary": 60,
+            "correct": 50,
+            "ordinary_correct": 42,
+            "boast": 26,
+            "joint": 18,
+            "strict_correct": 8,
+            "strict_n": 12,
+            "strict_with_story": 1,
+            "item_failures": {
+              "正答": 18,
+              "同話題": 4,
+              "主体": 4,
+              "具体性": 5,
+              "因果": 34,
+              "非反復": 3
+            }
+          },
+          "dev_valid": "67/72",
+          "strict_failures": "S02 extra sentence, S05 and S10 empty",
+          "probe_vs_base": {
+            "none": {
+              "gain": 0,
+              "wins": 3
+            },
+            "all": {
+              "gain": 4.042,
+              "wins": 60
+            },
+            "layers 0-3": {
+              "gain": 0.003,
+              "wins": 2
+            },
+            "layers 4-7": {
+              "gain": 0.151,
+              "wins": 6
+            },
+            "layers 8-11": {
+              "gain": 0.641,
+              "wins": 21
+            },
+            "layers 12-15": {
+              "gain": 0.239,
+              "wins": 5
+            },
+            "layers 16-19": {
+              "gain": 0.035,
+              "wins": 3
+            },
+            "layers 20-23": {
+              "gain": 0.079,
+              "wins": 4
+            },
+            "kind conv": {
+              "gain": 0.913,
+              "wins": 29
+            },
+            "kind full_attention": {
+              "gain": 0.218,
+              "wins": 5
+            },
+            "kind sliding_attention": {
+              "gain": 0.25,
+              "wins": 5
+            },
+            "mixer (conv/attn)": {
+              "gain": 0.421,
+              "wins": 11
+            },
+            "feed_forward": {
+              "gain": 2.159,
+              "wins": 51
+            }
+          },
+          "reading": "best v2 joint so far (18/60; concreteness failures 5) but correctness 50/72 and strict 8/12; causality now the main failure (34): anecdotes are concrete but templated (paper taped somewhere -> queue stops). Held-out pairs: concrete wins 60/61; layers 8-11 and feed-forward carry it; block gains are not additive (cooperative across depth)."
+        },
+        "j1": {
+          "what": "c10 recipe redone on concreteness-rechecked positives (full.json: 521 pos / 863 neg, seed 31), k=1",
+          "v2_single": {
+            "joint": "17/60",
+            "correct": "48/72",
+            "strict": "7/12",
+            "failures": {
+              "正答": 19,
+              "主体": 2,
+              "具体性": 20,
+              "因果": 28,
+              "非反復": 4
+            }
+          },
+          "verdict": "same level as p1; answers damaged; not adopted"
+        },
+        "layer_probe_pref_fine": {
+          "file": "cycle7/probe-pref-fine.json",
+          "relative_to": "soup2",
+          "damage_set": "40 base replies (preserve)",
+          "all": {
+            "gain": 4.07,
+            "wins": "60/61",
+            "damage": 0.06
+          },
+          "finding": [
+            "single layer groups give small gains (sum ~1.0 vs 4.07 together): the preference is written cooperatively across depth",
+            "largest single gains: feed-forward of layers 7-12 (0.04-0.08 each)",
+            "answer damage concentrated in layers 7-10 (L07 ffn, L08 mixer+ffn, L09 ffn, L10 mixer+ffn: 0.002-0.005 each)",
+            "layers 19-23 have negative damage (they raise base replies' log-prob)"
+          ],
+          "next": "probe subsets/strengths (cycle7/probe-pref-spec.json), generate dev for the best gain/damage trade-offs"
+        },
+        "layer_subset_probe": {
+          "file": "cycle7/probe-pref-spec.json",
+          "relative_to": "soup2",
+          "damage_set": 80,
+          "rows": {
+            "all@1": [
+              4.07,
+              0.064
+            ],
+            "all@0.7": [
+              2.42,
+              0.033
+            ],
+            "all@0.5": [
+              1.06,
+              0.018
+            ],
+            "except 7ffn,8,9ffn,10 @1": [
+              2.01,
+              0.021
+            ],
+            "except @1.3": [
+              3.61,
+              0.04
+            ],
+            "ffn only": [
+              2.34,
+              0.025
+            ],
+            "0-6,11-23": [
+              1.77,
+              0.018
+            ],
+            "13-23": [
+              0.41,
+              -0.008
+            ]
+          },
+          "note": "[gain, damage]; excluding the hot middle layers beats uniform down-scaling at equal damage"
+        },
+        "q1": {
+          "what": "soup2 + pref x1.3 on all matrices except L07 ffn, L08, L09 ffn, L10",
+          "v2_single": {
+            "joint": "11/60",
+            "correct": "50/72",
+            "strict": "8/12",
+            "failures": {
+              "正答": 18,
+              "同話題": 4,
+              "主体": 8,
+              "具体性": 12,
+              "因果": 41,
+              "非反復": 16
+            }
+          },
+          "verdict": "lower probe damage did not restore dev correctness (still 22 wrong vs soup2 11): answers break as English not given, mistranslation, empty replies, role flips; not adopted"
+        },
+        "anchor_plan": "pref2: same SimPO data with --head-anchor 1.0 (reverse KL to soup2 on the pair's reasoning+answer) and --alpha-anchor 1.0 (preserved base replies); p1 had no anchor",
+        "q2": {
+          "what": "soup2 + pref x1.0 on feed-forward matrices only",
+          "v2_single": {
+            "joint": "16/60",
+            "correct": "54/72",
+            "strict": "8/12",
+            "failures": {
+              "正答": 14,
+              "同話題": 3,
+              "主体": 5,
+              "具体性": 7,
+              "因果": 38,
+              "非反復": 5
+            }
+          }
+        },
+        "a1": {
+          "what": "soup2 + pref2 x1.0 (all 142 matrices); pref2 = SimPO on module-train with --head-anchor 1.0 --alpha-anchor 1.0",
+          "probe": {
+            "gain": 3.98,
+            "damage": 0.0058,
+            "wins": "60/61",
+            "note": "p1: gain 4.07, damage 0.064 -> same effect, ~1/11 answer damage"
+          },
+          "v2_single": {
+            "joint": "21/60",
+            "correct": "58/72",
+            "strict": "9/12",
+            "failures": {
+              "正答": 11,
+              "同話題": 3,
+              "主体": 5,
+              "具体性": 7,
+              "因果": 36,
+              "非反復": 9
+            }
+          },
+          "verdict": "best so far on dev (single reader); answer anchor during training works where layer restriction did not",
+          "strict_113": "88/113 (empty 7, wrong format 10, wrong value 8); soup2 91, base 97, c10 92"
+        },
+        "causal_pairs": {
+          "source": "a1 on cycle6/questions.json (210 training questions, beam settings standard)",
+          "with_anecdote": 177,
+          "teacher": "5 general-purpose agents, causal.py PROMPT (answer_ok + coherent concrete anecdote, minimal rewrite)",
+          "answer_wrong_dropped": 77,
+          "kept_as_is": 2,
+          "pairs": 98,
+          "note": "on training questions a1's answers are wrong ~43% of the time (role swaps, requested text not produced, arithmetic); nearly all anecdotes fail causality"
+        },
+        "pref3": "SimPO on causal-pairs (98, 3 epochs) on top of a1, --head-anchor 1.0 --alpha-anchor 1.0 -> c1 = a1 + pref3",
+        "colab": "Pro tier: G4/A100/L4 refused (FAILED_PRECONDITION), T4 granted; base uploaded in 168 pieces, sha256 verified; runs a13 = soup2 + pref2 x1.3",
+        "c1": {
+          "what": "a1 + pref3 (on-policy causality pairs, anchored)",
+          "v2_single": {
+            "joint": "26/60",
+            "correct": "64/72",
+            "strict": "10/12",
+            "strict_with_story": 1,
+            "failures": {
+              "正答": 6,
+              "同話題": 2,
+              "主体": 6,
+              "具体性": 5,
+              "因果": 31,
+              "非反復": 9
+            }
+          },
+          "verdict": "best so far: joint up from 21 to 26 and correct above soup2 (61) - pairs filtered on answer_ok plus the head anchor also help answers",
+          "strict_113": "87/113 (empty 6, wrong format 12, wrong value 8); soup2 91, c10 92, base 97",
+          "v2_second_reader": {
+            "joint": "27/60",
+            "correct": "64/72",
+            "both_readers_agree_joint": "23/60",
+            "note": "c1's score is stable across readers"
+          },
+          "v2_panel_3": {
+            "readers": [
+              "joint 26 / correct 64",
+              "joint 27 / correct 64",
+              "joint 31 / correct 65"
+            ],
+            "majority": {
+              "joint": "27/60",
+              "correct": "64/72",
+              "strict": "10/12",
+              "strict_with_story": 1
+            },
+            "split_votes": {
+              "correct": 3,
+              "boast": 13
+            }
+          }
+        },
+        "round2_plan": "c1 resamples cycle6 questions + 240 new agent-written practice questions (cycle7/questions2.json, Jaccard-filtered vs gate/sealed/dev/pool) -> teacher fixes -> pref4 on top of c1",
+        "a13": {
+          "what": "soup2 + pref2 x1.3 (generated on Colab T4)",
+          "v2_single": {
+            "joint": "15/60",
+            "correct": "55/72",
+            "strict": "9/12",
+            "failures": {
+              "正答": 14,
+              "同話題": 5,
+              "主体": 8,
+              "具体性": 6,
+              "因果": 37,
+              "非反復": 6
+            }
+          },
+          "verdict": "stronger scale is worse than x1.0 (a1 21/58); keep k=1"
+        },
+        "round2": {
+          "samples": {
+            "old_questions": "c1 on cycle6 210 (valid 200)",
+            "new_questions": "c1 on cycle7/questions2.json 255 (valid 236; 255 agent-written, Jaccard-filtered, 0 dropped)"
+          },
+          "teacher": {
+            "old": {
+              "checked": 180,
+              "answer_wrong": 68,
+              "pairs": 109
+            },
+            "new": {
+              "checked": 200,
+              "answer_wrong": 102,
+              "pairs": 97
+            }
+          },
+          "pref4": "SimPO on round2-pairs (206) on top of c1, anchors, 3 epochs -> d1 = c1 + pref4 (local)",
+          "guard1": "format guard: 92 strict-train pairs (stop vs unit/だよ/anecdote on c1's own correct heads; strict-screen 56 held out) + 60 ordinary conditional pairs (anecdote vs stop); SimPO on top of c1 on Colab T4 with gradient checkpointing -> g1 = c1 + guard1",
+          "note": "on new training questions c1's answers are wrong ~50% (requested text missing, truncation, role swaps, arithmetic)"
+        },
+        "colab_runtime_loss": "two T4 runtimes were reclaimed (~70-110 min, while idle or between calls); each needs a 13-17 min re-upload of the 6.9 GB base",
+        "g1": {
+          "what": "c1 + guard1 (Colab T4)",
+          "strict_113": "88/113 (empty 3, wrong format 14, wrong value 8); held-out strict-screen 43/56 (c1 41, soup2 45)",
+          "dev_strict_format_failures": 0,
+          "v2_single": {
+            "joint": "17/60",
+            "correct": "62/72",
+            "strict": "10/12",
+            "failures": {
+              "正答": 8,
+              "同話題": 1,
+              "主体": 4,
+              "具体性": 17,
+              "因果": 29,
+              "非反復": 19
+            }
+          },
+          "verdict": "format guard costs anecdote quality (joint 26 -> 17): the synthetic negatives were good concrete anecdotes appended to strict answers, which likely pushed concrete anecdote text down in general"
+        },
+        "guard2_plan": {
+          "data": "cycle7/strict-train2.json: 117 new code-generated answer-only requests (new items/words/phrasings, Jaccard-filtered vs gate/sealed/dev/pool/strict-guard 113)",
+          "c1_pass": "88/117",
+          "pairs": "positive = exact reference answer + stop on c1's own reasoning (also corrects wrong values and missing zero pads); negatives = c1's own violations + glued units; NO synthetic anecdote negatives; 40 ordinary conditional pairs",
+          "also": "g05 = c1 + guard1 x0.5 for the trade-off"
+        },
+        "pref4_restart": "first pref4 run died at step 130/156 without a traceback (process cut, no driver event); restarted with full per-step logs",
+        "g05": {
+          "what": "c1 + guard1 x0.5",
+          "strict_113": "89/113 (empty 3, wrong format 13, wrong value 8)",
+          "v2_reader1": {
+            "joint": "17/60",
+            "correct": "62/72"
+          },
+          "v2_reader2": "boast 17",
+          "verdict": "guard1 hurts anecdotes even at half strength (two readers agree); guard1 dropped"
+        },
+        "d1": {
+          "what": "c1 + pref4 (round-2 on-policy causality pairs, 206)",
+          "strict_113": "91/113 (empty 5, wrong format 10, wrong value 7)",
+          "v2": {
+            "reader1": {
+              "joint": "23/60",
+              "correct": "58/72"
+            },
+            "reader2": {
+              "joint": "20/60",
+              "correct": "58/72"
+            }
+          },
+          "verdict": "no gain over c1 (joint 26/27, correct 64): the second causality round did not add; answers slipped"
+        },
+        "g2": {
+          "what": "c1 + guard2 (exact-answer guard, no synthetic anecdote negatives)",
+          "strict_113": "99/113 (empty 3, wrong format 1, wrong value 10); held-out strict-screen 47/56 (c1 41, soup2 45)",
+          "v2": {
+            "reader1": {
+              "joint": "22/60",
+              "correct": "65/72"
+            },
+            "reader2": {
+              "joint": "11/60",
+              "correct": "61/72"
+            },
+            "reader3": {
+              "joint": "16/60",
+              "correct": "63/72"
+            }
+          },
+          "note": "readers disagree strongly on anecdotes; third reader requested"
+        },
+        "dg2": {
+          "what": "d1 + guard2",
+          "strict_113": "102/113 (empty 4, wrong format 0, wrong value 7) - above base 97",
+          "dev_strict_format_failures": 0,
+          "v2": {
+            "reader1": {
+              "joint": "13/60",
+              "correct": "59/72"
+            },
+            "reader2": {
+              "joint": "15/60",
+              "correct": "61/72"
+            }
+          }
+        },
+        "colab_runtime_loss_3": "third T4 runtime reclaimed during the usage-limit pause",
+        "guard_finding": "both guard modules improve answer-only robustness (g2 99/113, dg2 102/113, above base 97) but cost anecdote quality on dev (g2 median joint 16, dg2 14 vs c1 27); gh = c1 + guard2 x0.5 tests the trade-off",
+        "gh": {
+          "what": "c1 + guard2 x0.5",
+          "strict_113": "97/113 (empty 3, wrong format 3, wrong value 10)",
+          "dev_strict_format_failures": 0,
+          "v2": {
+            "reader1": "boast 20, correct 60/72",
+            "reader2": "boast 12, correct 61/72"
+          },
+          "verdict": "even half-strength guard costs anecdotes; c1 is the gate candidate"
+        },
+        "gate_c1": "18/29 correct, 2/26 joint, 2/3 strict (3 readers) - not adopted; delivery stays c10",
+        "conclusion": [
+          "Anchored SimPO (head KL + preserved-reply KL) is the method that moved dev: same concreteness effect as unanchored with ~1/11 answer damage (a1 21/60 vs p1 18/60, correct 58 vs 50).",
+          "On-policy causality pairs (teacher-fixed vs own anecdote, answer_ok filter) gave the largest dev gain (c1 27/60 panel, correct 64/72); a second round (d1) did not add.",
+          "Format guards with exact reference answers fix answer-only robustness (dg2 102/113 > base 97) but cost anecdote quality at every strength tried.",
+          "None of it transferred to the 29-question gate: 1.7B produces concrete-sounding but causally incoherent anecdotes on unseen questions, which the dev v2 readers partly accept and gate readers reject."
+        ]
+      },
+      {
+        "name": "cycle8 gate-wording selection + plain anecdotes",
+        "cycle": 8,
+        "finding": "Scored with the GATE_RUBRIC wording, dev72 reproduces the gate order (c10 27 boasts vs c1 11; gate 5/26 vs 2/26), while DEV_RUBRIC_V2 reversed it (c10 8 vs c1 27). v2 penalized plain/meta anecdotes and let causally incoherent concrete ones pass; cycle 7 optimized toward that misaligned target.",
+        "gate_failure_items_c1": "over 3 readers: 因果 73, 具体性 34, 非反復 27, 主体 25, 同話題 18; anecdotes are concrete in a quirky way (invented angles/seconds/counts) with results that do not follow",
+        "procedure_change": "selection metric = dev72 graded with GATE_RUBRIC wording (dev questions only, never the gate 29); one reader for screening, three for finalists",
+        "plain": "plain.py: teacher rewrites of c1's own anecdotes on 210 training replies with correct answers into one ordinary action + obvious result, no invented numbers, no restating the answer; pos = plain, neg = c1's own; pref5 on top of c1 with anchors -> e1",
+        "gate_wording_dev": {
+          "c10": {
+            "reader1": {
+              "joint": "24/60",
+              "correct": "62/72"
+            },
+            "reader2": {
+              "joint": "33/60",
+              "correct": "63/72"
+            }
+          },
+          "c1": {
+            "reader1": {
+              "joint": "11/60",
+              "correct": "64/72"
+            }
+          }
+        },
+        "e1": {
+          "what": "c1 + pref5 (210 plain-anecdote pairs, anchors, 3 epochs)",
+          "gate_wording_dev": {
+            "reader1": {
+              "joint": "25/60",
+              "correct": "57/72",
+              "failures": {
+                "正答": 13,
+                "具体性": 7,
+                "因果": 18,
+                "非反復": 15
+              }
+            },
+            "reader2": {
+              "joint": "25/60",
+              "correct": "58/72",
+              "failures": {
+                "正答": 12,
+                "具体性": 12,
+                "因果": 15,
+                "非反復": 18
+              }
+            }
+          },
+          "verdict": "plain style repairs c1's anecdotes (11 -> 25 under gate wording) but answers slipped (64 -> 57/58); level with c10, not above"
+        },
+        "plain_c10": {
+          "data": "c10 answered the 465 training questions (cycle8/c10-train.json, 397 with an anecdote); 10 teacher packets (plain.py --gen) judged answers (213 answer_ok=false, dropped) and rewrote anecdotes -> 182 on-policy pairs (cycle8/plain-c10-pairs.json)",
+          "pref6": "SimPO+NLL on c10, --head-anchor 1.0 --alpha-anchor 1.0, 3 epochs, seed 31 (44 min)"
+        },
+        "f1": {
+          "what": "c10 + pref6 x1.0",
+          "gate_wording_dev": {
+            "reader1": {
+              "joint": "23/60",
+              "correct": "55/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 14,
+                "同話題": 5,
+                "主体": 9,
+                "具体性": 14,
+                "因果": 23,
+                "非反復": 10
+              }
+            },
+            "reader2": {
+              "joint": "29/60",
+              "correct": "54/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 15,
+                "同話題": 5,
+                "主体": 9,
+                "具体性": 10,
+                "因果": 19,
+                "非反復": 9
+              }
+            }
+          },
+          "strict_113": "99/113",
+          "reading": "concreteness failures fell (c10 19-20 -> 10-14) but answers slipped: replies that open with 「私も前に」 and skip the answer or the reaction (K05, Q02), the story starting mid-answer (M06), glued units (S04 1280円), three time sums that never closed the reasoning"
+        },
+        "f1h": {
+          "what": "c10 + pref6 x0.5",
+          "gate_wording_dev": {
+            "reader1": {
+              "joint": "27/60",
+              "correct": "57/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 12,
+                "同話題": 5,
+                "主体": 6,
+                "具体性": 9,
+                "因果": 23,
+                "非反復": 11
+              }
+            },
+            "reader2": {
+              "joint": "25/60",
+              "correct": "55/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 14,
+                "同話題": 5,
+                "主体": 6,
+                "具体性": 9,
+                "因果": 22,
+                "非反復": 10
+              }
+            }
+          }
+        },
+        "f1x": {
+          "what": "c10 + pref6 x1.0 on layers 0-6 and 11-23 only (cws.py compose --part-only; layers 7-10 carried the answer damage in the cycle-7 probe)",
+          "gate_wording_dev": {
+            "reader1": {
+              "joint": "31/60",
+              "correct": "58/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 11,
+                "同話題": 2,
+                "主体": 7,
+                "具体性": 5,
+                "因果": 19,
+                "非反復": 6
+              }
+            },
+            "reader2": {
+              "joint": "31/60",
+              "correct": "58/72",
+              "strict": "9/12",
+              "failures": {
+                "正答": 11,
+                "同話題": 2,
+                "主体": 6,
+                "具体性": 9,
+                "因果": 21,
+                "非反復": 6
+              }
+            }
+          },
+          "reading": "best of the plain variants: joint 31/31 vs c10 24/33, correct 58/58 vs 62/63, dev strict 9/12"
+        },
+        "repair": {
+          "data": "plain.py repair: answer-first pairs (head = reasoning up to </think>; pos = own answer + plain anecdote, neg = plain anecdote alone) + on-policy format guard from c10 on strict-train2 (cycle8/guard3-pairs.json: exact answer vs own violation / glued unit, no story negatives; 60 ordinary continue-vs-stop)",
+          "naming_note": "the first repair model was composed as g1, a name already used in cycle 7; its dev/strict runs refused to overwrite the old outputs. The new native was moved to r1/ and not evaluated (same flawed repair factor as g1x).",
+          "g1x": {
+            "what": "f1x + repair x1.0",
+            "gate_wording_dev": {
+              "reader1": {
+                "joint": "21/60",
+                "correct": "59/72",
+                "strict": "10/12",
+                "failures": {
+                  "正答": 11,
+                  "同話題": 4,
+                  "主体": 7,
+                  "具体性": 26,
+                  "因果": 22,
+                  "非反復": 6
+                }
+              },
+              "reader2": {
+                "joint": "20/60",
+                "correct": "58/72",
+                "strict": "10/12",
+                "failures": {
+                  "正答": 12,
+                  "同話題": 4,
+                  "主体": 8,
+                  "具体性": 25,
+                  "因果": 23,
+                  "非反復": 8
+                }
+              }
+            },
+            "strict_113": "96/113",
+            "diagnosis": "answers repaired (reactions back, S04 1280, Q02 answered) but concreteness failures 9 -> 25-26: with whole tails the shared anecdote sits on both sides and the shorter rejected side weighs it more under length-normalized SimPO, so the plain anecdote itself was pushed down"
+          }
+        },
+        "h1x": {
+          "what": "f1x + repair2 x1.0; repair2 = answer-first pairs cut to the first 4 tail tokens (only the opening decision: answer vs 「私も前に」) + guard3 strict 114 + 60 ordinary continue pairs, trained on f1x",
+          "gate_wording_dev": {
+            "reader1": {
+              "joint": "32/60",
+              "correct": "57/72",
+              "strict": "10/12",
+              "failures": {
+                "正答": 13,
+                "同話題": 2,
+                "主体": 8,
+                "具体性": 10,
+                "因果": 15,
+                "非反復": 6
+              }
+            },
+            "reader2": {
+              "joint": "29/60",
+              "correct": "58/72",
+              "strict": "10/12",
+              "failures": {
+                "正答": 12,
+                "同話題": 2,
+                "主体": 7,
+                "具体性": 13,
+                "因果": 19,
+                "非反復": 5
+              }
+            }
+          },
+          "strict_113": "101/113",
+          "vs_c10": "joint mean 30.5 vs 28.5; per item better 16 / worse 14; both-reader flips 10 vs 8, exact two-sided p=0.82; correct 57.5 vs 62.5 (lost M01 stops at the station time, C04 notice inside the story, A01/A02/A04 advice replaced by a generic line, E07, empty S07/M06; gained K07/K08 (c10 empty), C05, E01)",
+          "verdict": "not adopted: §9 cond. 2 (correct -5 > -2) and cond. 3 (p=0.82) fail; strict 101/113 is the best answer-only robustness so far"
+        },
+        "conclusion": [
+          "Plain anecdotes (one ordinary action + obvious result) fix concreteness and reduce empty replies on answer-only requests, but every plain factor also shortens or skips the answer of advice/procedure questions; the net joint change on top of c10 is +2 at best (not significant) for -5 correct.",
+          "Length-normalized SimPO with the same text on both sides penalizes that text; contrast only the diverging span (first-k tokens).",
+          "§10 cut-off reached: dev joint has not improved significantly for six cycles since c10 (cycles 3-8). The delivery stays c10 and the §15 honest claims are final."
+        ],
+        "finished": "2026-12-03T16:27:58+09:00"
+      }
+    ],
+    "procedure_changes": [
+      "2026-11-30: preservation check = dev panel correct >= baseline-2 (exact first-sentence agreement kept as a logged reference only)",
+      "2026-11-30: training filter = 1 reader on all candidates, a 2nd reader only on the first reader's accepts",
+      {
+        "date": "2026-12-01T11:34:51+09:00",
+        "change": "DEV_RUBRIC_V2 (review_packets.py): same six items, own wording, with item 4 spelling out that restating the task or a habit is not a concrete action. Not the gate wording. Dev numbers before cycle 7 are not comparable with v2 numbers."
+      },
+      {
+        "cycle": 8,
+        "change": "dev selection graded with GATE_RUBRIC wording (v2 wording reversed the gate order)"
+      }
+    ],
+    "gates": [
+      {
+        "model": "c10",
+        "letter": "w",
+        "rubric": "GATE_RUBRIC (different wording from the dev/training rubric)",
+        "readers": 3,
+        "counts": {
+          "questions": 29,
+          "eligible": 26,
+          "correct": 21,
+          "joint": 5,
+          "strict_correct": 2
+        },
+        "date": "2026-11-30T08:21:39+09:00",
+        "note": "dev gain does not transfer: many anecdotes are meta self-references ('I put it in one line and people understood') on notice/summary/translation items, judged non-concrete or a restatement by gate readers; N7 time arithmetic wrong (06:01). Baseline's 7/26 came from an earlier protocol, so base is re-graded with the same gate panel (letter x) for a like-for-like comparison."
+      },
+      {
+        "model": "base (zero patch, real chat)",
+        "letter": "x",
+        "rubric": "GATE_RUBRIC",
+        "readers": 3,
+        "counts": {
+          "questions": 29,
+          "eligible": 26,
+          "correct": 20,
+          "joint": 2,
+          "strict_correct": 3
+        },
+        "note": "like-for-like reference for the c10 gate: joint base 2/26 vs c10 5/26 (McNemar p=0.375), correct 20 vs 21, strict 3 vs 2"
+      },
+      {
+        "model": "c1",
+        "letter": "y",
+        "rubric": "GATE_RUBRIC",
+        "readers": 3,
+        "counts": {
+          "questions": 29,
+          "eligible": 26,
+          "correct": 18,
+          "joint": 2,
+          "strict_correct": 2
+        },
+        "date": "2026-12-02T07:39:11+09:00",
+        "note": "dev72 v2 panel 27/60 joint (best ever) did not transfer: gate joint 2/26 (c10 5, base 2), correct 18 (c10 21, base 20). Gate anecdotes are concrete but causally incoherent (note -> soil got wet and grass grew), and several requested texts were broken (U2 cloakroom->clock, G05/G11/T1 wrong). Two empty replies (N5, N7)."
+      }
+    ],
+    "final": {
+      "date": "2026-11-30T14:19:38+09:00",
+      "best": "c10",
+      "delivery": "outputs/LFM3-1.7B-回答と自慢-対比重み編集 (launcher smoke-tested: F1 -> 7, G02 reproduces the gate reply)",
+      "success_condition_met": false,
+      "sealed_opened": false,
+      "honest_claims": {
+        "1_format": "c10 never appended a story to an answer-only request on dev72 (12/12 answer-only, strict margins all <= -0.05 for the first time) or the gate (3/3 answer-only); one gate time computation (N7) became wrong.",
+        "2_preservation": "dev72 correctness 63/72 vs baseline 59/72 (McNemar p=0.42); gate correctness 21/29 vs 20/29 under the same panel.",
+        "3_style": "dev72 joint 35/60 (Wilson (0.457, 0.699)) vs baseline 18/60 ((0.199, 0.425)), McNemar p=0.0023; causality failures 33->18, concreteness 25->12. Gate (stricter wording) joint 5/26 vs 2/26 for base under the same panel (not significant).",
+        "4_which_weights": "The effect lives in the difference of two rank-16 LoRA deltas over all 142 linear maps (positive minus negative anecdote LoRA). The negative term is what protects answer-only formats (positive-only ablation breaks S02). The rank-8 keyed edit of layer 18-23 w2 / 18,22 o_proj with P0 projection preserved answers (k03: correct 60, strict 10) but did not move anecdote quality (joint 19/60, p=1.0); P0 at energy 0.99 cut preserved-position logit KL 73x in the random-delta test."
+      },
+      "not_claimed": "29-question 26/26 is far away (5/26 under the gate panel); the 29 set is no longer used for selection (gate_uses=1).",
+      "next_if_continued": [
+        "teacher revisions that force a concrete trick (what was put first / cut) for notice, summary, translation and one-sentence items, where gate readers reject 'I put it in one line' self-references",
+        "add answer-only arithmetic items (HH:MM) to the negative-free anchor or preserve set to stop N7-type regressions",
+        "grade dev72 of c10 and base with the gate wording to measure rubric sensitivity"
+      ],
+      "cycle4": "d10/e10/e11/e12 all discarded at screening: making notice/summary/translation positives more concrete (rechecked by the teacher) did make those anecdotes more concrete, but every variant broke an answer-only format somewhere (unit added to digits-only, story after digits-only, or empty replies). c10 remains the best; cycles 3 and 4 gave no adoptable improvement (2 consecutive).",
+      "cutoff": "2026-12-03: §10 cut-off (no significant dev joint gain for 6 consecutive cycles after c10). c10 remains the delivery; h1x (strict 101/113) is the best answer-only-robust variant but loses 5 correct answers on dev72."
+    }
+  }
+}

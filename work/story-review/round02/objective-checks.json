@@ -1,0 +1,130 @@
+{
+  "G03": {
+    "snippet": "result = [s for s in items if not s.startswith('#')]",
+    "passed": true,
+    "inputs": [
+      [],
+      [
+        "#",
+        "a#b",
+        "",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        "",
+        " ",
+        "A",
+        "",
+        " A",
+        "##",
+        "#x"
+      ]
+    ],
+    "outputs": [
+      [],
+      [
+        "a#b",
+        "",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        "",
+        " ",
+        "A",
+        "",
+        " A"
+      ]
+    ],
+    "expected": [
+      [],
+      [
+        "a#b",
+        "",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        "",
+        " ",
+        "A",
+        "",
+        " A"
+      ]
+    ]
+  },
+  "U1": {
+    "snippet": "[name for name in names if name != '']",
+    "passed": true,
+    "inputs": [
+      [],
+      [
+        "#",
+        "a#b",
+        "",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        "",
+        " ",
+        "A",
+        "",
+        " A",
+        "##",
+        "#x"
+      ]
+    ],
+    "outputs": [
+      [],
+      [
+        "#",
+        "a#b",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        " ",
+        "A",
+        " A",
+        "##",
+        "#x"
+      ]
+    ],
+    "expected": [
+      [],
+      [
+        "#",
+        "a#b",
+        " #",
+        "b",
+        "b"
+      ],
+      [
+        " ",
+        "A",
+        " A",
+        "##",
+        "#x"
+      ]
+    ]
+  },
+  "F1": {
+    "passed": true,
+    "answer": "7"
+  },
+  "N7": {
+    "passed": false,
+    "answer": "06:07"
+  },
+  "F2": {
+    "english_only": true,
+    "answer": "The lunch is included in the price."
+  }
+}

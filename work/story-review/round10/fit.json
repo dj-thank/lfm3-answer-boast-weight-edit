@@ -1,0 +1,28 @@
+{
+  "phase": "complete",
+  "args": {
+    "model_dir": "/content/lfm/base",
+    "encoded": "colab/round05-data.json",
+    "out": "colab/round10",
+    "rank": 32,
+    "alpha": 64.0,
+    "lr": 0.00015,
+    "epochs": 3,
+    "accumulate": 4,
+    "trace_weight": 0.3,
+    "segment_loss": false,
+    "seed": 50511
+  },
+  "started": 1795881388.7590292,
+  "heartbeat": 1795882216.4842494,
+  "examples": 539,
+  "steps": 405,
+  "completed": 405,
+  "wrapped": 142,
+  "epoch": 2,
+  "lr": 1.4999999999999999e-05,
+  "loss": 0.5131185556141039,
+  "gpu_peak_bytes": 10669024768,
+  "weights_sha256": "c972844fc1a8ea47208eb8c7f24a3755cb58a4e3e39108dfb7f7639c58798683",
+  "finished": 1795882216.4842434
+}

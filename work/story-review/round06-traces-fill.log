@@ -1,0 +1,27 @@
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+[transformers] The module name LFM3_hyphen_1_dot_7B_hyphen_回答先行・弱め (originally LFM3-1.7B-回答先行・弱め) is not a valid Python identifier. Please rename the original module to avoid import issues.
+
+Loading weights:   0%|          | 0/286 [00:00<?, ?it/s]
+Loading weights:   8%|▊         | 22/286 [00:00<00:01, 137.11it/s]
+Loading weights:  13%|█▎        | 36/286 [00:00<00:02, 93.10it/s] 
+Loading weights:  18%|█▊        | 52/286 [00:00<00:02, 95.34it/s]
+Loading weights:  22%|██▏       | 62/286 [00:00<00:02, 95.78it/s]
+Loading weights:  25%|██▌       | 72/286 [00:00<00:02, 93.85it/s]
+Loading weights:  29%|██▉       | 83/286 [00:00<00:02, 90.82it/s]
+Loading weights:  34%|███▍      | 98/286 [00:01<00:01, 94.64it/s]
+Loading weights:  40%|███▉      | 114/286 [00:01<00:01, 104.50it/s]
+Loading weights:  44%|████▎     | 125/286 [00:01<00:01, 91.89it/s] 
+Loading weights:  47%|████▋     | 135/286 [00:01<00:01, 79.80it/s]
+Loading weights:  51%|█████▏    | 147/286 [00:01<00:01, 82.30it/s]
+Loading weights:  55%|█████▍    | 156/286 [00:01<00:01, 74.14it/s]
+Loading weights:  57%|█████▋    | 164/286 [00:02<00:02, 46.02it/s]
+Loading weights:  59%|█████▉    | 170/286 [00:02<00:02, 40.91it/s]
+Loading weights:  66%|██████▌   | 189/286 [00:02<00:01, 58.98it/s]
+Loading weights:  78%|███████▊  | 222/286 [00:02<00:00, 85.10it/s]
+Loading weights:  81%|████████  | 232/286 [00:02<00:00, 79.64it/s]
+Loading weights:  84%|████████▍ | 241/286 [00:03<00:00, 62.43it/s]
+Loading weights: 100%|██████████| 286/286 [00:03<00:00, 89.09it/s]
+reused 503 collecting 36
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "venv/Lib/site-packages/_rocm_sdk_libraries/bin/gfx110220.HIP.fdb.txt"
+539 408 136 3ddc923a31dd1bb1fafac4970776e83f3c7a92a785341d49ea0a6b24be884617

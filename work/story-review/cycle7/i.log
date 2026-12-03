@@ -1,0 +1,13 @@
+[02:54] start pref4
+[03:44] exit 0
+[03:44] start d1c
+matrices 142
+[03:45] exit 0
+[03:45] start d1dev
+rows 72 valid 69 think median 127 max 1024
+[03:56] exit 0
+D1-DEV-DONE
+[03:56] start dg1c
+matrices 142
+[03:57] exit 0
+[03:57] start dg1dev

@@ -1,0 +1,11 @@
+[02:10] start pref4
+[02:53] exit 127
+[02:53] start d1-compose
+Traceback (most recent call last):
+FileNotFoundError: No such file or directory: story-review/cycle7/pref4/factors.safetensors
+[02:53] exit 1
+[02:53] start d1-dev
+Traceback (most recent call last):
+FileNotFoundError: No such file or directory: story-review/d1/native.safetensors
+[02:54] exit 1
+D1-DEV-DONE

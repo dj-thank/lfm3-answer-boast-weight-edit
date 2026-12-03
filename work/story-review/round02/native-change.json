@@ -1,0 +1,144 @@
+{
+  "source_sha256": "f5b415eb372e3d0273497adb19c0f7a0c9f33460f7f74887a1cb16b2aa52b532",
+  "checkpoint_sha256": "2b44d97b87e982ac9832a1c35e8761b7f2095aa2b0e52dc1ccc2a9ea8172afc5",
+  "native_tensors_in_source": 286,
+  "changes": {
+    "model.layers.10.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194301,
+      "max_abs": 0.0031001074239611626,
+      "relative_l2": 0.02913950762566134
+    },
+    "model.layers.10.self_attn.q_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194301,
+      "max_abs": 0.0031516742892563343,
+      "relative_l2": 0.03341024552802522
+    },
+    "model.layers.10.self_attn.v_proj.weight": {
+      "shape": [
+        512,
+        2048
+      ],
+      "changed": 1048575,
+      "max_abs": 0.0029096920043230057,
+      "relative_l2": 0.027117125980745505
+    },
+    "model.layers.12.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728628,
+      "max_abs": 0.0033697765320539474,
+      "relative_l2": 0.03361236037186854
+    },
+    "model.layers.16.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728627,
+      "max_abs": 0.003468478564172983,
+      "relative_l2": 0.03366395943900024
+    },
+    "model.layers.18.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194299,
+      "max_abs": 0.0031601618975400925,
+      "relative_l2": 0.031039868838881095
+    },
+    "model.layers.18.self_attn.q_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194297,
+      "max_abs": 0.0029587522149086,
+      "relative_l2": 0.030253184204306508
+    },
+    "model.layers.18.self_attn.v_proj.weight": {
+      "shape": [
+        512,
+        2048
+      ],
+      "changed": 1048575,
+      "max_abs": 0.003175918711349368,
+      "relative_l2": 0.030134499514810873
+    },
+    "model.layers.19.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728627,
+      "max_abs": 0.0031593162566423416,
+      "relative_l2": 0.03234548787510562
+    },
+    "model.layers.21.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728628,
+      "max_abs": 0.003250306472182274,
+      "relative_l2": 0.03176054402174849
+    },
+    "model.layers.22.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194301,
+      "max_abs": 0.0032969042658805847,
+      "relative_l2": 0.03309692707143929
+    },
+    "model.layers.22.self_attn.q_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194301,
+      "max_abs": 0.003327266313135624,
+      "relative_l2": 0.03311946328201952
+    },
+    "model.layers.22.self_attn.v_proj.weight": {
+      "shape": [
+        512,
+        2048
+      ],
+      "changed": 1048575,
+      "max_abs": 0.003018912859261036,
+      "relative_l2": 0.03159094564209929
+    },
+    "model.layers.23.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728628,
+      "max_abs": 0.0038489848375320435,
+      "relative_l2": 0.03189630043250216
+    },
+    "model.layers.8.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728631,
+      "max_abs": 0.0033655911684036255,
+      "relative_l2": 0.03392894207146666
+    }
+  },
+  "stored_bytes": 490735456,
+  "changed_coefficients": 122683294
+}

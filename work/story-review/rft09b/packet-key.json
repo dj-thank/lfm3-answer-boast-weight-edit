@@ -1,0 +1,3478 @@
+{
+  "R000": {
+    "group": "previous-200#2",
+    "sample": 0
+  },
+  "R001": {
+    "group": "general-比較-2",
+    "sample": 1
+  },
+  "R002": {
+    "group": "previous-15",
+    "sample": 0
+  },
+  "R003": {
+    "group": "previous-21",
+    "sample": 2
+  },
+  "R004": {
+    "group": "general-創作-2",
+    "sample": 3
+  },
+  "R005": {
+    "group": "previous-19",
+    "sample": 2
+  },
+  "R006": {
+    "group": "previous-19",
+    "sample": 1
+  },
+  "R007": {
+    "group": "round02-extra-78",
+    "sample": 1
+  },
+  "R008": {
+    "group": "examples-extra-9",
+    "sample": 3
+  },
+  "R009": {
+    "group": "examples-extra-10",
+    "sample": 2
+  },
+  "R010": {
+    "group": "P03",
+    "sample": 1
+  },
+  "R011": {
+    "group": "round02-extra-28",
+    "sample": 2
+  },
+  "R012": {
+    "group": "targeted-43",
+    "sample": 0
+  },
+  "R013": {
+    "group": "targeted-7",
+    "sample": 3
+  },
+  "R014": {
+    "group": "C02",
+    "sample": 3
+  },
+  "R015": {
+    "group": "examples-extra-3",
+    "sample": 2
+  },
+  "R016": {
+    "group": "previous-213#1",
+    "sample": 0
+  },
+  "R017": {
+    "group": "short-7",
+    "sample": 2
+  },
+  "R018": {
+    "group": "targeted-27",
+    "sample": 2
+  },
+  "R019": {
+    "group": "round02-extra-93",
+    "sample": 3
+  },
+  "R020": {
+    "group": "round02-extra-27",
+    "sample": 1
+  },
+  "R021": {
+    "group": "previous-59",
+    "sample": 2
+  },
+  "R022": {
+    "group": "previous-34#1",
+    "sample": 1
+  },
+  "R023": {
+    "group": "examples-extra-9",
+    "sample": 0
+  },
+  "R024": {
+    "group": "examples-extra-32",
+    "sample": 0
+  },
+  "R025": {
+    "group": "previous-201",
+    "sample": 0
+  },
+  "R026": {
+    "group": "previous-24",
+    "sample": 3
+  },
+  "R027": {
+    "group": "targeted-14",
+    "sample": 2
+  },
+  "R028": {
+    "group": "short-10",
+    "sample": 1
+  },
+  "R029": {
+    "group": "targeted-1",
+    "sample": 1
+  },
+  "R030": {
+    "group": "round02-extra-6",
+    "sample": 2
+  },
+  "R031": {
+    "group": "round02-extra-44",
+    "sample": 1
+  },
+  "R032": {
+    "group": "previous-260",
+    "sample": 0
+  },
+  "R033": {
+    "group": "previous-59",
+    "sample": 3
+  },
+  "R034": {
+    "group": "round02-extra-19",
+    "sample": 1
+  },
+  "R035": {
+    "group": "targeted-36",
+    "sample": 2
+  },
+  "R036": {
+    "group": "examples-extra-1",
+    "sample": 2
+  },
+  "R037": {
+    "group": "short-20",
+    "sample": 3
+  },
+  "R038": {
+    "group": "curated-RD-037",
+    "sample": 1
+  },
+  "R039": {
+    "group": "previous-27",
+    "sample": 0
+  },
+  "R040": {
+    "group": "round02-extra-70",
+    "sample": 3
+  },
+  "R041": {
+    "group": "targeted-27",
+    "sample": 1
+  },
+  "R042": {
+    "group": "round02-extra-45",
+    "sample": 0
+  },
+  "R043": {
+    "group": "previous-97",
+    "sample": 3
+  },
+  "R044": {
+    "group": "round02-extra-28",
+    "sample": 0
+  },
+  "R045": {
+    "group": "targeted-29",
+    "sample": 0
+  },
+  "R046": {
+    "group": "round02-extra-94",
+    "sample": 1
+  },
+  "R047": {
+    "group": "previous-201",
+    "sample": 3
+  },
+  "R048": {
+    "group": "examples-extra-4",
+    "sample": 2
+  },
+  "R049": {
+    "group": "curated-NG0127-draft1",
+    "sample": 3
+  },
+  "R050": {
+    "group": "previous-24",
+    "sample": 1
+  },
+  "R051": {
+    "group": "polish-23",
+    "sample": 3
+  },
+  "R052": {
+    "group": "examples-extra-17",
+    "sample": 0
+  },
+  "R053": {
+    "group": "examples-extra-14",
+    "sample": 0
+  },
+  "R054": {
+    "group": "previous-210",
+    "sample": 1
+  },
+  "R055": {
+    "group": "targeted-20",
+    "sample": 0
+  },
+  "R056": {
+    "group": "previous-63",
+    "sample": 3
+  },
+  "R057": {
+    "group": "R02",
+    "sample": 2
+  },
+  "R058": {
+    "group": "short-33",
+    "sample": 3
+  },
+  "R059": {
+    "group": "polish-12",
+    "sample": 3
+  },
+  "R060": {
+    "group": "previous-201",
+    "sample": 2
+  },
+  "R061": {
+    "group": "only-sum",
+    "sample": 2
+  },
+  "R062": {
+    "group": "round02-extra-64",
+    "sample": 3
+  },
+  "R063": {
+    "group": "previous-214",
+    "sample": 3
+  },
+  "R064": {
+    "group": "round02-extra-15",
+    "sample": 3
+  },
+  "R065": {
+    "group": "previous-63",
+    "sample": 2
+  },
+  "R066": {
+    "group": "short-6",
+    "sample": 2
+  },
+  "R067": {
+    "group": "targeted-21",
+    "sample": 1
+  },
+  "R068": {
+    "group": "story",
+    "sample": 2
+  },
+  "R069": {
+    "group": "examples-extra-26",
+    "sample": 2
+  },
+  "R070": {
+    "group": "curated-RD-026",
+    "sample": 1
+  },
+  "R071": {
+    "group": "C03",
+    "sample": 3
+  },
+  "R072": {
+    "group": "general-要約-2",
+    "sample": 2
+  },
+  "R073": {
+    "group": "examples-extra-33",
+    "sample": 0
+  },
+  "R074": {
+    "group": "curated-NG0069-draft1",
+    "sample": 0
+  },
+  "R075": {
+    "group": "polish-31",
+    "sample": 2
+  },
+  "R076": {
+    "group": "previous-17",
+    "sample": 2
+  },
+  "R077": {
+    "group": "short-24",
+    "sample": 3
+  },
+  "R078": {
+    "group": "round02-extra-59",
+    "sample": 3
+  },
+  "R079": {
+    "group": "previous-3#2",
+    "sample": 3
+  },
+  "R080": {
+    "group": "P08",
+    "sample": 1
+  },
+  "R081": {
+    "group": "curated-RD-007",
+    "sample": 0
+  },
+  "R082": {
+    "group": "previous-217",
+    "sample": 0
+  },
+  "R083": {
+    "group": "curated-RD-031",
+    "sample": 1
+  },
+  "R084": {
+    "group": "examples-extra-33",
+    "sample": 1
+  },
+  "R085": {
+    "group": "short-22",
+    "sample": 1
+  },
+  "R086": {
+    "group": "round02-extra-49",
+    "sample": 2
+  },
+  "R087": {
+    "group": "round02-extra-42",
+    "sample": 2
+  },
+  "R088": {
+    "group": "general-コード-0",
+    "sample": 1
+  },
+  "R089": {
+    "group": "round02-extra-30",
+    "sample": 1
+  },
+  "R090": {
+    "group": "round02-extra-76",
+    "sample": 0
+  },
+  "R091": {
+    "group": "previous-27",
+    "sample": 3
+  },
+  "R092": {
+    "group": "examples-extra-18",
+    "sample": 2
+  },
+  "R093": {
+    "group": "previous-1#2",
+    "sample": 0
+  },
+  "R094": {
+    "group": "curated-RD-034",
+    "sample": 2
+  },
+  "R095": {
+    "group": "short-26",
+    "sample": 2
+  },
+  "R096": {
+    "group": "round02-extra-49",
+    "sample": 1
+  },
+  "R097": {
+    "group": "round02-extra-64",
+    "sample": 1
+  },
+  "R098": {
+    "group": "previous-46",
+    "sample": 2
+  },
+  "R099": {
+    "group": "curated-RD-026",
+    "sample": 2
+  },
+  "R100": {
+    "group": "previous-63",
+    "sample": 0
+  },
+  "R101": {
+    "group": "examples-extra-32",
+    "sample": 1
+  },
+  "R102": {
+    "group": "round02-extra-42",
+    "sample": 1
+  },
+  "R103": {
+    "group": "examples-extra-9",
+    "sample": 2
+  },
+  "R104": {
+    "group": "R10",
+    "sample": 1
+  },
+  "R105": {
+    "group": "curated-NG0127-draft1",
+    "sample": 0
+  },
+  "R106": {
+    "group": "short-21",
+    "sample": 1
+  },
+  "R107": {
+    "group": "round02-extra-18",
+    "sample": 1
+  },
+  "R108": {
+    "group": "round02-extra-93",
+    "sample": 0
+  },
+  "R109": {
+    "group": "R06",
+    "sample": 2
+  },
+  "R110": {
+    "group": "general-コード-0",
+    "sample": 3
+  },
+  "R111": {
+    "group": "previous-93",
+    "sample": 2
+  },
+  "R112": {
+    "group": "round02-extra-70",
+    "sample": 0
+  },
+  "R113": {
+    "group": "round02-extra-76",
+    "sample": 1
+  },
+  "R114": {
+    "group": "previous-51",
+    "sample": 2
+  },
+  "R115": {
+    "group": "targeted-36",
+    "sample": 3
+  },
+  "R116": {
+    "group": "previous-1#1",
+    "sample": 2
+  },
+  "R117": {
+    "group": "previous-12#2",
+    "sample": 1
+  },
+  "R118": {
+    "group": "round02-extra-49",
+    "sample": 0
+  },
+  "R119": {
+    "group": "P08",
+    "sample": 2
+  },
+  "R120": {
+    "group": "previous-60",
+    "sample": 0
+  },
+  "R121": {
+    "group": "targeted-21",
+    "sample": 0
+  },
+  "R122": {
+    "group": "P01",
+    "sample": 0
+  },
+  "R123": {
+    "group": "round02-extra-19",
+    "sample": 3
+  },
+  "R124": {
+    "group": "targeted-45",
+    "sample": 3
+  },
+  "R125": {
+    "group": "curated-RD-007",
+    "sample": 1
+  },
+  "R126": {
+    "group": "previous-78",
+    "sample": 1
+  },
+  "R127": {
+    "group": "general-創作-0",
+    "sample": 1
+  },
+  "R128": {
+    "group": "general-創作-0",
+    "sample": 0
+  },
+  "R129": {
+    "group": "general-比較-2",
+    "sample": 3
+  },
+  "R130": {
+    "group": "previous-17",
+    "sample": 1
+  },
+  "R131": {
+    "group": "examples-extra-7",
+    "sample": 3
+  },
+  "R132": {
+    "group": "curated-RD-009",
+    "sample": 2
+  },
+  "R133": {
+    "group": "previous-48",
+    "sample": 1
+  },
+  "R134": {
+    "group": "targeted-25",
+    "sample": 1
+  },
+  "R135": {
+    "group": "C02",
+    "sample": 0
+  },
+  "R136": {
+    "group": "targeted-28",
+    "sample": 1
+  },
+  "R137": {
+    "group": "curated-RD-031",
+    "sample": 0
+  },
+  "R138": {
+    "group": "round02-extra-15",
+    "sample": 2
+  },
+  "R139": {
+    "group": "C04",
+    "sample": 2
+  },
+  "R140": {
+    "group": "round02-extra-52",
+    "sample": 3
+  },
+  "R141": {
+    "group": "prefix-AUTH48-25-2",
+    "sample": 0
+  },
+  "R142": {
+    "group": "polish-8",
+    "sample": 3
+  },
+  "R143": {
+    "group": "targeted-32",
+    "sample": 3
+  },
+  "R144": {
+    "group": "P03",
+    "sample": 2
+  },
+  "R145": {
+    "group": "round02-extra-1",
+    "sample": 2
+  },
+  "R146": {
+    "group": "curated-RD-045",
+    "sample": 3
+  },
+  "R147": {
+    "group": "C12",
+    "sample": 2
+  },
+  "R148": {
+    "group": "round02-extra-32",
+    "sample": 2
+  },
+  "R149": {
+    "group": "previous-37",
+    "sample": 1
+  },
+  "R150": {
+    "group": "round02-extra-10",
+    "sample": 1
+  },
+  "R151": {
+    "group": "previous-3#2",
+    "sample": 2
+  },
+  "R152": {
+    "group": "prefix-RD-001",
+    "sample": 1
+  },
+  "R153": {
+    "group": "previous-60",
+    "sample": 1
+  },
+  "R154": {
+    "group": "round02-extra-64",
+    "sample": 2
+  },
+  "R155": {
+    "group": "polish-8",
+    "sample": 0
+  },
+  "R156": {
+    "group": "previous-200#2",
+    "sample": 1
+  },
+  "R157": {
+    "group": "previous-24",
+    "sample": 0
+  },
+  "R158": {
+    "group": "prefix-RD-014",
+    "sample": 0
+  },
+  "R159": {
+    "group": "prefix-RD-001",
+    "sample": 3
+  },
+  "R160": {
+    "group": "prefix-NG0129-draft1",
+    "sample": 1
+  },
+  "R161": {
+    "group": "targeted-42",
+    "sample": 3
+  },
+  "R162": {
+    "group": "polish-18",
+    "sample": 0
+  },
+  "R163": {
+    "group": "polish-27",
+    "sample": 3
+  },
+  "R164": {
+    "group": "curated-RD-037",
+    "sample": 2
+  },
+  "R165": {
+    "group": "examples-extra-5",
+    "sample": 1
+  },
+  "R166": {
+    "group": "general-要約-2",
+    "sample": 1
+  },
+  "R167": {
+    "group": "targeted-8",
+    "sample": 2
+  },
+  "R168": {
+    "group": "general-創作-2",
+    "sample": 2
+  },
+  "R169": {
+    "group": "round02-extra-8",
+    "sample": 1
+  },
+  "R170": {
+    "group": "polish-9",
+    "sample": 1
+  },
+  "R171": {
+    "group": "targeted-21",
+    "sample": 3
+  },
+  "R172": {
+    "group": "story",
+    "sample": 1
+  },
+  "R173": {
+    "group": "round02-extra-28",
+    "sample": 3
+  },
+  "R174": {
+    "group": "round02-extra-18",
+    "sample": 0
+  },
+  "R175": {
+    "group": "R12",
+    "sample": 0
+  },
+  "R176": {
+    "group": "C02",
+    "sample": 2
+  },
+  "R177": {
+    "group": "round02-extra-29",
+    "sample": 1
+  },
+  "R178": {
+    "group": "targeted-25",
+    "sample": 3
+  },
+  "R179": {
+    "group": "general-コード-3",
+    "sample": 0
+  },
+  "R180": {
+    "group": "general-相談-2",
+    "sample": 1
+  },
+  "R181": {
+    "group": "round02-extra-72",
+    "sample": 1
+  },
+  "R182": {
+    "group": "general-相談-2",
+    "sample": 3
+  },
+  "R183": {
+    "group": "R06",
+    "sample": 3
+  },
+  "R184": {
+    "group": "previous-34#2",
+    "sample": 0
+  },
+  "R185": {
+    "group": "targeted-41",
+    "sample": 0
+  },
+  "R186": {
+    "group": "curated-RD-009",
+    "sample": 3
+  },
+  "R187": {
+    "group": "general-相談-0",
+    "sample": 2
+  },
+  "R188": {
+    "group": "previous-209",
+    "sample": 2
+  },
+  "R189": {
+    "group": "targeted-28",
+    "sample": 3
+  },
+  "R190": {
+    "group": "examples-extra-32",
+    "sample": 3
+  },
+  "R191": {
+    "group": "targeted-30",
+    "sample": 1
+  },
+  "R192": {
+    "group": "round02-extra-6",
+    "sample": 1
+  },
+  "R193": {
+    "group": "curated-RD-021",
+    "sample": 3
+  },
+  "R194": {
+    "group": "curated-RD-007",
+    "sample": 3
+  },
+  "R195": {
+    "group": "round02-extra-67",
+    "sample": 1
+  },
+  "R196": {
+    "group": "previous-59",
+    "sample": 0
+  },
+  "R197": {
+    "group": "previous-93",
+    "sample": 0
+  },
+  "R198": {
+    "group": "previous-97",
+    "sample": 2
+  },
+  "R199": {
+    "group": "round02-extra-70",
+    "sample": 1
+  },
+  "R200": {
+    "group": "round02-extra-48",
+    "sample": 3
+  },
+  "R201": {
+    "group": "examples-extra-17",
+    "sample": 2
+  },
+  "R202": {
+    "group": "P09",
+    "sample": 1
+  },
+  "R203": {
+    "group": "targeted-28",
+    "sample": 0
+  },
+  "R204": {
+    "group": "short-21",
+    "sample": 0
+  },
+  "R205": {
+    "group": "previous-48",
+    "sample": 0
+  },
+  "R206": {
+    "group": "round02-extra-18",
+    "sample": 2
+  },
+  "R207": {
+    "group": "polish-6",
+    "sample": 0
+  },
+  "R208": {
+    "group": "round02-extra-54",
+    "sample": 3
+  },
+  "R209": {
+    "group": "previous-86",
+    "sample": 1
+  },
+  "R210": {
+    "group": "examples-extra-31",
+    "sample": 3
+  },
+  "R211": {
+    "group": "prefix-RD-001",
+    "sample": 0
+  },
+  "R212": {
+    "group": "previous-27",
+    "sample": 1
+  },
+  "R213": {
+    "group": "examples-extra-1",
+    "sample": 0
+  },
+  "R214": {
+    "group": "label",
+    "sample": 3
+  },
+  "R215": {
+    "group": "previous-37",
+    "sample": 3
+  },
+  "R216": {
+    "group": "curated-RD-034",
+    "sample": 1
+  },
+  "R217": {
+    "group": "curated-RD-011",
+    "sample": 3
+  },
+  "R218": {
+    "group": "previous-97",
+    "sample": 1
+  },
+  "R219": {
+    "group": "previous-3#1",
+    "sample": 1
+  },
+  "R220": {
+    "group": "curated-RD-033",
+    "sample": 0
+  },
+  "R221": {
+    "group": "previous-6#2",
+    "sample": 3
+  },
+  "R222": {
+    "group": "round02-extra-20",
+    "sample": 1
+  },
+  "R223": {
+    "group": "curated-RD-038",
+    "sample": 0
+  },
+  "R224": {
+    "group": "targeted-17",
+    "sample": 2
+  },
+  "R225": {
+    "group": "round02-extra-52",
+    "sample": 1
+  },
+  "R226": {
+    "group": "C01",
+    "sample": 1
+  },
+  "R227": {
+    "group": "targeted-29",
+    "sample": 1
+  },
+  "R228": {
+    "group": "C12",
+    "sample": 1
+  },
+  "R229": {
+    "group": "previous-33",
+    "sample": 3
+  },
+  "R230": {
+    "group": "previous-12#2",
+    "sample": 0
+  },
+  "R231": {
+    "group": "general-創作-2",
+    "sample": 1
+  },
+  "R232": {
+    "group": "curated-RD-038",
+    "sample": 3
+  },
+  "R233": {
+    "group": "targeted-37",
+    "sample": 1
+  },
+  "R234": {
+    "group": "round02-extra-93",
+    "sample": 2
+  },
+  "R235": {
+    "group": "previous-1#1",
+    "sample": 0
+  },
+  "R236": {
+    "group": "targeted-28",
+    "sample": 2
+  },
+  "R237": {
+    "group": "previous-48",
+    "sample": 3
+  },
+  "R238": {
+    "group": "targeted-36",
+    "sample": 0
+  },
+  "R239": {
+    "group": "round02-extra-21",
+    "sample": 1
+  },
+  "R240": {
+    "group": "round02-extra-44",
+    "sample": 3
+  },
+  "R241": {
+    "group": "round02-extra-8",
+    "sample": 0
+  },
+  "R242": {
+    "group": "targeted-19",
+    "sample": 0
+  },
+  "R243": {
+    "group": "curated-RD-033",
+    "sample": 1
+  },
+  "R244": {
+    "group": "previous-3#1",
+    "sample": 3
+  },
+  "R245": {
+    "group": "general-比較-2",
+    "sample": 2
+  },
+  "R246": {
+    "group": "previous-12#2",
+    "sample": 3
+  },
+  "R247": {
+    "group": "curated-NG0069-draft1",
+    "sample": 1
+  },
+  "R248": {
+    "group": "round02-extra-19",
+    "sample": 2
+  },
+  "R249": {
+    "group": "short-31",
+    "sample": 1
+  },
+  "R250": {
+    "group": "short-21",
+    "sample": 3
+  },
+  "R251": {
+    "group": "round02-extra-10",
+    "sample": 0
+  },
+  "R252": {
+    "group": "round02-extra-30",
+    "sample": 2
+  },
+  "R253": {
+    "group": "targeted-32",
+    "sample": 1
+  },
+  "R254": {
+    "group": "curated-RD-006",
+    "sample": 1
+  },
+  "R255": {
+    "group": "examples-extra-31",
+    "sample": 1
+  },
+  "R256": {
+    "group": "targeted-14",
+    "sample": 0
+  },
+  "R257": {
+    "group": "previous-204",
+    "sample": 3
+  },
+  "R258": {
+    "group": "previous-266",
+    "sample": 2
+  },
+  "R259": {
+    "group": "previous-204",
+    "sample": 1
+  },
+  "R260": {
+    "group": "polish-31",
+    "sample": 1
+  },
+  "R261": {
+    "group": "targeted-41",
+    "sample": 1
+  },
+  "R262": {
+    "group": "round02-extra-32",
+    "sample": 1
+  },
+  "R263": {
+    "group": "round02-extra-78",
+    "sample": 2
+  },
+  "R264": {
+    "group": "curated-RD-033",
+    "sample": 2
+  },
+  "R265": {
+    "group": "previous-274",
+    "sample": 2
+  },
+  "R266": {
+    "group": "polish-27",
+    "sample": 1
+  },
+  "R267": {
+    "group": "previous-274",
+    "sample": 3
+  },
+  "R268": {
+    "group": "C01",
+    "sample": 3
+  },
+  "R269": {
+    "group": "previous-46",
+    "sample": 0
+  },
+  "R270": {
+    "group": "examples-extra-26",
+    "sample": 0
+  },
+  "R271": {
+    "group": "P13",
+    "sample": 2
+  },
+  "R272": {
+    "group": "R10",
+    "sample": 2
+  },
+  "R273": {
+    "group": "previous-266",
+    "sample": 0
+  },
+  "R274": {
+    "group": "targeted-3",
+    "sample": 0
+  },
+  "R275": {
+    "group": "previous-37",
+    "sample": 0
+  },
+  "R276": {
+    "group": "previous-27",
+    "sample": 2
+  },
+  "R277": {
+    "group": "round02-extra-85",
+    "sample": 3
+  },
+  "R278": {
+    "group": "previous-1#2",
+    "sample": 2
+  },
+  "R279": {
+    "group": "curated-RD-045",
+    "sample": 1
+  },
+  "R280": {
+    "group": "round02-extra-27",
+    "sample": 3
+  },
+  "R281": {
+    "group": "general-翻訳-2",
+    "sample": 3
+  },
+  "R282": {
+    "group": "targeted-3",
+    "sample": 2
+  },
+  "R283": {
+    "group": "short-0",
+    "sample": 1
+  },
+  "R284": {
+    "group": "general-相談-0",
+    "sample": 0
+  },
+  "R285": {
+    "group": "curated-RD-022",
+    "sample": 1
+  },
+  "R286": {
+    "group": "previous-274",
+    "sample": 0
+  },
+  "R287": {
+    "group": "previous-217",
+    "sample": 1
+  },
+  "R288": {
+    "group": "general-コード-3",
+    "sample": 3
+  },
+  "R289": {
+    "group": "P09",
+    "sample": 0
+  },
+  "R290": {
+    "group": "round02-extra-3",
+    "sample": 3
+  },
+  "R291": {
+    "group": "round02-extra-48",
+    "sample": 1
+  },
+  "R292": {
+    "group": "previous-267",
+    "sample": 2
+  },
+  "R293": {
+    "group": "curated-RD-029",
+    "sample": 3
+  },
+  "R294": {
+    "group": "R02",
+    "sample": 3
+  },
+  "R295": {
+    "group": "round02-extra-90",
+    "sample": 0
+  },
+  "R296": {
+    "group": "targeted-20",
+    "sample": 2
+  },
+  "R297": {
+    "group": "previous-21",
+    "sample": 1
+  },
+  "R298": {
+    "group": "previous-51",
+    "sample": 3
+  },
+  "R299": {
+    "group": "targeted-45",
+    "sample": 2
+  },
+  "R300": {
+    "group": "previous-34#1",
+    "sample": 3
+  },
+  "R301": {
+    "group": "P03",
+    "sample": 3
+  },
+  "R302": {
+    "group": "round02-extra-3",
+    "sample": 0
+  },
+  "R303": {
+    "group": "general-手順-2",
+    "sample": 1
+  },
+  "R304": {
+    "group": "round02-extra-48",
+    "sample": 0
+  },
+  "R305": {
+    "group": "prefix-AUTH48-25-2",
+    "sample": 3
+  },
+  "R306": {
+    "group": "targeted-40",
+    "sample": 2
+  },
+  "R307": {
+    "group": "short-20",
+    "sample": 0
+  },
+  "R308": {
+    "group": "polish-2",
+    "sample": 3
+  },
+  "R309": {
+    "group": "targeted-1",
+    "sample": 2
+  },
+  "R310": {
+    "group": "examples-extra-5",
+    "sample": 0
+  },
+  "R311": {
+    "group": "round02-extra-14",
+    "sample": 2
+  },
+  "R312": {
+    "group": "round02-extra-81",
+    "sample": 3
+  },
+  "R313": {
+    "group": "targeted-43",
+    "sample": 1
+  },
+  "R314": {
+    "group": "general-しくみの説明-2",
+    "sample": 3
+  },
+  "R315": {
+    "group": "story",
+    "sample": 0
+  },
+  "R316": {
+    "group": "examples-extra-17",
+    "sample": 1
+  },
+  "R317": {
+    "group": "targeted-44",
+    "sample": 1
+  },
+  "R318": {
+    "group": "targeted-8",
+    "sample": 0
+  },
+  "R319": {
+    "group": "previous-86",
+    "sample": 2
+  },
+  "R320": {
+    "group": "general-手順-0",
+    "sample": 2
+  },
+  "R321": {
+    "group": "previous-17",
+    "sample": 0
+  },
+  "R322": {
+    "group": "round02-extra-15",
+    "sample": 1
+  },
+  "R323": {
+    "group": "previous-3#2",
+    "sample": 0
+  },
+  "R324": {
+    "group": "round02-extra-91",
+    "sample": 0
+  },
+  "R325": {
+    "group": "previous-15",
+    "sample": 3
+  },
+  "R326": {
+    "group": "time-only",
+    "sample": 3
+  },
+  "R327": {
+    "group": "previous-19",
+    "sample": 0
+  },
+  "R328": {
+    "group": "round02-extra-59",
+    "sample": 2
+  },
+  "R329": {
+    "group": "previous-60",
+    "sample": 3
+  },
+  "R330": {
+    "group": "curated-RD-027",
+    "sample": 1
+  },
+  "R331": {
+    "group": "curated-RD-038",
+    "sample": 1
+  },
+  "R332": {
+    "group": "curated-RD-026",
+    "sample": 3
+  },
+  "R333": {
+    "group": "round02-extra-52",
+    "sample": 0
+  },
+  "R334": {
+    "group": "examples-extra-9",
+    "sample": 1
+  },
+  "R335": {
+    "group": "round02-extra-70",
+    "sample": 2
+  },
+  "R336": {
+    "group": "curated-RD-029",
+    "sample": 0
+  },
+  "R337": {
+    "group": "previous-201",
+    "sample": 1
+  },
+  "R338": {
+    "group": "previous-67",
+    "sample": 2
+  },
+  "R339": {
+    "group": "curated-NG0127-draft1",
+    "sample": 2
+  },
+  "R340": {
+    "group": "short-11",
+    "sample": 1
+  },
+  "R341": {
+    "group": "previous-1#1",
+    "sample": 3
+  },
+  "R342": {
+    "group": "targeted-19",
+    "sample": 3
+  },
+  "R343": {
+    "group": "previous-80",
+    "sample": 0
+  },
+  "R344": {
+    "group": "round02-extra-49",
+    "sample": 3
+  },
+  "R345": {
+    "group": "previous-214",
+    "sample": 1
+  },
+  "R346": {
+    "group": "time-only",
+    "sample": 2
+  },
+  "R347": {
+    "group": "R12",
+    "sample": 2
+  },
+  "R348": {
+    "group": "previous-14#2",
+    "sample": 3
+  },
+  "R349": {
+    "group": "examples-extra-10",
+    "sample": 3
+  },
+  "R350": {
+    "group": "previous-70",
+    "sample": 0
+  },
+  "R351": {
+    "group": "polish-12",
+    "sample": 0
+  },
+  "R352": {
+    "group": "round02-extra-8",
+    "sample": 3
+  },
+  "R353": {
+    "group": "general-比較-0",
+    "sample": 2
+  },
+  "R354": {
+    "group": "polish-23",
+    "sample": 1
+  },
+  "R355": {
+    "group": "curated-RD-037",
+    "sample": 3
+  },
+  "R356": {
+    "group": "examples-extra-31",
+    "sample": 2
+  },
+  "R357": {
+    "group": "previous-14#2",
+    "sample": 2
+  },
+  "R358": {
+    "group": "prefix-AUTH48-25-2",
+    "sample": 2
+  },
+  "R359": {
+    "group": "general-相談-0",
+    "sample": 3
+  },
+  "R360": {
+    "group": "R12",
+    "sample": 3
+  },
+  "R361": {
+    "group": "round02-extra-29",
+    "sample": 0
+  },
+  "R362": {
+    "group": "short-11",
+    "sample": 0
+  },
+  "R363": {
+    "group": "targeted-38",
+    "sample": 1
+  },
+  "R364": {
+    "group": "targeted-40",
+    "sample": 0
+  },
+  "R365": {
+    "group": "label",
+    "sample": 2
+  },
+  "R366": {
+    "group": "short-8",
+    "sample": 3
+  },
+  "R367": {
+    "group": "R12",
+    "sample": 1
+  },
+  "R368": {
+    "group": "round02-extra-27",
+    "sample": 2
+  },
+  "R369": {
+    "group": "previous-267",
+    "sample": 3
+  },
+  "R370": {
+    "group": "previous-21",
+    "sample": 0
+  },
+  "R371": {
+    "group": "round02-extra-10",
+    "sample": 2
+  },
+  "R372": {
+    "group": "targeted-17",
+    "sample": 3
+  },
+  "R373": {
+    "group": "examples-extra-10",
+    "sample": 1
+  },
+  "R374": {
+    "group": "polish-2",
+    "sample": 1
+  },
+  "R375": {
+    "group": "curated-RD-029",
+    "sample": 1
+  },
+  "R376": {
+    "group": "previous-210",
+    "sample": 3
+  },
+  "R377": {
+    "group": "examples-extra-14",
+    "sample": 2
+  },
+  "R378": {
+    "group": "round02-extra-3",
+    "sample": 2
+  },
+  "R379": {
+    "group": "general-創作-0",
+    "sample": 3
+  },
+  "R380": {
+    "group": "targeted-18",
+    "sample": 1
+  },
+  "R381": {
+    "group": "C04",
+    "sample": 1
+  },
+  "R382": {
+    "group": "targeted-18",
+    "sample": 3
+  },
+  "R383": {
+    "group": "round02-extra-93",
+    "sample": 1
+  },
+  "R384": {
+    "group": "curated-RD-031",
+    "sample": 3
+  },
+  "R385": {
+    "group": "general-創作-0",
+    "sample": 2
+  },
+  "R386": {
+    "group": "P11",
+    "sample": 2
+  },
+  "R387": {
+    "group": "curated-RD-019",
+    "sample": 3
+  },
+  "R388": {
+    "group": "round02-extra-76",
+    "sample": 3
+  },
+  "R389": {
+    "group": "general-しくみの説明-2",
+    "sample": 1
+  },
+  "R390": {
+    "group": "targeted-38",
+    "sample": 2
+  },
+  "R391": {
+    "group": "short-22",
+    "sample": 3
+  },
+  "R392": {
+    "group": "round02-extra-85",
+    "sample": 0
+  },
+  "R393": {
+    "group": "C09",
+    "sample": 3
+  },
+  "R394": {
+    "group": "examples-extra-5",
+    "sample": 3
+  },
+  "R395": {
+    "group": "round02-extra-34",
+    "sample": 2
+  },
+  "R396": {
+    "group": "curated-RD-019",
+    "sample": 0
+  },
+  "R397": {
+    "group": "round02-extra-44",
+    "sample": 0
+  },
+  "R398": {
+    "group": "short-7",
+    "sample": 3
+  },
+  "R399": {
+    "group": "short-4",
+    "sample": 1
+  },
+  "R400": {
+    "group": "examples-extra-33",
+    "sample": 2
+  },
+  "R401": {
+    "group": "C06",
+    "sample": 3
+  },
+  "R402": {
+    "group": "round02-extra-21",
+    "sample": 2
+  },
+  "R403": {
+    "group": "P11",
+    "sample": 0
+  },
+  "R404": {
+    "group": "targeted-18",
+    "sample": 0
+  },
+  "R405": {
+    "group": "curated-RD-026",
+    "sample": 0
+  },
+  "R406": {
+    "group": "polish-9",
+    "sample": 2
+  },
+  "R407": {
+    "group": "curated-RD-041",
+    "sample": 1
+  },
+  "R408": {
+    "group": "round02-extra-27",
+    "sample": 0
+  },
+  "R409": {
+    "group": "short-11",
+    "sample": 2
+  },
+  "R410": {
+    "group": "previous-269",
+    "sample": 0
+  },
+  "R411": {
+    "group": "targeted-8",
+    "sample": 3
+  },
+  "R412": {
+    "group": "targeted-33",
+    "sample": 3
+  },
+  "R413": {
+    "group": "short-10",
+    "sample": 0
+  },
+  "R414": {
+    "group": "targeted-41",
+    "sample": 2
+  },
+  "R415": {
+    "group": "previous-59",
+    "sample": 1
+  },
+  "R416": {
+    "group": "curated-RD-027",
+    "sample": 3
+  },
+  "R417": {
+    "group": "short-10",
+    "sample": 3
+  },
+  "R418": {
+    "group": "prefix-RD-014",
+    "sample": 2
+  },
+  "R419": {
+    "group": "round02-extra-94",
+    "sample": 0
+  },
+  "R420": {
+    "group": "general-しくみの説明-2",
+    "sample": 0
+  },
+  "R421": {
+    "group": "R08",
+    "sample": 2
+  },
+  "R422": {
+    "group": "targeted-30",
+    "sample": 2
+  },
+  "R423": {
+    "group": "short-0",
+    "sample": 2
+  },
+  "R424": {
+    "group": "round02-extra-20",
+    "sample": 3
+  },
+  "R425": {
+    "group": "previous-80",
+    "sample": 1
+  },
+  "R426": {
+    "group": "curated-RD-011",
+    "sample": 1
+  },
+  "R427": {
+    "group": "targeted-29",
+    "sample": 2
+  },
+  "R428": {
+    "group": "examples-extra-4",
+    "sample": 0
+  },
+  "R429": {
+    "group": "curated-RD-027",
+    "sample": 0
+  },
+  "R430": {
+    "group": "round02-extra-78",
+    "sample": 0
+  },
+  "R431": {
+    "group": "polish-9",
+    "sample": 3
+  },
+  "R432": {
+    "group": "P01",
+    "sample": 3
+  },
+  "R433": {
+    "group": "round02-extra-42",
+    "sample": 0
+  },
+  "R434": {
+    "group": "general-翻訳-2",
+    "sample": 2
+  },
+  "R435": {
+    "group": "examples-extra-18",
+    "sample": 3
+  },
+  "R436": {
+    "group": "C06",
+    "sample": 1
+  },
+  "R437": {
+    "group": "targeted-19",
+    "sample": 1
+  },
+  "R438": {
+    "group": "previous-208#2",
+    "sample": 2
+  },
+  "R439": {
+    "group": "C03",
+    "sample": 2
+  },
+  "R440": {
+    "group": "general-相談-0",
+    "sample": 1
+  },
+  "R441": {
+    "group": "round02-extra-28",
+    "sample": 1
+  },
+  "R442": {
+    "group": "general-書式指定-2",
+    "sample": 2
+  },
+  "R443": {
+    "group": "curated-RD-041",
+    "sample": 2
+  },
+  "R444": {
+    "group": "previous-214",
+    "sample": 0
+  },
+  "R445": {
+    "group": "previous-86",
+    "sample": 3
+  },
+  "R446": {
+    "group": "general-翻訳-2",
+    "sample": 1
+  },
+  "R447": {
+    "group": "P09",
+    "sample": 2
+  },
+  "R448": {
+    "group": "short-4",
+    "sample": 3
+  },
+  "R449": {
+    "group": "targeted-33",
+    "sample": 0
+  },
+  "R450": {
+    "group": "short-11",
+    "sample": 3
+  },
+  "R451": {
+    "group": "curated-RD-006",
+    "sample": 0
+  },
+  "R452": {
+    "group": "C10",
+    "sample": 2
+  },
+  "R453": {
+    "group": "curated-NG0036-draft1",
+    "sample": 1
+  },
+  "R454": {
+    "group": "previous-34#2",
+    "sample": 2
+  },
+  "R455": {
+    "group": "short-22",
+    "sample": 2
+  },
+  "R456": {
+    "group": "short-26",
+    "sample": 3
+  },
+  "R457": {
+    "group": "previous-1#1",
+    "sample": 1
+  },
+  "R458": {
+    "group": "only-sum",
+    "sample": 0
+  },
+  "R459": {
+    "group": "round02-extra-92",
+    "sample": 2
+  },
+  "R460": {
+    "group": "curated-RD-009",
+    "sample": 0
+  },
+  "R461": {
+    "group": "targeted-0",
+    "sample": 2
+  },
+  "R462": {
+    "group": "previous-3#2",
+    "sample": 1
+  },
+  "R463": {
+    "group": "examples-extra-14",
+    "sample": 1
+  },
+  "R464": {
+    "group": "prefix-RD-014",
+    "sample": 1
+  },
+  "R465": {
+    "group": "round02-extra-59",
+    "sample": 1
+  },
+  "R466": {
+    "group": "polish-18",
+    "sample": 1
+  },
+  "R467": {
+    "group": "C01",
+    "sample": 0
+  },
+  "R468": {
+    "group": "previous-86",
+    "sample": 0
+  },
+  "R469": {
+    "group": "previous-46",
+    "sample": 3
+  },
+  "R470": {
+    "group": "prefix-AUTH48-21-2",
+    "sample": 3
+  },
+  "R471": {
+    "group": "previous-93",
+    "sample": 3
+  },
+  "R472": {
+    "group": "general-比較-0",
+    "sample": 3
+  },
+  "R473": {
+    "group": "targeted-32",
+    "sample": 2
+  },
+  "R474": {
+    "group": "round02-extra-10",
+    "sample": 3
+  },
+  "R475": {
+    "group": "targeted-0",
+    "sample": 3
+  },
+  "R476": {
+    "group": "curated-RD-006",
+    "sample": 2
+  },
+  "R477": {
+    "group": "curated-NG0126-draft1",
+    "sample": 1
+  },
+  "R478": {
+    "group": "only-sum",
+    "sample": 3
+  },
+  "R479": {
+    "group": "round02-extra-14",
+    "sample": 0
+  },
+  "R480": {
+    "group": "examples-extra-4",
+    "sample": 1
+  },
+  "R481": {
+    "group": "polish-18",
+    "sample": 2
+  },
+  "R482": {
+    "group": "examples-extra-7",
+    "sample": 2
+  },
+  "R483": {
+    "group": "previous-78",
+    "sample": 2
+  },
+  "R484": {
+    "group": "R08",
+    "sample": 3
+  },
+  "R485": {
+    "group": "previous-34#2",
+    "sample": 1
+  },
+  "R486": {
+    "group": "C02",
+    "sample": 1
+  },
+  "R487": {
+    "group": "previous-30",
+    "sample": 3
+  },
+  "R488": {
+    "group": "targeted-42",
+    "sample": 0
+  },
+  "R489": {
+    "group": "previous-51",
+    "sample": 0
+  },
+  "R490": {
+    "group": "general-手順-2",
+    "sample": 3
+  },
+  "R491": {
+    "group": "previous-70",
+    "sample": 2
+  },
+  "R492": {
+    "group": "examples-extra-17",
+    "sample": 3
+  },
+  "R493": {
+    "group": "targeted-27",
+    "sample": 3
+  },
+  "R494": {
+    "group": "C09",
+    "sample": 2
+  },
+  "R495": {
+    "group": "general-手順-2",
+    "sample": 2
+  },
+  "R496": {
+    "group": "short-6",
+    "sample": 3
+  },
+  "R497": {
+    "group": "round02-extra-36",
+    "sample": 3
+  },
+  "R498": {
+    "group": "C03",
+    "sample": 1
+  },
+  "R499": {
+    "group": "targeted-14",
+    "sample": 3
+  },
+  "R500": {
+    "group": "polish-23",
+    "sample": 2
+  },
+  "R501": {
+    "group": "label",
+    "sample": 0
+  },
+  "R502": {
+    "group": "previous-19",
+    "sample": 3
+  },
+  "R503": {
+    "group": "targeted-25",
+    "sample": 2
+  },
+  "R504": {
+    "group": "round02-extra-72",
+    "sample": 0
+  },
+  "R505": {
+    "group": "round02-extra-72",
+    "sample": 3
+  },
+  "R506": {
+    "group": "previous-269",
+    "sample": 2
+  },
+  "R507": {
+    "group": "curated-RD-027",
+    "sample": 2
+  },
+  "R508": {
+    "group": "short-2",
+    "sample": 0
+  },
+  "R509": {
+    "group": "round02-extra-87",
+    "sample": 1
+  },
+  "R510": {
+    "group": "targeted-17",
+    "sample": 1
+  },
+  "R511": {
+    "group": "previous-33",
+    "sample": 0
+  },
+  "R512": {
+    "group": "round02-extra-36",
+    "sample": 2
+  },
+  "R513": {
+    "group": "label",
+    "sample": 1
+  },
+  "R514": {
+    "group": "curated-RD-041",
+    "sample": 3
+  },
+  "R515": {
+    "group": "round02-extra-59",
+    "sample": 0
+  },
+  "R516": {
+    "group": "round02-extra-87",
+    "sample": 2
+  },
+  "R517": {
+    "group": "round02-extra-92",
+    "sample": 3
+  },
+  "R518": {
+    "group": "prefix-AUTH48-21-2",
+    "sample": 2
+  },
+  "R519": {
+    "group": "round02-extra-1",
+    "sample": 3
+  },
+  "R520": {
+    "group": "targeted-19",
+    "sample": 2
+  },
+  "R521": {
+    "group": "short-4",
+    "sample": 2
+  },
+  "R522": {
+    "group": "story",
+    "sample": 3
+  },
+  "R523": {
+    "group": "short-7",
+    "sample": 1
+  },
+  "R524": {
+    "group": "targeted-45",
+    "sample": 0
+  },
+  "R525": {
+    "group": "targeted-30",
+    "sample": 3
+  },
+  "R526": {
+    "group": "round02-extra-36",
+    "sample": 0
+  },
+  "R527": {
+    "group": "round02-extra-45",
+    "sample": 2
+  },
+  "R528": {
+    "group": "previous-78",
+    "sample": 3
+  },
+  "R529": {
+    "group": "previous-12#2",
+    "sample": 2
+  },
+  "R530": {
+    "group": "previous-209",
+    "sample": 3
+  },
+  "R531": {
+    "group": "general-創作-2",
+    "sample": 0
+  },
+  "R532": {
+    "group": "targeted-21",
+    "sample": 2
+  },
+  "R533": {
+    "group": "examples-extra-7",
+    "sample": 0
+  },
+  "R534": {
+    "group": "general-比較-2",
+    "sample": 0
+  },
+  "R535": {
+    "group": "round02-extra-52",
+    "sample": 2
+  },
+  "R536": {
+    "group": "round02-extra-94",
+    "sample": 2
+  },
+  "R537": {
+    "group": "previous-48",
+    "sample": 2
+  },
+  "R538": {
+    "group": "previous-17",
+    "sample": 3
+  },
+  "R539": {
+    "group": "previous-60",
+    "sample": 2
+  },
+  "R540": {
+    "group": "P13",
+    "sample": 3
+  },
+  "R541": {
+    "group": "round02-extra-42",
+    "sample": 3
+  },
+  "R542": {
+    "group": "C12",
+    "sample": 3
+  },
+  "R543": {
+    "group": "previous-33",
+    "sample": 2
+  },
+  "R544": {
+    "group": "examples-extra-32",
+    "sample": 2
+  },
+  "R545": {
+    "group": "previous-63",
+    "sample": 1
+  },
+  "R546": {
+    "group": "short-10",
+    "sample": 2
+  },
+  "R547": {
+    "group": "round02-extra-45",
+    "sample": 1
+  },
+  "R548": {
+    "group": "targeted-44",
+    "sample": 3
+  },
+  "R549": {
+    "group": "round02-extra-81",
+    "sample": 0
+  },
+  "R550": {
+    "group": "round02-extra-87",
+    "sample": 0
+  },
+  "R551": {
+    "group": "curated-NG0126-draft1",
+    "sample": 3
+  },
+  "R552": {
+    "group": "targeted-33",
+    "sample": 2
+  },
+  "R553": {
+    "group": "curated-NG0127-draft1",
+    "sample": 1
+  },
+  "R554": {
+    "group": "targeted-43",
+    "sample": 2
+  },
+  "R555": {
+    "group": "examples-extra-5",
+    "sample": 2
+  },
+  "R556": {
+    "group": "previous-87",
+    "sample": 0
+  },
+  "R557": {
+    "group": "round02-extra-91",
+    "sample": 2
+  },
+  "R558": {
+    "group": "examples-extra-11",
+    "sample": 2
+  },
+  "R559": {
+    "group": "round02-extra-87",
+    "sample": 3
+  },
+  "R560": {
+    "group": "general-コード-0",
+    "sample": 0
+  },
+  "R561": {
+    "group": "curated-NG0069-draft1",
+    "sample": 2
+  },
+  "R562": {
+    "group": "previous-260",
+    "sample": 2
+  },
+  "R563": {
+    "group": "previous-14#2",
+    "sample": 0
+  },
+  "R564": {
+    "group": "examples-extra-10",
+    "sample": 0
+  },
+  "R565": {
+    "group": "round02-extra-32",
+    "sample": 0
+  },
+  "R566": {
+    "group": "targeted-42",
+    "sample": 2
+  },
+  "R567": {
+    "group": "targeted-27",
+    "sample": 0
+  },
+  "R568": {
+    "group": "general-要約-2",
+    "sample": 0
+  },
+  "R569": {
+    "group": "targeted-38",
+    "sample": 0
+  },
+  "R570": {
+    "group": "targeted-37",
+    "sample": 2
+  },
+  "R571": {
+    "group": "P03",
+    "sample": 0
+  },
+  "R572": {
+    "group": "polish-31",
+    "sample": 0
+  },
+  "R573": {
+    "group": "previous-34#1",
+    "sample": 0
+  },
+  "R574": {
+    "group": "time-only",
+    "sample": 0
+  },
+  "R575": {
+    "group": "curated-RD-045",
+    "sample": 2
+  },
+  "R576": {
+    "group": "curated-RD-021",
+    "sample": 1
+  },
+  "R577": {
+    "group": "round02-extra-90",
+    "sample": 3
+  },
+  "R578": {
+    "group": "curated-RD-019",
+    "sample": 1
+  },
+  "R579": {
+    "group": "round02-extra-67",
+    "sample": 0
+  },
+  "R580": {
+    "group": "previous-6#2",
+    "sample": 0
+  },
+  "R581": {
+    "group": "curated-NG0036-draft1",
+    "sample": 3
+  },
+  "R582": {
+    "group": "targeted-35",
+    "sample": 3
+  },
+  "R583": {
+    "group": "round02-extra-21",
+    "sample": 3
+  },
+  "R584": {
+    "group": "targeted-1",
+    "sample": 3
+  },
+  "R585": {
+    "group": "P11",
+    "sample": 1
+  },
+  "R586": {
+    "group": "previous-34#2",
+    "sample": 3
+  },
+  "R587": {
+    "group": "previous-67",
+    "sample": 0
+  },
+  "R588": {
+    "group": "curated-RD-011",
+    "sample": 2
+  },
+  "R589": {
+    "group": "curated-RD-034",
+    "sample": 3
+  },
+  "R590": {
+    "group": "round02-extra-18",
+    "sample": 3
+  },
+  "R591": {
+    "group": "R08",
+    "sample": 0
+  },
+  "R592": {
+    "group": "targeted-44",
+    "sample": 2
+  },
+  "R593": {
+    "group": "polish-27",
+    "sample": 0
+  },
+  "R594": {
+    "group": "targeted-0",
+    "sample": 1
+  },
+  "R595": {
+    "group": "previous-30",
+    "sample": 2
+  },
+  "R596": {
+    "group": "digits",
+    "sample": 0
+  },
+  "R597": {
+    "group": "general-しくみの説明-2",
+    "sample": 2
+  },
+  "R598": {
+    "group": "round02-extra-30",
+    "sample": 0
+  },
+  "R599": {
+    "group": "prefix-NG0129-draft1",
+    "sample": 2
+  },
+  "R600": {
+    "group": "general-相談-2",
+    "sample": 2
+  },
+  "R601": {
+    "group": "general-要約-2",
+    "sample": 3
+  },
+  "R602": {
+    "group": "polish-29",
+    "sample": 1
+  },
+  "R603": {
+    "group": "previous-208#2",
+    "sample": 0
+  },
+  "R604": {
+    "group": "polish-6",
+    "sample": 3
+  },
+  "R605": {
+    "group": "round02-extra-85",
+    "sample": 1
+  },
+  "R606": {
+    "group": "polish-29",
+    "sample": 0
+  },
+  "R607": {
+    "group": "targeted-3",
+    "sample": 1
+  },
+  "R608": {
+    "group": "short-26",
+    "sample": 0
+  },
+  "R609": {
+    "group": "prefix-AUTH48-21-2",
+    "sample": 0
+  },
+  "R610": {
+    "group": "previous-1#2",
+    "sample": 3
+  },
+  "R611": {
+    "group": "curated-RD-041",
+    "sample": 0
+  },
+  "R612": {
+    "group": "curated-RD-033",
+    "sample": 3
+  },
+  "R613": {
+    "group": "short-2",
+    "sample": 3
+  },
+  "R614": {
+    "group": "general-手順-0",
+    "sample": 3
+  },
+  "R615": {
+    "group": "previous-30",
+    "sample": 1
+  },
+  "R616": {
+    "group": "C04",
+    "sample": 0
+  },
+  "R617": {
+    "group": "short-7",
+    "sample": 0
+  },
+  "R618": {
+    "group": "examples-extra-7",
+    "sample": 1
+  },
+  "R619": {
+    "group": "round02-extra-32",
+    "sample": 3
+  },
+  "R620": {
+    "group": "previous-80",
+    "sample": 3
+  },
+  "R621": {
+    "group": "only-sum",
+    "sample": 1
+  },
+  "R622": {
+    "group": "examples-extra-31",
+    "sample": 0
+  },
+  "R623": {
+    "group": "previous-200#2",
+    "sample": 2
+  },
+  "R624": {
+    "group": "previous-208#2",
+    "sample": 3
+  },
+  "R625": {
+    "group": "short-24",
+    "sample": 1
+  },
+  "R626": {
+    "group": "general-書式指定-2",
+    "sample": 0
+  },
+  "R627": {
+    "group": "short-24",
+    "sample": 0
+  },
+  "R628": {
+    "group": "C06",
+    "sample": 2
+  },
+  "R629": {
+    "group": "round02-extra-15",
+    "sample": 0
+  },
+  "R630": {
+    "group": "curated-RD-009",
+    "sample": 1
+  },
+  "R631": {
+    "group": "targeted-14",
+    "sample": 1
+  },
+  "R632": {
+    "group": "polish-12",
+    "sample": 2
+  },
+  "R633": {
+    "group": "previous-217",
+    "sample": 2
+  },
+  "R634": {
+    "group": "C09",
+    "sample": 1
+  },
+  "R635": {
+    "group": "round02-extra-6",
+    "sample": 0
+  },
+  "R636": {
+    "group": "curated-RD-037",
+    "sample": 0
+  },
+  "R637": {
+    "group": "round02-extra-64",
+    "sample": 0
+  },
+  "R638": {
+    "group": "previous-15",
+    "sample": 1
+  },
+  "R639": {
+    "group": "examples-extra-11",
+    "sample": 0
+  },
+  "R640": {
+    "group": "general-手順-2",
+    "sample": 0
+  },
+  "R641": {
+    "group": "targeted-7",
+    "sample": 1
+  },
+  "R642": {
+    "group": "previous-33",
+    "sample": 1
+  },
+  "R643": {
+    "group": "short-0",
+    "sample": 3
+  },
+  "R644": {
+    "group": "previous-269",
+    "sample": 3
+  },
+  "R645": {
+    "group": "previous-21",
+    "sample": 3
+  },
+  "R646": {
+    "group": "round02-extra-20",
+    "sample": 2
+  },
+  "R647": {
+    "group": "R06",
+    "sample": 1
+  },
+  "R648": {
+    "group": "targeted-35",
+    "sample": 2
+  },
+  "R649": {
+    "group": "polish-2",
+    "sample": 2
+  },
+  "R650": {
+    "group": "polish-14",
+    "sample": 3
+  },
+  "R651": {
+    "group": "round02-extra-91",
+    "sample": 1
+  },
+  "R652": {
+    "group": "polish-8",
+    "sample": 2
+  },
+  "R653": {
+    "group": "round02-extra-3",
+    "sample": 1
+  },
+  "R654": {
+    "group": "polish-18",
+    "sample": 3
+  },
+  "R655": {
+    "group": "previous-93",
+    "sample": 1
+  },
+  "R656": {
+    "group": "general-コード-0",
+    "sample": 2
+  },
+  "R657": {
+    "group": "round02-extra-90",
+    "sample": 1
+  },
+  "R658": {
+    "group": "round02-extra-45",
+    "sample": 3
+  },
+  "R659": {
+    "group": "short-8",
+    "sample": 2
+  },
+  "R660": {
+    "group": "previous-209",
+    "sample": 0
+  },
+  "R661": {
+    "group": "general-計画-2",
+    "sample": 2
+  },
+  "R662": {
+    "group": "round02-extra-81",
+    "sample": 2
+  },
+  "R663": {
+    "group": "curated-NG0036-draft1",
+    "sample": 0
+  },
+  "R664": {
+    "group": "targeted-36",
+    "sample": 1
+  },
+  "R665": {
+    "group": "polish-14",
+    "sample": 2
+  },
+  "R666": {
+    "group": "previous-209",
+    "sample": 1
+  },
+  "R667": {
+    "group": "general-計画-2",
+    "sample": 3
+  },
+  "R668": {
+    "group": "round02-extra-94",
+    "sample": 3
+  },
+  "R669": {
+    "group": "C03",
+    "sample": 0
+  },
+  "R670": {
+    "group": "prefix-AUTH48-25-2",
+    "sample": 1
+  },
+  "R671": {
+    "group": "targeted-43",
+    "sample": 3
+  },
+  "R672": {
+    "group": "P13",
+    "sample": 0
+  },
+  "R673": {
+    "group": "short-26",
+    "sample": 1
+  },
+  "R674": {
+    "group": "targeted-42",
+    "sample": 1
+  },
+  "R675": {
+    "group": "short-6",
+    "sample": 1
+  },
+  "R676": {
+    "group": "examples-extra-4",
+    "sample": 3
+  },
+  "R677": {
+    "group": "general-計画-2",
+    "sample": 1
+  },
+  "R678": {
+    "group": "curated-RD-031",
+    "sample": 2
+  },
+  "R679": {
+    "group": "targeted-30",
+    "sample": 0
+  },
+  "R680": {
+    "group": "previous-267",
+    "sample": 0
+  },
+  "R681": {
+    "group": "polish-8",
+    "sample": 1
+  },
+  "R682": {
+    "group": "short-6",
+    "sample": 0
+  },
+  "R683": {
+    "group": "round02-extra-30",
+    "sample": 3
+  },
+  "R684": {
+    "group": "round02-extra-14",
+    "sample": 1
+  },
+  "R685": {
+    "group": "targeted-1",
+    "sample": 0
+  },
+  "R686": {
+    "group": "R10",
+    "sample": 3
+  },
+  "R687": {
+    "group": "P09",
+    "sample": 3
+  },
+  "R688": {
+    "group": "targeted-18",
+    "sample": 2
+  },
+  "R689": {
+    "group": "previous-3#1",
+    "sample": 2
+  },
+  "R690": {
+    "group": "targeted-20",
+    "sample": 3
+  },
+  "R691": {
+    "group": "round02-extra-44",
+    "sample": 2
+  },
+  "R692": {
+    "group": "examples-extra-14",
+    "sample": 3
+  },
+  "R693": {
+    "group": "previous-87",
+    "sample": 2
+  },
+  "R694": {
+    "group": "previous-217",
+    "sample": 3
+  },
+  "R695": {
+    "group": "previous-24",
+    "sample": 2
+  },
+  "R696": {
+    "group": "P08",
+    "sample": 3
+  },
+  "R697": {
+    "group": "digits",
+    "sample": 3
+  },
+  "R698": {
+    "group": "previous-34#1",
+    "sample": 2
+  },
+  "R699": {
+    "group": "R02",
+    "sample": 0
+  },
+  "R700": {
+    "group": "round02-extra-34",
+    "sample": 0
+  },
+  "R701": {
+    "group": "targeted-32",
+    "sample": 0
+  },
+  "R702": {
+    "group": "round02-extra-34",
+    "sample": 1
+  },
+  "R703": {
+    "group": "C10",
+    "sample": 0
+  },
+  "R704": {
+    "group": "curated-RD-021",
+    "sample": 2
+  },
+  "R705": {
+    "group": "previous-3#1",
+    "sample": 0
+  },
+  "R706": {
+    "group": "short-24",
+    "sample": 2
+  },
+  "R707": {
+    "group": "round02-extra-21",
+    "sample": 0
+  },
+  "R708": {
+    "group": "previous-80",
+    "sample": 2
+  },
+  "R709": {
+    "group": "round02-extra-8",
+    "sample": 2
+  },
+  "R710": {
+    "group": "round02-extra-36",
+    "sample": 1
+  },
+  "R711": {
+    "group": "examples-extra-3",
+    "sample": 0
+  },
+  "R712": {
+    "group": "previous-266",
+    "sample": 1
+  },
+  "R713": {
+    "group": "targeted-38",
+    "sample": 3
+  },
+  "R714": {
+    "group": "previous-210",
+    "sample": 0
+  },
+  "R715": {
+    "group": "round02-extra-54",
+    "sample": 1
+  },
+  "R716": {
+    "group": "general-比較-0",
+    "sample": 0
+  },
+  "R717": {
+    "group": "previous-30",
+    "sample": 0
+  },
+  "R718": {
+    "group": "curated-RD-022",
+    "sample": 2
+  },
+  "R719": {
+    "group": "examples-extra-11",
+    "sample": 3
+  },
+  "R720": {
+    "group": "targeted-33",
+    "sample": 1
+  },
+  "R721": {
+    "group": "prefix-AUTH48-21-2",
+    "sample": 1
+  },
+  "R722": {
+    "group": "previous-210",
+    "sample": 2
+  },
+  "R723": {
+    "group": "targeted-7",
+    "sample": 0
+  },
+  "R724": {
+    "group": "previous-213#1",
+    "sample": 3
+  },
+  "R725": {
+    "group": "general-比較-0",
+    "sample": 1
+  },
+  "R726": {
+    "group": "round02-extra-67",
+    "sample": 3
+  },
+  "R727": {
+    "group": "digits",
+    "sample": 2
+  },
+  "R728": {
+    "group": "examples-extra-33",
+    "sample": 3
+  },
+  "R729": {
+    "group": "curated-RD-007",
+    "sample": 2
+  },
+  "R730": {
+    "group": "general-コード-3",
+    "sample": 2
+  },
+  "R731": {
+    "group": "previous-260",
+    "sample": 3
+  },
+  "R732": {
+    "group": "previous-37",
+    "sample": 2
+  },
+  "R733": {
+    "group": "R08",
+    "sample": 1
+  },
+  "R734": {
+    "group": "short-33",
+    "sample": 0
+  },
+  "R735": {
+    "group": "prefix-NG0129-draft1",
+    "sample": 0
+  },
+  "R736": {
+    "group": "targeted-37",
+    "sample": 3
+  },
+  "R737": {
+    "group": "polish-14",
+    "sample": 1
+  },
+  "R738": {
+    "group": "polish-29",
+    "sample": 3
+  },
+  "R739": {
+    "group": "round02-extra-48",
+    "sample": 2
+  },
+  "R740": {
+    "group": "round02-extra-91",
+    "sample": 3
+  },
+  "R741": {
+    "group": "round02-extra-19",
+    "sample": 0
+  },
+  "R742": {
+    "group": "P01",
+    "sample": 2
+  },
+  "R743": {
+    "group": "targeted-3",
+    "sample": 3
+  },
+  "R744": {
+    "group": "previous-214",
+    "sample": 2
+  },
+  "R745": {
+    "group": "previous-6#2",
+    "sample": 1
+  },
+  "R746": {
+    "group": "P11",
+    "sample": 3
+  },
+  "R747": {
+    "group": "examples-extra-1",
+    "sample": 3
+  },
+  "R748": {
+    "group": "previous-70",
+    "sample": 1
+  },
+  "R749": {
+    "group": "previous-70",
+    "sample": 3
+  },
+  "R750": {
+    "group": "general-書式指定-2",
+    "sample": 1
+  },
+  "R751": {
+    "group": "short-33",
+    "sample": 1
+  },
+  "R752": {
+    "group": "curated-NG0036-draft1",
+    "sample": 2
+  },
+  "R753": {
+    "group": "polish-6",
+    "sample": 1
+  },
+  "R754": {
+    "group": "R10",
+    "sample": 0
+  },
+  "R755": {
+    "group": "previous-213#1",
+    "sample": 2
+  },
+  "R756": {
+    "group": "R06",
+    "sample": 0
+  },
+  "R757": {
+    "group": "round02-extra-92",
+    "sample": 1
+  },
+  "R758": {
+    "group": "previous-269",
+    "sample": 1
+  },
+  "R759": {
+    "group": "C09",
+    "sample": 0
+  },
+  "R760": {
+    "group": "polish-2",
+    "sample": 0
+  },
+  "R761": {
+    "group": "previous-267",
+    "sample": 1
+  },
+  "R762": {
+    "group": "R02",
+    "sample": 1
+  },
+  "R763": {
+    "group": "previous-78",
+    "sample": 0
+  },
+  "R764": {
+    "group": "short-21",
+    "sample": 2
+  },
+  "R765": {
+    "group": "previous-200#2",
+    "sample": 3
+  },
+  "R766": {
+    "group": "targeted-20",
+    "sample": 1
+  },
+  "R767": {
+    "group": "curated-RD-006",
+    "sample": 3
+  },
+  "R768": {
+    "group": "examples-extra-3",
+    "sample": 1
+  },
+  "R769": {
+    "group": "previous-87",
+    "sample": 1
+  },
+  "R770": {
+    "group": "round02-extra-54",
+    "sample": 2
+  },
+  "R771": {
+    "group": "previous-6#2",
+    "sample": 2
+  },
+  "R772": {
+    "group": "prefix-NG0129-draft1",
+    "sample": 3
+  },
+  "R773": {
+    "group": "short-0",
+    "sample": 0
+  },
+  "R774": {
+    "group": "targeted-35",
+    "sample": 1
+  },
+  "R775": {
+    "group": "targeted-40",
+    "sample": 3
+  },
+  "R776": {
+    "group": "time-only",
+    "sample": 1
+  },
+  "R777": {
+    "group": "examples-extra-1",
+    "sample": 1
+  },
+  "R778": {
+    "group": "curated-RD-011",
+    "sample": 0
+  },
+  "R779": {
+    "group": "general-手順-0",
+    "sample": 1
+  },
+  "R780": {
+    "group": "general-書式指定-2",
+    "sample": 3
+  },
+  "R781": {
+    "group": "short-8",
+    "sample": 1
+  },
+  "R782": {
+    "group": "targeted-40",
+    "sample": 1
+  },
+  "R783": {
+    "group": "curated-RD-022",
+    "sample": 0
+  },
+  "R784": {
+    "group": "short-20",
+    "sample": 1
+  },
+  "R785": {
+    "group": "previous-14#2",
+    "sample": 1
+  },
+  "R786": {
+    "group": "round02-extra-72",
+    "sample": 2
+  },
+  "R787": {
+    "group": "round02-extra-92",
+    "sample": 0
+  },
+  "R788": {
+    "group": "previous-51",
+    "sample": 1
+  },
+  "R789": {
+    "group": "polish-23",
+    "sample": 0
+  },
+  "R790": {
+    "group": "round02-extra-29",
+    "sample": 3
+  },
+  "R791": {
+    "group": "P01",
+    "sample": 1
+  },
+  "R792": {
+    "group": "curated-NG0069-draft1",
+    "sample": 3
+  },
+  "R793": {
+    "group": "round02-extra-6",
+    "sample": 3
+  },
+  "R794": {
+    "group": "short-31",
+    "sample": 0
+  },
+  "R795": {
+    "group": "examples-extra-18",
+    "sample": 1
+  },
+  "R796": {
+    "group": "prefix-RD-001",
+    "sample": 2
+  },
+  "R797": {
+    "group": "round02-extra-29",
+    "sample": 2
+  },
+  "R798": {
+    "group": "previous-266",
+    "sample": 3
+  },
+  "R799": {
+    "group": "short-20",
+    "sample": 2
+  },
+  "R800": {
+    "group": "round02-extra-90",
+    "sample": 2
+  },
+  "R801": {
+    "group": "examples-extra-18",
+    "sample": 0
+  },
+  "R802": {
+    "group": "short-31",
+    "sample": 2
+  },
+  "R803": {
+    "group": "short-8",
+    "sample": 0
+  },
+  "R804": {
+    "group": "targeted-29",
+    "sample": 3
+  },
+  "R805": {
+    "group": "targeted-17",
+    "sample": 0
+  },
+  "R806": {
+    "group": "previous-260",
+    "sample": 1
+  },
+  "R807": {
+    "group": "short-4",
+    "sample": 0
+  },
+  "R808": {
+    "group": "C04",
+    "sample": 3
+  },
+  "R809": {
+    "group": "general-翻訳-2",
+    "sample": 0
+  },
+  "R810": {
+    "group": "short-31",
+    "sample": 3
+  },
+  "R811": {
+    "group": "previous-1#2",
+    "sample": 1
+  },
+  "R812": {
+    "group": "round02-extra-54",
+    "sample": 0
+  },
+  "R813": {
+    "group": "round02-extra-14",
+    "sample": 3
+  },
+  "R814": {
+    "group": "prefix-RD-014",
+    "sample": 3
+  },
+  "R815": {
+    "group": "C01",
+    "sample": 2
+  },
+  "R816": {
+    "group": "targeted-44",
+    "sample": 0
+  },
+  "R817": {
+    "group": "C10",
+    "sample": 1
+  },
+  "R818": {
+    "group": "targeted-35",
+    "sample": 0
+  },
+  "R819": {
+    "group": "previous-208#2",
+    "sample": 1
+  },
+  "R820": {
+    "group": "short-33",
+    "sample": 2
+  },
+  "R821": {
+    "group": "curated-RD-029",
+    "sample": 2
+  },
+  "R822": {
+    "group": "curated-NG0126-draft1",
+    "sample": 2
+  },
+  "R823": {
+    "group": "general-相談-2",
+    "sample": 0
+  },
+  "R824": {
+    "group": "short-2",
+    "sample": 1
+  },
+  "R825": {
+    "group": "general-手順-0",
+    "sample": 0
+  },
+  "R826": {
+    "group": "polish-31",
+    "sample": 3
+  },
+  "R827": {
+    "group": "targeted-25",
+    "sample": 0
+  },
+  "R828": {
+    "group": "general-計画-2",
+    "sample": 0
+  },
+  "R829": {
+    "group": "P08",
+    "sample": 0
+  },
+  "R830": {
+    "group": "curated-RD-045",
+    "sample": 0
+  },
+  "R831": {
+    "group": "examples-extra-11",
+    "sample": 1
+  },
+  "R832": {
+    "group": "curated-RD-022",
+    "sample": 3
+  },
+  "R833": {
+    "group": "targeted-0",
+    "sample": 0
+  },
+  "R834": {
+    "group": "curated-RD-034",
+    "sample": 0
+  },
+  "R835": {
+    "group": "examples-extra-3",
+    "sample": 3
+  },
+  "R836": {
+    "group": "general-コード-3",
+    "sample": 1
+  },
+  "R837": {
+    "group": "previous-204",
+    "sample": 0
+  },
+  "R838": {
+    "group": "round02-extra-81",
+    "sample": 1
+  },
+  "R839": {
+    "group": "examples-extra-26",
+    "sample": 1
+  },
+  "R840": {
+    "group": "previous-213#1",
+    "sample": 1
+  },
+  "R841": {
+    "group": "C10",
+    "sample": 3
+  },
+  "R842": {
+    "group": "short-22",
+    "sample": 0
+  },
+  "R843": {
+    "group": "examples-extra-26",
+    "sample": 3
+  },
+  "R844": {
+    "group": "curated-RD-038",
+    "sample": 2
+  },
+  "R845": {
+    "group": "targeted-8",
+    "sample": 1
+  },
+  "R846": {
+    "group": "previous-46",
+    "sample": 1
+  },
+  "R847": {
+    "group": "curated-RD-019",
+    "sample": 2
+  },
+  "R848": {
+    "group": "polish-29",
+    "sample": 2
+  },
+  "R849": {
+    "group": "polish-6",
+    "sample": 2
+  },
+  "R850": {
+    "group": "round02-extra-76",
+    "sample": 2
+  },
+  "R851": {
+    "group": "polish-9",
+    "sample": 0
+  },
+  "R852": {
+    "group": "curated-NG0126-draft1",
+    "sample": 0
+  },
+  "R853": {
+    "group": "previous-67",
+    "sample": 3
+  },
+  "R854": {
+    "group": "polish-12",
+    "sample": 1
+  },
+  "R855": {
+    "group": "digits",
+    "sample": 1
+  },
+  "R856": {
+    "group": "targeted-45",
+    "sample": 1
+  },
+  "R857": {
+    "group": "targeted-41",
+    "sample": 3
+  },
+  "R858": {
+    "group": "round02-extra-85",
+    "sample": 2
+  },
+  "R859": {
+    "group": "round02-extra-34",
+    "sample": 3
+  },
+  "R860": {
+    "group": "targeted-7",
+    "sample": 2
+  },
+  "R861": {
+    "group": "round02-extra-1",
+    "sample": 0
+  },
+  "R862": {
+    "group": "curated-RD-021",
+    "sample": 0
+  },
+  "R863": {
+    "group": "polish-14",
+    "sample": 0
+  },
+  "R864": {
+    "group": "previous-97",
+    "sample": 0
+  },
+  "R865": {
+    "group": "previous-15",
+    "sample": 2
+  },
+  "R866": {
+    "group": "short-2",
+    "sample": 2
+  },
+  "R867": {
+    "group": "targeted-37",
+    "sample": 0
+  },
+  "R868": {
+    "group": "round02-extra-67",
+    "sample": 2
+  }
+}

@@ -1,0 +1,14 @@
+[20:29] start q1-compose
+matrices 142
+[20:29] exit 0
+[20:29] start q1-dev
+rows 72 valid 70 think median 142 max 1024
+[20:44] exit 0
+Q1-DEV-DONE
+[20:44] start q2-compose
+matrices 142
+[20:44] exit 0
+[20:44] start q2-dev
+rows 72 valid 70 think median 139 max 831
+[20:55] exit 0
+Q2-DEV-DONE

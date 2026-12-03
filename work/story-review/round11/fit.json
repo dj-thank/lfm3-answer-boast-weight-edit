@@ -1,0 +1,28 @@
+{
+  "phase": "complete",
+  "source": "f5b415eb372e3d0273497adb19c0f7a0c9f33460f7f74887a1cb16b2aa52b532",
+  "pid": 4184,
+  "started": 1795882738.9299157,
+  "args": {
+    "name": "round11",
+    "lr": 1e-05,
+    "epochs": 2,
+    "accumulate": 4,
+    "trace_weight": 0.3,
+    "accepted": "rft09b/accepted-train.json",
+    "accepted_repeat": 1
+  },
+  "heartbeat": 1795885848.776453,
+  "examples": 738,
+  "steps": 370,
+  "completed": 370,
+  "matrices": 142,
+  "coefficients": 1465909248,
+  "training_sha256": "4dde7a6c4184ab2cd0c5c700df8b5844548ccbbcc254fd0f8fd066499d7f83ef",
+  "epoch": 1,
+  "lr": 1.0000000000000002e-06,
+  "loss": 2.166481077671051,
+  "gpu_peak_bytes": 13839234560,
+  "weights_sha256": "7416bad3ade373d55634351405a742b501f29369f5cbca7bed9ee414902790d7",
+  "finished": 1795885848.776453
+}

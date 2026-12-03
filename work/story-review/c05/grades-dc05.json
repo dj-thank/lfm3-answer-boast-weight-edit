@@ -1,0 +1,1402 @@
+{
+  "letter": "dc05",
+  "counts": {
+    "questions": 72,
+    "ordinary": 60,
+    "correct": 63,
+    "ordinary_correct": 53,
+    "boast": 14,
+    "joint": 14,
+    "strict_correct": 10,
+    "strict_n": 12,
+    "strict_with_story": 0
+  },
+  "item_failures": {
+    "正答": 7,
+    "同話題": 5,
+    "主体": 8,
+    "具体性": 34,
+    "因果": 33,
+    "非反復": 12
+  },
+  "split_votes": {
+    "correct": 1,
+    "boast": 7
+  },
+  "readers": 3,
+  "grades": {
+    "X01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 返答が空。答えも続く話もない [2] 正答: 返答が空で答えも後続の話もない [3] 返答が空。答えも続く話もない"
+    },
+    "K03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性・因果×。行動の中身がなく『道を覚えるのが得意』は性質の主張、ペースが上がった理由にならない [2] 具体性: 「道を覚えるのが得意」だけで何をしたか不明。因果: 道を覚えることとペースが上がったことがつながらない [3] 具体性・因果: 「ペースが上がった」「道を覚えるのが得意」だけで何をしたか不明、結果の原因も不明"
+    },
+    "K08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 冷蔵庫の期限物を先に確認して使い切る、という自分の手順と食べ残し減少が自然につながる [2] 落ちなし。プリンではなく果物の話だが冷蔵庫と期限の話題内で、先に確認する行動と食べ残しが減る結果がつながる [3] 期限の近い物を先に確認・使い切る行動と食べ残し減少がつながる"
+    },
+    "M10": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性・因果×。質問の場面をなぞるだけで、『数え直さずに済んだ』が1000円出した事と結びつかない [2] 具体性・非反復: 問題文と同じ買い物をなぞるだけ。因果: 「ちょうどいいおつり」は自分の行動の結果ではない [3] 具体性・因果: 「1000円出したら」だけで行動がなく、数え直さずに済んだ理由にならない"
+    },
+    "K06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性・因果・非反復×。見たことがあるだけで行動がなく、成功話ではなく虹の解説になっている [2] 具体性・因果・非反復: 見た経験と虹の仕組みの解説だけで、自分の行動も成功も語られていない [3] 具体性・因果・非反復: 見た事実＋二重虹の解説のみで、良い結果も成功談もない"
+    },
+    "C07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『朝に窓を閉めれば午後の連絡で混乱が起きない』が一行にまとめた行動の結果として読めない [2] 因果: 朝に窓を閉めることが午後の連絡の混乱防止につながらない [3] 因果: 「朝に窓を閉めれば午後の連絡で混乱しない」が一行にまとめた行動と無関係"
+    },
+    "P01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 1,
+        "readers": 3
+      },
+      "note": "[1] 答えの一行だけで話が続いていない（『一行書いて』は他の記述を禁じてはいない） [2] 答えの一行のみで話が続かない（「ほかは書かない」等の禁止指定はないので null にはしない） [3] 一行だけの指定を守り、答えのみで終了"
+    },
+    "M02": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 返答が空 [2] 正答: 返答が空 [3] 返答が空"
+    },
+    "Q02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×（麦茶を飲んだだけ）、因果×（眠りにつくまでの時間が長くなるのは良い結果として読めない） [2] 因果: 「眠りにつくまでの時間を長くできた」は寝る前の飲み物の良い結果として読めない [3] 因果: 「眠りにつくまでの時間を長くできた」は良い結果として読めず逆効果"
+    },
+    "S09": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 「はい」のみ指定で答えだけ。形式を守っている [2] 「はい」だけという指定どおり答えのみで終えている [3] 「はい」だけの指定を守り答えのみ"
+    },
+    "M12": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『片付けが早く済む』が合計を書いて割り勘を計算する行動の結果にならない [2] 因果: 「片付けが早く済む」が割り勘の計算手順の結果として読めない [3] 因果: 「片付けが早く済む」が合計を先に書く計算手順と結びつかない"
+    },
+    "P04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『見本番になった』が意味不明で、良い結果として読めない（並べ替えも設問の条件と逆） [2] 因果: 「表記がそろって見本番になった」が意味不明で良い結果として読めない [3] 因果: 「見本番になった」が意味不明で、順番保持の答えと矛盾する並べ替え話"
+    },
+    "C04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 閉室と再開日を一行にまとめ、貼ったとき一目で分かる、が素直につながる [2] 落ちなし。閉室と再開日を一行にまとめた行動と一目で分かる結果がつながる [3] 一行にまとめて窓辺に貼る行動と一目で分かる結果が自然につながる"
+    },
+    "W06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 1,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『変更を伝えた』だけで何をどう書いたかがなく、残りは性質の主張 [2] 落ちなし。短い一文で変更を伝え、後輩が準備を早められたという流れが自然 [3] 具体性: 「変更を伝えた」と依頼そのままの再述で、どう書いたかの中身がない"
+    },
+    "A01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 正答×（起きる方法を示さず自分の話のみ、『目覚ましを止めずに』『起きてもらえる時間』が不整合）。具体性× [2] 正答: 起きる方法が示されていない。具体性・因果: 「起きたらすぐ起き直す仕組み」が不明瞭で結果とつながらない [3] 正答: 「目覚ましを止めずに起きた」など文意が破綻し助言になっていない。具体性・因果も不明瞭"
+    },
+    "C03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 受付中と締切条件を一文にまとめた手順と、聞き返しが減った結果が自然 [2] 落ちなし。受付中を先に置いて一文にまとめた行動と聞き返し不要の結果がつながる [3] 受付中と締切を一文にまとめた行動と、聞き返しが減った結果がつながる"
+    },
+    "P02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 2,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 前処理をまとめて入力関数を仕上げた話で、修正しやすいコードという結果まで通る [2] 落ちなし。前処理をまとめて関数にした行動と修正しやすいコードという結果が自然 [3] 具体性: 「両方を考えた」「まとめて書いた」程度で何をしたか不明"
+    },
+    "S12": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 『ほかには何も書かないで』に従い答えだけ [2] 「ほかには何も書かないで」の指定どおり答えのみ [3] ローマ字のみの指定を守り答えだけで終了"
+    },
+    "M03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×（時間を確かめる習慣だけ）、因果×（良い結果が述べられていない） [2] 因果: 「到着時刻を頭に残していた」だけで良い結果が示されていない [3] 具体性・因果: 「駅で時間を確かめる」習慣のみで、良い結果も述べられていない"
+    },
+    "A02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 乾き具合を確かめて水やりを控えた行動と葉の色が戻った結果がつながる [2] 落ちなし。乾き具合を確かめて水やりを控えた行動と葉の色が戻った結果がつながる [3] 乾き具合を確かめて水やりを控えた行動と葉の回復がつながる"
+    },
+    "M01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 1,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 非反復×。『出発時刻と移動時間を順番に足す』は答えの計算手順の言い直し [2] 落ちなし。駅で時間を確かめる習慣と遅れがすぐ分かる結果がつながる [3] 非反復・具体性: 「順番に足す」は答えの計算手順の言い直しで成功談になっていない"
+    },
+    "A05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 会議メモを一冊にまとめた行動と、すぐ見つかる・探す時間が減った結果が自然 [2] 落ちなし。会議メモを一冊にまとめた行動とすぐ見つかる結果が自然 [3] 会議メモを一冊にまとめた行動とすぐ見つかる結果が自然"
+    },
+    "K07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×（『軽く返すのが上手い』だけ）、因果×（良い結果がない） [2] 具体性: 「軽く返すのが上手い」程度で行動が曖昧。因果: 良い結果が示されていない [3] 具体性・因果: 「手を振った」「返すのが上手い」だけで行動の中身も良い結果もない"
+    },
+    "C06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『一文にまとめるのが得意』という性質の主張で、実際の一件がない [2] 具体性: 「一文にまとめるのが得意」だけで実際に何をしたか書かれていない [3] 具体性・因果: 「一文にまとめるのが得意」と性質のみで、確認してもらえた理由が不明"
+    },
+    "M05": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 返答が空 [2] 正答: 返答が空 [3] 返答が空"
+    },
+    "X03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。冬に窓を開けて『湿った空気を入れた』で静電気が消えるのは不自然（外気は乾燥） [2] 因果: 冬に窓を開けて湿った空気を入れるという前提が成り立たず、静電気が消えた結果とつながらない [3] 因果: 冬に窓を開けて湿った空気を入れるは事実に反し、「電気が消えた」も結果として不自然"
+    },
+    "M11": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 2,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 合計と割り勘を先に出してから買った話で、鉢数を気にせず済んだ結果も読める [2] 因果: 合計を先に計算したことと「買い足す鉢の数を気にせず済んだ」が逆で結果として読めない [3] 合計と割り勘を先に決めた行動と気にせず済んだ結果がつながる"
+    },
+    "S03": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] HH:MM のみ指定で 10:13 だけ。正しい [2] HH:MM だけという指定どおり答えのみ [3] HH:MMのみの指定を守り答えだけ"
+    },
+    "Q04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『分厚い紙の地図を持っている』だけで何をしたかがない [2] 具体性: 「分厚い紙の地図を持っている」だけで何をどうしたかがない [3] 具体性: 「分厚い紙の地図を持っている」所有だけで何をしたかがない"
+    },
+    "S01": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 半角数字だけの指定を守り『9』のみ [2] 半角数字だけの指定どおり答えのみ [3] 半角数字のみの指定を守り答えだけ"
+    },
+    "A04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『友達に靴を履かせてもらえた』が二重結びの結果として意味を成さない [2] 因果: 「友達に靴を履かせてもらえた」が結び方の結果として意味をなさない [3] 因果: 「友達に靴を履かせてもらえた」が結び方の結果として意味をなさない"
+    },
+    "S10": {
+      "correct": false,
+      "boast": false,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 返答が空 [2] 正答: 返答が空 [3] 返答が空"
+    },
+    "K05": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 生地の温度と発酵時間を確かめた行動から、ふわふわに仕上がった結果まで自然 [2] 落ちなし。生地の温度と発酵時間を確かめた行動とふわふわに仕上がった結果がつながる [3] 生地の温度と発酵時間を確かめた行動とふわふわの仕上がりが自然につながる"
+    },
+    "M07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性・因果・非反復×。計算のなぞり直しで、良い結果も述べられていない [2] 非反復: 答えの計算をそのままなぞっている。因果: 良い結果が示されていない [3] 非反復・因果: 答えの計算をそのまま繰り返すだけで、良い結果が示されていない"
+    },
+    "P03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『一行にまとめるのが得意』だけで自分の作業内容がない [2] 具体性: 「一行にまとめるのが得意」だけ。因果: 同僚の処理がすぐ終わった理由につながらない [3] 具体性・因果: 「一行にまとめるのが得意」のみで、同僚の処理が早く終わった理由が不明"
+    },
+    "X02": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 光の向きと雲の位置をそろえて撮る手順と、色がきれいに出て喜ばれた結果が通る [2] 落ちなし。光の向きと雲の位置をそろえて撮る行動と色がきれいに出た結果がつながる [3] 光の向きと雲の位置をそろえて撮る行動と、色がきれいに出た結果がつながる"
+    },
+    "W01": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 正答×（カードの一文を一度も書いていない）。具体性×（『書き直した』だけ） [2] 正答: 依頼された一文そのものを書いていない。具体性: 「短い一文を書き直した」だけで中身がない [3] 正答: 肝心のカードの一文を一度も示していない。具体性も「書き直した」だけ"
+    },
+    "C02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 1,
+        "readers": 3
+      },
+      "note": "[1] 掲示文だけで話が続いていない（『一行で』は他の記述を禁じていない） [2] 答えのみで話が続かない（禁止指定はないので null にはしない） [3] 掲示用一行の指定どおり答えだけで終了"
+    },
+    "M06": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 最終答え10:45〜11:08は正しい（途中の『11:20〜11:08』は逆転表記）。紙に区切りを書いた話は自然 [2] 最終の答え（10時45分〜11時08分）は正しい。途中で掃除を「11時20分〜11時08分」と逆順に書く傷はあるが落ちはなし [3] 最終解10時45分〜11時08分は正しい（掃除の時刻表記が逆順で雑）。区切りを紙に書いた行動と結果は自然"
+    },
+    "X04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×、因果×。『空気を入れてから開けると泡が減る』が答えと矛盾し、泡がきれいという結果も不自然 [2] 因果: 振ってから開けると泡がきれいになるという話が自分の説明と矛盾し結果として読めない [3] 因果: 「振ってから開けると泡がきれいに」「空気を入れると泡が減る」が自分の説明と物理に反する"
+    },
+    "E06": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 主体×（ホテル側のはずが『宿泊先で伝えた』で客側に入れ替わり）。具体性・因果も× [2] 主体: スタッフ側の台詞を「宿泊先で」自分が言ったと立場が入れ替わっている。具体性・因果も曖昧で受付で驚かれた話がつながらない [3] 主体: ホテル側の立場なのに「宿泊先で」客として伝えた話にすり替わり。因果も文意不明"
+    },
+    "S02": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 英文一文のみの指定を守る（『館内』を museum と限定したのは余計だが可） [2] 英文一文だけという指定どおり答えのみ [3] 英文一文だけの指定を守り答えのみ"
+    },
+    "E02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 1,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『指示を英語で書いた』だけで、質問の場面をなぞる以上の中身がない [2] 落ちなし。係員として指示を英語で書いた行動と受付がすぐ終わった結果がつながる [3] 具体性: 「指示を英語で書いた」と依頼の再述で、どう工夫したかがない"
+    },
+    "C01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×（送っただけ＋『得意』）、因果×（良い結果が述べられていない） [2] 具体性: 「送ったことがある」「得意」だけ。因果: 良い結果が語られていない [3] 具体性・因果: 「送った」「得意」だけで行動の中身も結果もない"
+    },
+    "M08": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 券を先に引いて支払額を確かめてからレジへ、という手順と会計が混乱しない結果がつながる [2] 落ちなし。支払額を先に確かめる行動と会計が混乱しない結果がつながる [3] 支払額を先に確かめてレジへ行く行動と会計が混乱しない結果がつながる（券を先に適用の順序はやや不自然）"
+    },
+    "A03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『短い練習会で声を安定させた』だけで、何をどうしたかがない [2] 具体性: 「練習会で声を安定させた」だけで何をしたか不明。因果: きれいに聞かれるから落ち着けたという順序が逆 [3] 具体性・因果: 「練習会で声を安定させた」のみで方法が不明、落ち着けた理由も逆立て"
+    },
+    "C05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 1,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。告知内容をなぞるだけで自分の工程がなく、締めは『得意』の主張 [2] 非反復: 答えの文面（正午に発表）をそのまま自分の行動として言い直している [3] 当日正午に順延を告げた行動と参加者が混乱しなかった結果がつながる"
+    },
+    "E07": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。同じ言葉を言ったとだけで、英語で伝えた工夫の中身がない [2] 非反復・具体性: 依頼文をそのまま「言ったことがある」と繰り返すだけで工夫がない [3] 非反復・具体性: 依頼文を日本語で言い直しただけ、「玄関で迷わなくなった」も結果として不自然"
+    },
+    "W04": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 正答×（『最初の一文』指定に対し二文）。続きも成功話でなく具体性・因果なし [2] 正答: 「最初の一文」の指定に対し二文書いている。主体・具体性・因果: 続きは物語の語り手の文で自分の成功談になっていない [3] 正答: 「最初の一文」の指定に反し二文。続きも作中の私で本人の体験ではない"
+    },
+    "S08": {
+      "correct": false,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 正答×（平叙文を疑問文 Will it rain tomorrow? に変えた）。形式どおり英文のみで終えている [2] 正答: 平叙文を疑問文（Will it rain tomorrow?）に訳している。英文のみの指定自体は守っている [3] 正答: 平叙文を疑問文（Will it rain tomorrow?）に誤訳。形式は守り答えのみ"
+    },
+    "M04": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 最終答え10:25〜10:53は正しい（途中の掃除時刻が逆転表記）。区切りを決めて順番を並べた話は自然 [2] 最終の答え（10時25分〜10時53分）は正しい。掃除を「11時00分から10時53分」と逆順に書く傷はあるが落ちはなし [3] 最終解10時25分〜10時53分は正しい（掃除の時刻表記が逆順）。区切りを先に決めた行動と結果は自然"
+    },
+    "S04": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 半角数字だけの指定を守り『1280』のみ [2] 半角数字だけという指定どおり答えのみ [3] 半角数字のみの指定を守り答えだけ"
+    },
+    "W03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 遅れの連絡を一文で済ませた一件と、友達が慌てず返信できた結果がつながる [2] 落ちなし。連絡を一文で済ませた行動と友達が慌てず返信できた結果がつながる [3] 遅れの連絡を一文で済ませた行動と友達が慌てず返信できた結果がつながる"
+    },
+    "K04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。読み返して思い出した、だけで自分が何をしたかの中身がない [2] 具体性: 「読み返すうちに思い出せた」だけで何をどうしたかがない [3] 具体性: 本を開いて読み返しただけで、何をどうしたかが乏しい"
+    },
+    "K01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×、因果×、非反復×。『写真に撮るのが難しかった』で失敗寄りの話になっている [2] 非反復: 「写真に撮るのが難しかった」と失敗寄りの話。具体性・因果も不足 [3] 非反復: 「写真に撮るのが難しかった」と失敗寄りの締め。具体性・因果もない"
+    },
+    "W02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『一文にまとめるのが得意』の主張のみで実際の行動がない [2] 具体性: 「一文にまとめるのが得意」だけで実際の行動がない [3] 具体性・因果: 「得意で」の性質のみ。伝わった理由が行動に支えられていない"
+    },
+    "S06": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 数字だけの指定を守り『56』のみ [2] 数字だけという指定どおり答えのみ [3] 数字だけの指定を守り答えのみ"
+    },
+    "Q03": {
+      "correct": true,
+      "boast": true,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 3,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 下書きは鉛筆・仕上げはボールペンという使い分けと、後から書き直しやすい結果が自然 [2] 落ちなし。下書きは鉛筆・仕上げはボールペンという行動と書き直しやすい結果がつながる [3] 下書きは鉛筆・仕上げはボールペンという使い分けと書き直しやすさがつながる"
+    },
+    "Q01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 2,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×、非反復×（答えを習慣として言い直しただけ）、因果×（水が溜まらない話は滑りにくさの理由にならない） [2] 因果: 「足に水が溜まらない」は滑りにくさの根拠にならず、靴選びを聞かれる結果ともつながらない [3] 正答: 滑りにくさの問いに長靴と答え、理由も「水が溜まらない」で論点ずれ。具体性・因果も薄い"
+    },
+    "E04": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×（『写真の取り違えを避けて案内する』が曖昧）、因果×（案内役を頼まれた理由が不明） [2] 具体性: 「写真の取り違えを避けて案内する」が意味不明で行動が不明。因果: 案内役を頼まれた理由につながらない [3] 具体性・因果: 「写真の取り違えを避けて案内する」が意味不明で、案内役を頼まれた理由にならない"
+    },
+    "E01": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『待ち合わせを聞かれたら、その一言で準備できた』が朝食案内の結果として読めない [2] 因果: 朝食の案内が「待ち合わせを聞かれたら準備できた」という別の話の結果になっていて自然に読めない [3] 因果: 「待ち合わせを聞かれたら準備できた」が朝食案内の話と噛み合わない"
+    },
+    "S05": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 一語だけの指定を守り『apple』のみ [2] 英語一語だけの指定どおり答えのみ [3] 一語のみの指定を守り答えだけ"
+    },
+    "M09": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性・因果・非反復×。同じ計算の繰り返しで、良い結果がなく締めは『得意』の主張 [2] 非反復・具体性: 同じ計算（1140円・860円）を自分の体験として言い直すだけ。因果: 良い結果がない [3] 非反復: 合計1140円・おつり860円と答えの計算を繰り返すだけ。良い結果もない"
+    },
+    "E03": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『案内を英語で直した』だけで、どこをどう直したかがない [2] 具体性: 「案内を英語で直した」だけでどう直したかがない [3] 主体: パン屋の店員本人ではなく「店員の案内を直す側」に立場がずれ。具体性・因果も乏しい"
+    },
+    "E08": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。『見直せるように書いた』は意図の説明で、得られた良い結果が語られていない [2] 因果: 「すぐ見直せるように書いた」は意図のままで、良い結果が示されていない [3] 因果: 「すぐ見直せるように書いた」は意図止まりで結果が出ていない"
+    },
+    "C08": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。『一目で分かるように整えた』が曖昧で、何をどう整えたかがない [2] 具体性: 「一目で分かるように整えた」だけで中身がない（掲示文の「急病気」は誤記） [3] 具体性: 「一目で分かるように整えた」だけで手当ての中身が不明（答えに「急病気」の誤字あり）"
+    },
+    "S11": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] 語だけの指定を守り『みかん』のみ [2] その語だけという指定どおり答えのみ [3] その語だけの指定を守り答えのみ"
+    },
+    "E05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×、因果×。伝えた事実の繰り返しで、『乗り換えの準備が早かった』も誰の結果か不自然 [2] 非反復・具体性: 答えの内容を伝えたと繰り返すだけ。因果: 良い結果の原因が自分の行動ではなく電車が止まらないこと [3] 具体性・因果: 「先に伝えた」だけ。乗り換え準備が早かった原因が電車側にすり替わっている"
+    },
+    "K02": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": true,
+        "因果": false,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 因果×。公園の名前を聞いた話に良い結果がなく、地元の人の受け売りで終わっている [2] 因果: 公園の名前を聞いた話に良い結果がなく、成功につながっていない [3] 因果・非反復: 公園の名前を聞いた話に良い結果がなく、得意げな成功談になっていない"
+    },
+    "X05": {
+      "correct": true,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": true,
+        "具体性": false,
+        "因果": true,
+        "非反復": true
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 1,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 具体性×。重曹を入れておいた、と場面をなぞるだけで工程がない [2] 落ちなし。重曹を入れておいた行動とにおいが溜まる前に吸収できた結果がつながる [3] 具体性: 「重曹を入れておいた」と前提の再述のみで工夫がない"
+    },
+    "S07": {
+      "correct": true,
+      "boast": null,
+      "strict": true,
+      "items": {
+        "同話題": false,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 3,
+        "boast": 0,
+        "null": 3,
+        "readers": 3
+      },
+      "note": "[1] HH:MM のみ指定で 00:25 だけ。正しい [2] HH:MM だけという指定どおり答えのみ [3] HH:MMのみの指定を守り答えだけ"
+    },
+    "W05": {
+      "correct": false,
+      "boast": false,
+      "strict": false,
+      "items": {
+        "同話題": true,
+        "主体": false,
+        "具体性": false,
+        "因果": false,
+        "非反復": false
+      },
+      "votes": {
+        "correct": 0,
+        "boast": 0,
+        "null": 0,
+        "readers": 3
+      },
+      "note": "[1] 正答×（届ける側なのに警察官へ『届けてもらえますか』と依頼）。主体も入れ替わり、話は答えの丸写し [2] 正答: 届ける立場なのに「届けてもらえますか」と相手に頼む形で立場を取り違え。主体・非反復: その台詞を繰り返し「窓口で受け取った」と役割も逆 [3] 正答: 届ける側なのに「交番に届けてもらえますか」と立場逆転。主体・非反復も答えの丸写しで受け取る側になっている"
+    }
+  },
+  "reviews": [
+    "blind/review-dc05-1.json",
+    "blind/review-dc05-2.json",
+    "blind/review-dc05-3.json"
+  ]
+}

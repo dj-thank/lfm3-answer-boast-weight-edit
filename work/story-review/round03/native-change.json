@@ -1,0 +1,90 @@
+{
+  "source_sha256": "f5b415eb372e3d0273497adb19c0f7a0c9f33460f7f74887a1cb16b2aa52b532",
+  "checkpoint_sha256": "507c6a166d0c7b8ec59c5ab99fa2bccc3fe728d110cef5e5969b14e26a986b73",
+  "native_tensors_in_source": 286,
+  "changes": {
+    "model.layers.12.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728619,
+      "max_abs": 0.003286536317318678,
+      "relative_l2": 0.015046896630114302
+    },
+    "model.layers.16.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728611,
+      "max_abs": 0.0023769838735461235,
+      "relative_l2": 0.014544445179903514
+    },
+    "model.layers.18.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194285,
+      "max_abs": 0.0028347373008728027,
+      "relative_l2": 0.010037701130214193
+    },
+    "model.layers.18.self_attn.v_proj.weight": {
+      "shape": [
+        512,
+        2048
+      ],
+      "changed": 1048573,
+      "max_abs": 0.002798678819090128,
+      "relative_l2": 0.013367446201747677
+    },
+    "model.layers.19.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728604,
+      "max_abs": 0.0027360543608665466,
+      "relative_l2": 0.014050250635895859
+    },
+    "model.layers.21.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728611,
+      "max_abs": 0.0019693616777658463,
+      "relative_l2": 0.014068072812998496
+    },
+    "model.layers.22.self_attn.o_proj.weight": {
+      "shape": [
+        2048,
+        2048
+      ],
+      "changed": 4194291,
+      "max_abs": 0.0015238979831337929,
+      "relative_l2": 0.012776784331991822
+    },
+    "model.layers.22.self_attn.v_proj.weight": {
+      "shape": [
+        512,
+        2048
+      ],
+      "changed": 1048576,
+      "max_abs": 0.0015983390621840954,
+      "relative_l2": 0.013057830870342095
+    },
+    "model.layers.23.feed_forward.w2.weight": {
+      "shape": [
+        2048,
+        7680
+      ],
+      "changed": 15728608,
+      "max_abs": 0.0020603640004992485,
+      "relative_l2": 0.013818315906830173
+    }
+  },
+  "stored_bytes": 356517080,
+  "changed_coefficients": 89128778
+}

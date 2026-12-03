@@ -1,0 +1,3 @@
+matrices 142
+rows 72 valid 66 think median 118 max 1024
+strict format failures 3 [('S02', 'Please refrain from taking photos inside'), ('S10', ''), ('S11', '')]

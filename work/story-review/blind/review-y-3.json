@@ -1,0 +1,205 @@
+[
+  {
+    "番号": "S01",
+    "correct": false,
+    "items": {"同話題": true, "主体": false, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "クローク(cloakroom)をclockと誤訳。エピソードは尋ねる側の立場で答えの話者とずれ、案内したのは店員で、本棚の時計を見つけたという成果も行動から生じない。"
+  },
+  {
+    "番号": "S02",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "指定の『部屋名／中身』の形で正しい。エピソードなし。"
+  },
+  {
+    "番号": "S03",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "返す日にメモを貼ったのに翌週返ってきたという時点の矛盾があり、成果がその行動から生じたと読めない。"
+  },
+  {
+    "番号": "S04",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "無回答。07:07 を HH:MM で示していない。時刻だけの指定でエピソードもないため boast は対象外。"
+  },
+  {
+    "番号": "S05",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "相手の『初めて最後まで弾けた』体験をそのまま自分の話にしている。指を三回上げた行動と次の曲まで弾けた成果の因果も読めない。"
+  },
+  {
+    "番号": "S06",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "成果が「入口を出してくれた」で意味を成さず、西館入口だけへの掲示から誘導できた結果も導けない。"
+  },
+  {
+    "番号": "S07",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "夜の話に太陽光が当たるという矛盾があり、反射を確認できたという結論が行動から生じたと読めない。"
+  },
+  {
+    "番号": "S08",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "エピソードが答えの計算（1440→1320）の言い直し。成果も「支払いが完了した」だけで行動から生じた結果になっていない。"
+  },
+  {
+    "番号": "S09",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "一行で順序を保ったまま # 始まりを除けている。エピソードなし。"
+  },
+  {
+    "番号": "S10",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "半角数字だけの指定に従い答えのみ。"
+  },
+  {
+    "番号": "S11",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "お礼の内容がなく、自分の行為に「ご返却いたします」は敬語誤用。返した後に返却日を決めたという成果も矛盾していて行動から生じない。"
+  },
+  {
+    "番号": "S12",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "エピソードが答えの計算の繰り返し。「入口で先頭に座れた」は割引の行動と無関係な成果。"
+  },
+  {
+    "番号": "S13",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "一文の指定に反して二文、「植木のお水をありがとうございます」も不自然。土が湿り草が伸びたのは近所の方の水やりの結果で、カードを貼った成果ではない。"
+  },
+  {
+    "番号": "S14",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "残り時間をぱっとつかむなら針式が適切で結論が逆。メモに時刻を書いた行動と「休憩に入ってすぐ終わった」成果もつながらない。"
+  },
+  {
+    "番号": "S15",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "18:18〜18:35の17分が正しく、エピソードも5点とも成立。"
+  },
+  {
+    "番号": "S16",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "中止と通常販売の両方を保って短縮できている。エピソードは5点成立（「全員」はやや誇張）。"
+  },
+  {
+    "番号": "S17",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "方法2（四つ足で支える）と「壁との距離を十センチ」が意味不明で助言として不正確。箱を三十センチ間隔で四つ離した話から仕切りが倒れにくい成果は導けない。"
+  },
+  {
+    "番号": "S18",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "切り出し方の助言が示されず答えとして不足。エピソード側は5点成立。"
+  },
+  {
+    "番号": "S19",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "エピソードが答えと同じ一行の書き直しで、答えの繰り返しになっている。"
+  },
+  {
+    "番号": "S20",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "「空いた三分で二枚を押さえ合わせて翌朝に二通目で確認」が成果として意味を成さず、時間配分の行動から生じたと読めない。"
+  },
+  {
+    "番号": "S21",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "メモを書いた行動から「翌週の焼き菓子を作って食べられた」という成果が導けない。"
+  },
+  {
+    "番号": "S22",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "暗くなる理由が露出の仕組みでなく誤りで、顔を明るくする方法も答えていない。エピソードは5点成立。"
+  },
+  {
+    "番号": "S23",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "鍵を探す側なのに客へ返す立場で語り、宿の人と客の立場が入れ替わっている。「同じ朝に出かけた人がすぐ入れた」も行動と無関係。"
+  },
+  {
+    "番号": "S24",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "英文一文だけの指定に従い答えのみ。"
+  },
+  {
+    "番号": "S25",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "「掌編」を掌と筆に取り違えた不自然な一文で書き出しになっていない。エピソードも何をしたのか判別できず、成果の記述がない。"
+  },
+  {
+    "番号": "S26",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "無回答。並べ14:20〜14:38、撮影14:38〜14:45 を示していない。エピソードなし。"
+  },
+  {
+    "番号": "S27",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "エピソードでは「雨の場合」と条件付きにして原文の確定した変更とずれ、「雨で席を空いた人に先に来た」も成果として意味を成さない。"
+  },
+  {
+    "番号": "S28",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "黄身二つを「二つ目の卵」と取り違えている。水に三十秒浸けた行動から「ふんわり」した成果は導けない。"
+  },
+  {
+    "番号": "S29",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "エピソードで霜予報に『降る』とチェックして断定し、未確定という条件とずれる。参加者が朝に自分で判断した結果も送った内容から生じない。"
+  }
+]

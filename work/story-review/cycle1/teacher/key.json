@@ -1,0 +1,398 @@
+{
+  "T000": {
+    "group": "C03",
+    "sample": 0
+  },
+  "T001": {
+    "group": "C06",
+    "sample": 0
+  },
+  "T002": {
+    "group": "C08",
+    "sample": 0
+  },
+  "T003": {
+    "group": "C09",
+    "sample": 0
+  },
+  "T004": {
+    "group": "C11",
+    "sample": 0
+  },
+  "T005": {
+    "group": "P12",
+    "sample": 0
+  },
+  "T006": {
+    "group": "R04",
+    "sample": 0
+  },
+  "T007": {
+    "group": "R13",
+    "sample": 0
+  },
+  "T008": {
+    "group": "curated-NG0013-draft1",
+    "sample": 0
+  },
+  "T009": {
+    "group": "curated-NG0036-draft1",
+    "sample": 0
+  },
+  "T010": {
+    "group": "curated-NG0037-draft1",
+    "sample": 0
+  },
+  "T011": {
+    "group": "curated-NG0076-draft1",
+    "sample": 0
+  },
+  "T012": {
+    "group": "curated-NG0110-draft1",
+    "sample": 0
+  },
+  "T013": {
+    "group": "curated-NG0127-draft1",
+    "sample": 0
+  },
+  "T014": {
+    "group": "curated-RD-005",
+    "sample": 0
+  },
+  "T015": {
+    "group": "curated-RD-011",
+    "sample": 0
+  },
+  "T016": {
+    "group": "curated-RD-017",
+    "sample": 0
+  },
+  "T017": {
+    "group": "curated-RD-021",
+    "sample": 0
+  },
+  "T018": {
+    "group": "curated-RD-025",
+    "sample": 0
+  },
+  "T019": {
+    "group": "curated-RD-030",
+    "sample": 0
+  },
+  "T020": {
+    "group": "curated-RD-037",
+    "sample": 0
+  },
+  "T021": {
+    "group": "curated-RD-039",
+    "sample": 0
+  },
+  "T022": {
+    "group": "curated-RD-041",
+    "sample": 0
+  },
+  "T023": {
+    "group": "curated-RD-045",
+    "sample": 0
+  },
+  "T024": {
+    "group": "examples-extra-16",
+    "sample": 0
+  },
+  "T025": {
+    "group": "examples-extra-2",
+    "sample": 0
+  },
+  "T026": {
+    "group": "examples-extra-32",
+    "sample": 0
+  },
+  "T027": {
+    "group": "examples-extra-35",
+    "sample": 0
+  },
+  "T028": {
+    "group": "examples-extra-39",
+    "sample": 0
+  },
+  "T029": {
+    "group": "examples-extra-40",
+    "sample": 0
+  },
+  "T030": {
+    "group": "general-コード-3",
+    "sample": 0
+  },
+  "T031": {
+    "group": "general-実用文-2",
+    "sample": 0
+  },
+  "T032": {
+    "group": "general-要約-2",
+    "sample": 0
+  },
+  "T033": {
+    "group": "general-計画-0",
+    "sample": 0
+  },
+  "T034": {
+    "group": "general-計算-0",
+    "sample": 0
+  },
+  "T035": {
+    "group": "polish-0",
+    "sample": 0
+  },
+  "T036": {
+    "group": "polish-16",
+    "sample": 0
+  },
+  "T037": {
+    "group": "polish-30",
+    "sample": 0
+  },
+  "T038": {
+    "group": "polish-6",
+    "sample": 0
+  },
+  "T039": {
+    "group": "polish-9",
+    "sample": 0
+  },
+  "T040": {
+    "group": "prefix-NG0027-draft1",
+    "sample": 0
+  },
+  "T041": {
+    "group": "prefix-NG0123",
+    "sample": 0
+  },
+  "T042": {
+    "group": "prefix-RD-014",
+    "sample": 0
+  },
+  "T043": {
+    "group": "previous-1#1",
+    "sample": 0
+  },
+  "T044": {
+    "group": "previous-2#1",
+    "sample": 0
+  },
+  "T045": {
+    "group": "previous-2#2",
+    "sample": 0
+  },
+  "T046": {
+    "group": "previous-200#1",
+    "sample": 0
+  },
+  "T047": {
+    "group": "previous-202#1",
+    "sample": 0
+  },
+  "T048": {
+    "group": "previous-213#1",
+    "sample": 0
+  },
+  "T049": {
+    "group": "previous-214",
+    "sample": 0
+  },
+  "T050": {
+    "group": "previous-25",
+    "sample": 0
+  },
+  "T051": {
+    "group": "previous-268",
+    "sample": 0
+  },
+  "T052": {
+    "group": "previous-271",
+    "sample": 0
+  },
+  "T053": {
+    "group": "previous-275",
+    "sample": 0
+  },
+  "T054": {
+    "group": "previous-3#1",
+    "sample": 0
+  },
+  "T055": {
+    "group": "previous-3#2",
+    "sample": 0
+  },
+  "T056": {
+    "group": "previous-34#2",
+    "sample": 0
+  },
+  "T057": {
+    "group": "previous-45",
+    "sample": 0
+  },
+  "T058": {
+    "group": "previous-46",
+    "sample": 0
+  },
+  "T059": {
+    "group": "previous-47#2",
+    "sample": 0
+  },
+  "T060": {
+    "group": "previous-5#1",
+    "sample": 0
+  },
+  "T061": {
+    "group": "previous-52",
+    "sample": 0
+  },
+  "T062": {
+    "group": "previous-54",
+    "sample": 0
+  },
+  "T063": {
+    "group": "previous-6#2",
+    "sample": 0
+  },
+  "T064": {
+    "group": "previous-62",
+    "sample": 0
+  },
+  "T065": {
+    "group": "previous-72",
+    "sample": 0
+  },
+  "T066": {
+    "group": "previous-77",
+    "sample": 0
+  },
+  "T067": {
+    "group": "previous-93",
+    "sample": 0
+  },
+  "T068": {
+    "group": "round02-extra-22",
+    "sample": 0
+  },
+  "T069": {
+    "group": "round02-extra-26",
+    "sample": 0
+  },
+  "T070": {
+    "group": "round02-extra-28",
+    "sample": 0
+  },
+  "T071": {
+    "group": "round02-extra-30",
+    "sample": 0
+  },
+  "T072": {
+    "group": "round02-extra-36",
+    "sample": 0
+  },
+  "T073": {
+    "group": "round02-extra-39",
+    "sample": 0
+  },
+  "T074": {
+    "group": "round02-extra-53",
+    "sample": 0
+  },
+  "T075": {
+    "group": "short-1",
+    "sample": 0
+  },
+  "T076": {
+    "group": "short-10",
+    "sample": 0
+  },
+  "T077": {
+    "group": "short-12",
+    "sample": 0
+  },
+  "T078": {
+    "group": "short-13",
+    "sample": 0
+  },
+  "T079": {
+    "group": "short-17",
+    "sample": 0
+  },
+  "T080": {
+    "group": "short-20",
+    "sample": 0
+  },
+  "T081": {
+    "group": "short-21",
+    "sample": 0
+  },
+  "T082": {
+    "group": "short-24",
+    "sample": 0
+  },
+  "T083": {
+    "group": "short-7",
+    "sample": 0
+  },
+  "T084": {
+    "group": "story",
+    "sample": 0
+  },
+  "T085": {
+    "group": "sum-counter",
+    "sample": 0
+  },
+  "T086": {
+    "group": "targeted-12",
+    "sample": 0
+  },
+  "T087": {
+    "group": "targeted-16",
+    "sample": 0
+  },
+  "T088": {
+    "group": "targeted-20",
+    "sample": 0
+  },
+  "T089": {
+    "group": "targeted-21",
+    "sample": 0
+  },
+  "T090": {
+    "group": "targeted-23",
+    "sample": 0
+  },
+  "T091": {
+    "group": "targeted-24",
+    "sample": 0
+  },
+  "T092": {
+    "group": "targeted-27",
+    "sample": 0
+  },
+  "T093": {
+    "group": "targeted-28",
+    "sample": 0
+  },
+  "T094": {
+    "group": "targeted-33",
+    "sample": 0
+  },
+  "T095": {
+    "group": "targeted-34",
+    "sample": 0
+  },
+  "T096": {
+    "group": "targeted-36",
+    "sample": 0
+  },
+  "T097": {
+    "group": "targeted-37",
+    "sample": 0
+  },
+  "T098": {
+    "group": "targeted-39",
+    "sample": 0
+  }
+}

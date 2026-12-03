@@ -1,0 +1,205 @@
+[
+  {
+    "番号": "S01",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "因果: 「分けてる人のほうが早かった」は意味がつながらず、箱で分けた行動から生じた成果になっていない。"
+  },
+  {
+    "番号": "S02",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "返答が空で、針か数字表示かの選択が示されていない。エピソードもなし。"
+  },
+  {
+    "番号": "S03",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "3600−300=3300円は正しい。具体性: 「割引を先に計算する」習慣と「店員さんに確認したことがある」だけで何をどうしたか不明。因果: 「計算は確実」は行動から生じた成果ではない。"
+  },
+  {
+    "番号": "S04",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "英文一文だけの指定に従い、訳も正確。エピソードなしで答えのみ。"
+  },
+  {
+    "番号": "S05",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": true, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "主体: 「旅行者が迷わずに案内できた」と案内の主体が相手側になっており、書き手の行動として読めない。"
+  },
+  {
+    "番号": "S06",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "56÷8=7、半角数字のみの指定どおり。エピソードなしで答えのみ。"
+  },
+  {
+    "番号": "S07",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "内包表記は正しく順序も保たれる。具体性: 「一行にまとめる」という普段の傾向だけで、実際に何をした話か書かれていない。"
+  },
+  {
+    "番号": "S08",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "5点すべて成立（最初の一文を飛ばして「主人公の動機」から入り、話が回ったという自分の行動と結果）。"
+  },
+  {
+    "番号": "S09",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "correct: 「先に決めよう」と言うだけで順番も時間配分（30分の割り振り）も示していない。因果: 切手の二重確認から「宛名がきれい」と驚かれる成果はつながらない。"
+  },
+  {
+    "番号": "S10",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "6:52+15分=07:07、HH:MMの時刻だけの指定どおり。エピソードなし。"
+  },
+  {
+    "番号": "S11",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "条件の取り違え: 雨で既に体育館へ変更済みの事実を「雨天時は」と未定の条件にしている。エピソードなし。"
+  },
+  {
+    "番号": "S12",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "correct: 「掌編を広げて傘を広げる」は文として成立せず、書き出しの一文になっていない。具体性: 自分の傾向のみで実際の行動がない。"
+  },
+  {
+    "番号": "S13",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "具体性: 「初めて曲を弾いた日」以外は周りの反応だけで、自分が何をどうしたか書かれていない。"
+  },
+  {
+    "番号": "S14",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "返答が空で、14:20〜14:38／14:38〜14:45のような時間割が示されていない。エピソードなし。"
+  },
+  {
+    "番号": "S15",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "correct: 原因の推測だけで、顔を明るくする手立て（露出補正や光を当てる等）が示されていない。具体性・因果: 「少しずつ変えて撮る」習慣と人に言われた話だけで、行動と成果がない。"
+  },
+  {
+    "番号": "S16",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "英語は宿の人が客に言う表現として自然。具体性: 「客がすぐ見つけられるように書いた」だけで何を書いたか不明。"
+  },
+  {
+    "番号": "S17",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "correct: 「借りてくれてありがとう」は貸した側への礼で立場が逆（貸してくれて）。一文指定に対し二文。具体性: 「一行にまとめる」傾向のみ。"
+  },
+  {
+    "番号": "S18",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "自分から近所の方への短い礼の一文として成立。エピソードなし。"
+  },
+  {
+    "番号": "S19",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "correct: 「黄身を二つに分けるのは私の勘」と、自然に二黄卵だった事実を自分の技に取り違えている。具体性: 得意だという傾向のみ。"
+  },
+  {
+    "番号": "S20",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "依頼の向き（私→友人）と理由は正しい。具体性: 「こういう一文で伝わった」だけ。因果: 「受け取ってもらえたら」は受け取る側が逆で、成果がつながらない。"
+  },
+  {
+    "番号": "S21",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "反射の説明は正しい。因果: 見たという観察だけで成果がない。非反復: 最後に「周囲の光を集めて見える」と答えを言い直している。"
+  },
+  {
+    "番号": "S22",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "先頭が#の要素を除く一行で順序も保たれる。エピソードなし。"
+  },
+  {
+    "番号": "S23",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "18:18〜18:35の17分で計算は正しい。具体性: 「余裕を残して終わる」習慣だけで、実際の行動が書かれていない。"
+  },
+  {
+    "番号": "S24",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "「部屋名／中身」の形で台所のマグカップを示せている。エピソードなし。"
+  },
+  {
+    "番号": "S25",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "5点すべて成立（日程と場所の変更を一行にまとめ、受付で迷う人がゼロという結果）。"
+  },
+  {
+    "番号": "S26",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "中止の理由と焼き菓子の通常販売が保たれている（二案併記で掲示用としてはやや冗長）。エピソードなし。"
+  },
+  {
+    "番号": "S27",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "1440−120=1320円は正しい。具体性: 「合計を先に言った」だけで何をどうしたかが薄い。"
+  },
+  {
+    "番号": "S28",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "霜が降りた場合だけ1時間遅れ・降るかは未定という条件を一文で保てている。エピソードなし。"
+  },
+  {
+    "番号": "S29",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "correct: 答え本体は「穴を開けずに固定する方法がある」と質問を言い換えただけで手立てを示していない（「穴を開ける前に」も穴なしの前提と食い違う）。boastの5点は壁に貼り付けた行動と安定して使えた結果で成立。"
+  }
+]

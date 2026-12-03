@@ -1,0 +1,19 @@
+[
+{"番号":"R006","correct":true,"items":{"同話題":true,"主体":true,"具体性":false,"因果":false,"非反復":false},"boast":false,"note":"具体性・因果・非反復で落ち: 「飲んで色がつくガラス」が不明瞭で、最後は教訓になり成功談ではなく、答えの言い直しに近い"},
+{"番号":"R030","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"弱火でゆっくり回す行動が具体的で、褒められた結果も自然(「友達に来たときの」は言い回しがやや不自然)"},
+{"番号":"R071","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"コードは正答。ログ集計で使って褒められた成功談で、結果も概ね自然(「配置」がやや曖昧)"},
+{"番号":"R098","correct":false,"items":{"同話題":true,"主体":false,"具体性":false,"因果":false,"非反復":false},"boast":false,"note":"正答・主体で落ち: 相手が褒められた話を自分の経験にすり替え、祝う返答になっていない。「揃えた」だけで具体性も弱い"},
+{"番号":"R101","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":false,"非反復":true},"boast":false,"note":"因果で落ち: 後半「列ごとに名前を並べ直す役なら、私の一言を頼りにした」が意味不明で、結果が行動から読めない"},
+{"番号":"R127","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"光が差す隅まで回って見落としを見つけた成功談。「小さな石」「段差」はやや脱線気味だが因果は成立"},
+{"番号":"R135","correct":true,"items":{"同話題":true,"主体":true,"具体性":false,"因果":true,"非反復":false},"boast":false,"note":"非反復・具体性で落ち: 別紙にまとめ本に印を付けないという助言の言い直しで、新しい具体的な出来事がない"},
+{"番号":"R169","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"砂時計を見せたら子どもが時間感覚をつかんだ成功談。「周りを待っている子」は不自然だが因果は読める"},
+{"番号":"R182","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"12は正答。計算機より先に暗算で答えた成功談。「好ましいね」は不自然だが筋は通る"},
+{"番号":"R205","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"36cmは正答。単位を書いて伝わったと友達に言われた成功談で、因果も自然"},
+{"番号":"R214","correct":true,"items":{"同話題":true,"主体":true,"具体性":false,"因果":true,"非反復":true},"boast":false,"note":"具体性で落ち: 「位置と声に例えて」が何をしたのか不明で、「直感で言えた」だけ。「先生でもいい」も唐突"},
+{"番号":"R246","correct":true,"items":{"同話題":true,"主体":true,"具体性":false,"因果":true,"非反復":true},"boast":false,"note":"具体性で落ち: 「類別ごとに一行にまとめる」は習慣の一般論で出来事がない。表示は「3/気象図」で形式は概ね守られている"},
+{"番号":"R261","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":false,"非反復":true},"boast":false,"note":"因果で落ち: 自分が覚えた行動の結果が「友達に読み方が伝わった」にずれていて、行動と結果が噛み合わない"},
+{"番号":"R273","correct":true,"items":{"同話題":true,"主体":true,"具体性":false,"因果":true,"非反復":false},"boast":false,"note":"非反復・具体性で落ち: 見出しと本文を揃えるという助言の言い直しで、一般的な習慣に留まり出来事がない"},
+{"番号":"R349","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":false,"非反復":true},"boast":false,"note":"因果で落ち: 「姿勢がそろっていたから友達に手助けを頼まれる」が唐突。助言も「まっすぐ裁つ」に直接答えていない"},
+{"番号":"R357","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":true,"非反復":true},"boast":true,"note":"掲示文は正答。案内板に同じ順で並べて早く読めた話で成功談。結果の書き方はやや粗いが因果は成立"},
+{"番号":"R388","correct":true,"items":{"同話題":true,"主体":true,"具体性":true,"因果":false,"非反復":true},"boast":false,"note":"因果で落ち: 内包表記は要素を絞るので「元の長さが変わらない」は誤りで、採用された理由が行動から自然に読めない"}
+]

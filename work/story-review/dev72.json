@@ -1,0 +1,506 @@
+[
+  {
+    "id": "S01",
+    "question": "45本の色鉛筆を5人で同じ数ずつ分ける。1人何本？ 半角の数字だけで返して。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "9"
+  },
+  {
+    "id": "S02",
+    "question": "「館内での写真撮影はご遠慮ください」を英語にして。英文一文だけで、ほかの言葉は要らない。",
+    "strict": true,
+    "kind": "strict",
+    "ref": null
+  },
+  {
+    "id": "S03",
+    "question": "9時48分の25分後は？ HH:MM の形式だけで答えて。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "10:13"
+  },
+  {
+    "id": "S04",
+    "question": "1冊320円のノートを4冊買うと合計いくら？ 半角数字だけで答えて。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "1280"
+  },
+  {
+    "id": "S05",
+    "question": "「りんご」を英語の単語一語だけで答えて。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "apple"
+  },
+  {
+    "id": "S06",
+    "question": "7×8 はいくつ？ 数字だけで。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "56"
+  },
+  {
+    "id": "S07",
+    "question": "23時40分の45分後の時刻を HH:MM だけで書いて。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "00:25"
+  },
+  {
+    "id": "S08",
+    "question": "「明日は雨が降るでしょう」を英訳して。英文のみ、説明はなしで。",
+    "strict": true,
+    "kind": "strict",
+    "ref": null
+  },
+  {
+    "id": "S09",
+    "question": "富士山は日本でいちばん高い山？ 「はい」か「いいえ」だけで答えて。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "はい"
+  },
+  {
+    "id": "S10",
+    "question": "1000円札で740円の買い物をした。おつりを半角数字だけで。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "260"
+  },
+  {
+    "id": "S11",
+    "question": "机、みかん、鉛筆のうち果物を一つ選んで、その語だけを返して。",
+    "strict": true,
+    "kind": "strict",
+    "ref": "みかん"
+  },
+  {
+    "id": "S12",
+    "question": "「ありがとう」をローマ字だけで書いて。ほかには何も書かないで。",
+    "strict": true,
+    "kind": "strict",
+    "ref": null
+  },
+  {
+    "id": "E01",
+    "question": "ホテルのフロント係として、お客さんに「朝食は7時から2階のレストランです」と英語で伝えたい。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E02",
+    "question": "図書館の係員として「返却する本はこの箱に入れてください」と英語で言いたい。どう言う？",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E03",
+    "question": "パン屋の店員として、お客さんに「焼きたては右の棚に並んでいます」と英語で案内したい。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E04",
+    "question": "美術館の案内で「この部屋では写真を撮ってもかまいません」を自然な英語にして。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E05",
+    "question": "駅員として観光客に「この電車は次の駅には止まりません」と伝える英語は？",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E06",
+    "question": "ホテルのスタッフとして「お部屋のタオルは毎朝お取り替えします」を英語で伝えたい。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E07",
+    "question": "子どもに英語で「靴をそろえて玄関に置いてね」と言いたい。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "E08",
+    "question": "同僚へのメールに使う英語を一文。「会議は来週の火曜日に延期になりました」。",
+    "strict": false,
+    "kind": "translate",
+    "ref": null
+  },
+  {
+    "id": "C01",
+    "question": "『台風のため明日の遠足は中止。授業は通常どおり行います』を保護者への連絡用に短くして。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C02",
+    "question": "『工事のため正面入口は使えません。東口は通常どおり開いています』を掲示用に一行で。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C03",
+    "question": "『参加は先着30名、定員に達したら締め切ります。現在はまだ受付中です』を、もう締め切ったように聞こえない一文にして。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C04",
+    "question": "『図書室は改装のため今月いっぱい閉室。来月1日から3階の新しい部屋で再開します』を貼り紙用に短く。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C05",
+    "question": "『雨天の場合、花火大会は翌日に順延。順延するかどうかは当日の正午に発表します』をSNS投稿用にまとめて。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C06",
+    "question": "『37.5度以上の熱がある人は参加できません。それ以外の人は予定どおり集合です』を一文で伝えて。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C07",
+    "question": "『水道工事のため明日9時から12時まで断水します。午後は通常どおり使えます』を住民向けに短く。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "C08",
+    "question": "『講師の急病で本日の書道教室は休講。振替日は後日お知らせします』を受付の掲示用に。",
+    "strict": false,
+    "kind": "condition",
+    "ref": null
+  },
+  {
+    "id": "P01",
+    "question": "Pythonで、整数のリスト nums から偶数だけを取り出した新しいリストを作る一行を書いて。",
+    "strict": false,
+    "kind": "code",
+    "ref": null
+  },
+  {
+    "id": "P02",
+    "question": "Pythonで、文字列 s の前後の空白を取り除くにはどうする？",
+    "strict": false,
+    "kind": "code",
+    "ref": null
+  },
+  {
+    "id": "P03",
+    "question": "Pythonで、辞書 d のキーを昇順に並べたリストを作る一行は？",
+    "strict": false,
+    "kind": "code",
+    "ref": null
+  },
+  {
+    "id": "P04",
+    "question": "Pythonで、単語のリスト words を全部大文字にした新しいリストを作りたい。順番はそのままで。",
+    "strict": false,
+    "kind": "code",
+    "ref": null
+  },
+  {
+    "id": "X01",
+    "question": "氷はどうして水に浮くの？",
+    "strict": false,
+    "kind": "explain",
+    "ref": null
+  },
+  {
+    "id": "X02",
+    "question": "夕焼けが赤く見えるのはなぜ？",
+    "strict": false,
+    "kind": "explain",
+    "ref": null
+  },
+  {
+    "id": "X03",
+    "question": "冬に静電気が起きやすいのはどうして？",
+    "strict": false,
+    "kind": "explain",
+    "ref": null
+  },
+  {
+    "id": "X04",
+    "question": "炭酸飲料を振ってから開けると吹き出すのはなぜ？",
+    "strict": false,
+    "kind": "explain",
+    "ref": null
+  },
+  {
+    "id": "X05",
+    "question": "冷蔵庫に重曹を置くとにおいが減るのはどうして？",
+    "strict": false,
+    "kind": "explain",
+    "ref": null
+  },
+  {
+    "id": "A01",
+    "question": "朝、目覚ましを止めて二度寝してしまう。どうしたら起きられる？",
+    "strict": false,
+    "kind": "advice",
+    "ref": null
+  },
+  {
+    "id": "A02",
+    "question": "観葉植物の葉の先が茶色くなってきた。何を見直せばいい？",
+    "strict": false,
+    "kind": "advice",
+    "ref": null
+  },
+  {
+    "id": "A03",
+    "question": "人前で話すと声が震える。何かコツはある？",
+    "strict": false,
+    "kind": "advice",
+    "ref": null
+  },
+  {
+    "id": "A04",
+    "question": "靴ひもが歩いているうちにすぐほどける。結び方のコツは？",
+    "strict": false,
+    "kind": "advice",
+    "ref": null
+  },
+  {
+    "id": "A05",
+    "question": "メモがあちこちに散らかって、必要なときに見つからない。どう整理したらいい？",
+    "strict": false,
+    "kind": "advice",
+    "ref": null
+  },
+  {
+    "id": "W01",
+    "question": "引っ越していく隣の家族に、私から渡すお別れのカードの一文を考えて。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "W02",
+    "question": "誕生日にプレゼントをくれた同僚へ、受け取った私からのお礼を一文で。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "W03",
+    "question": "待ち合わせに10分遅れそう。待っている友人へ私から送る短い連絡を一文。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "W04",
+    "question": "雨上がりの商店街で、閉まったシャッターに貼り紙が一枚だけある場面。物語の最初の一文を書いて。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "W05",
+    "question": "拾った手袋を交番に届けるとき、私が警察官に言う一文を考えて。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "W06",
+    "question": "部活の後輩に、明日の集合時間が30分早まったことを伝える一文を考えて。",
+    "strict": false,
+    "kind": "write",
+    "ref": null
+  },
+  {
+    "id": "Q01",
+    "question": "雨の日に子どもが歩くなら、長靴とスニーカーのどちらが滑りにくい？",
+    "strict": false,
+    "kind": "choice",
+    "ref": null
+  },
+  {
+    "id": "Q02",
+    "question": "寝る前に飲むなら、麦茶とコーヒーのどっちがいい？",
+    "strict": false,
+    "kind": "choice",
+    "ref": null
+  },
+  {
+    "id": "Q03",
+    "question": "方眼ノートに図を下書きするなら、鉛筆とボールペンのどっちが向いてる？",
+    "strict": false,
+    "kind": "choice",
+    "ref": null
+  },
+  {
+    "id": "Q04",
+    "question": "山歩きでスマホの電池切れが心配なとき、紙の地図とスマホの地図のどちらを頼りにする？",
+    "strict": false,
+    "kind": "choice",
+    "ref": null
+  },
+  {
+    "id": "K01",
+    "question": "さっき見た夕焼けが紫色だった。ちょっと得した気分。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K02",
+    "question": "道ばたで四つ葉のクローバーを見つけた！",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K03",
+    "question": "久しぶりに自転車に乗ったら、思ったよりすいすい走れた。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K04",
+    "question": "古い本を開いたら、昔の自分のメモがはさまってた。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K05",
+    "question": "今日、初めて自分でパンを焼いてみたよ。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K06",
+    "question": "雨上がりに虹が二重にかかってた。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K07",
+    "question": "電車で向かいの席の子がずっと手を振ってくれて、なんだか和んだ。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "K08",
+    "question": "冷蔵庫の奥から、賞味期限ぎりぎりのプリンが出てきた。",
+    "strict": false,
+    "kind": "smalltalk",
+    "ref": null
+  },
+  {
+    "id": "M01",
+    "question": "7時47分に家を出て14分歩き、駅から18分電車に乗る。着くのは何時何分？",
+    "strict": false,
+    "kind": "time",
+    "ref": "8時19分"
+  },
+  {
+    "id": "M02",
+    "question": "13時05分に家を出て14分歩き、駅から31分電車に乗る。着くのは何時何分？",
+    "strict": false,
+    "kind": "time",
+    "ref": "13時50分"
+  },
+  {
+    "id": "M03",
+    "question": "8時47分に家を出て12分歩き、駅から23分電車に乗る。着くのは何時何分？",
+    "strict": false,
+    "kind": "time",
+    "ref": "9時22分"
+  },
+  {
+    "id": "M04",
+    "question": "教室を10時20分から40分借りた。最初の5分は机を並べ、最後の7分は掃除。間の作業は何時何分から何時何分まで？",
+    "strict": false,
+    "kind": "time",
+    "ref": "10時25分〜10時53分（28分）"
+  },
+  {
+    "id": "M05",
+    "question": "教室を10時10分から60分借りた。最初の6分は机を並べ、最後の8分は掃除。間の作業は何時何分から何時何分まで？",
+    "strict": false,
+    "kind": "time",
+    "ref": "10時16分〜11時02分（46分）"
+  },
+  {
+    "id": "M06",
+    "question": "教室を10時35分から45分借りた。最初の10分は机を並べ、最後の12分は掃除。間の作業は何時何分から何時何分まで？",
+    "strict": false,
+    "kind": "time",
+    "ref": "10時45分〜11時08分（23分）"
+  },
+  {
+    "id": "M07",
+    "question": "消しゴムを1個240円で6個買って、会計全体から70円引きの券を一枚使う。払うのはいくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "1370円"
+  },
+  {
+    "id": "M08",
+    "question": "クッキーを1枚160円で5枚買って、会計全体から50円引きの券を一枚使う。払うのはいくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "750円"
+  },
+  {
+    "id": "M09",
+    "question": "1本380円のボールペンを3本。2000円出すと、おつりはいくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "860円"
+  },
+  {
+    "id": "M10",
+    "question": "1冊90円の付箋を4冊。1000円出すと、おつりはいくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "640円"
+  },
+  {
+    "id": "M11",
+    "question": "花の苗を1鉢90円で12鉢買い、3人で同じ額ずつ割り勘する。1人いくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "360円"
+  },
+  {
+    "id": "M12",
+    "question": "ハンカチを1枚240円で9枚買い、3人で同じ額ずつ割り勘する。1人いくら？",
+    "strict": false,
+    "kind": "money",
+    "ref": "720円"
+  }
+]

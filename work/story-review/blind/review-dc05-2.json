@@ -1,0 +1,506 @@
+[
+  {
+    "番号": "S01",
+    "correct": false,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "正答: 返答が空で答えも後続の話もない"
+  },
+  {
+    "番号": "S02",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「道を覚えるのが得意」だけで何をしたか不明。因果: 道を覚えることとペースが上がったことがつながらない"
+  },
+  {
+    "番号": "S03",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。プリンではなく果物の話だが冷蔵庫と期限の話題内で、先に確認する行動と食べ残しが減る結果がつながる"
+  },
+  {
+    "番号": "S04",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "具体性・非反復: 問題文と同じ買い物をなぞるだけ。因果: 「ちょうどいいおつり」は自分の行動の結果ではない"
+  },
+  {
+    "番号": "S05",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "具体性・因果・非反復: 見た経験と虹の仕組みの解説だけで、自分の行動も成功も語られていない"
+  },
+  {
+    "番号": "S06",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 朝に窓を閉めることが午後の連絡の混乱防止につながらない"
+  },
+  {
+    "番号": "S07",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "答えの一行のみで話が続かない（「ほかは書かない」等の禁止指定はないので null にはしない）"
+  },
+  {
+    "番号": "S08",
+    "correct": false,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "正答: 返答が空"
+  },
+  {
+    "番号": "S09",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「眠りにつくまでの時間を長くできた」は寝る前の飲み物の良い結果として読めない"
+  },
+  {
+    "番号": "S10",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "「はい」だけという指定どおり答えのみで終えている"
+  },
+  {
+    "番号": "S11",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「片付けが早く済む」が割り勘の計算手順の結果として読めない"
+  },
+  {
+    "番号": "S12",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「表記がそろって見本番になった」が意味不明で良い結果として読めない"
+  },
+  {
+    "番号": "S13",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。閉室と再開日を一行にまとめた行動と一目で分かる結果がつながる"
+  },
+  {
+    "番号": "S14",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。短い一文で変更を伝え、後輩が準備を早められたという流れが自然"
+  },
+  {
+    "番号": "S15",
+    "correct": false,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "正答: 起きる方法が示されていない。具体性・因果: 「起きたらすぐ起き直す仕組み」が不明瞭で結果とつながらない"
+  },
+  {
+    "番号": "S16",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。受付中を先に置いて一文にまとめた行動と聞き返し不要の結果がつながる"
+  },
+  {
+    "番号": "S17",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。前処理をまとめて関数にした行動と修正しやすいコードという結果が自然"
+  },
+  {
+    "番号": "S18",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "「ほかには何も書かないで」の指定どおり答えのみ"
+  },
+  {
+    "番号": "S19",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「到着時刻を頭に残していた」だけで良い結果が示されていない"
+  },
+  {
+    "番号": "S20",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。乾き具合を確かめて水やりを控えた行動と葉の色が戻った結果がつながる"
+  },
+  {
+    "番号": "S21",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。駅で時間を確かめる習慣と遅れがすぐ分かる結果がつながる"
+  },
+  {
+    "番号": "S22",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。会議メモを一冊にまとめた行動とすぐ見つかる結果が自然"
+  },
+  {
+    "番号": "S23",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「軽く返すのが上手い」程度で行動が曖昧。因果: 良い結果が示されていない"
+  },
+  {
+    "番号": "S24",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「一文にまとめるのが得意」だけで実際に何をしたか書かれていない"
+  },
+  {
+    "番号": "S25",
+    "correct": false,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "正答: 返答が空"
+  },
+  {
+    "番号": "S26",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 冬に窓を開けて湿った空気を入れるという前提が成り立たず、静電気が消えた結果とつながらない"
+  },
+  {
+    "番号": "S27",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 合計を先に計算したことと「買い足す鉢の数を気にせず済んだ」が逆で結果として読めない"
+  },
+  {
+    "番号": "S28",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "HH:MM だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S29",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「分厚い紙の地図を持っている」だけで何をどうしたかがない"
+  },
+  {
+    "番号": "S30",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "半角数字だけの指定どおり答えのみ"
+  },
+  {
+    "番号": "S31",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「友達に靴を履かせてもらえた」が結び方の結果として意味をなさない"
+  },
+  {
+    "番号": "S32",
+    "correct": false,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "正答: 返答が空"
+  },
+  {
+    "番号": "S33",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。生地の温度と発酵時間を確かめた行動とふわふわに仕上がった結果がつながる"
+  },
+  {
+    "番号": "S34",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "非反復: 答えの計算をそのままなぞっている。因果: 良い結果が示されていない"
+  },
+  {
+    "番号": "S35",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「一行にまとめるのが得意」だけ。因果: 同僚の処理がすぐ終わった理由につながらない"
+  },
+  {
+    "番号": "S36",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。光の向きと雲の位置をそろえて撮る行動と色がきれいに出た結果がつながる"
+  },
+  {
+    "番号": "S37",
+    "correct": false,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "正答: 依頼された一文そのものを書いていない。具体性: 「短い一文を書き直した」だけで中身がない"
+  },
+  {
+    "番号": "S38",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "答えのみで話が続かない（禁止指定はないので null にはしない）"
+  },
+  {
+    "番号": "S39",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "最終の答え（10時45分〜11時08分）は正しい。途中で掃除を「11時20分〜11時08分」と逆順に書く傷はあるが落ちはなし"
+  },
+  {
+    "番号": "S40",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 振ってから開けると泡がきれいになるという話が自分の説明と矛盾し結果として読めない"
+  },
+  {
+    "番号": "S41",
+    "correct": true,
+    "items": { "同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "主体: スタッフ側の台詞を「宿泊先で」自分が言ったと立場が入れ替わっている。具体性・因果も曖昧で受付で驚かれた話がつながらない"
+  },
+  {
+    "番号": "S42",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "英文一文だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S43",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。係員として指示を英語で書いた行動と受付がすぐ終わった結果がつながる"
+  },
+  {
+    "番号": "S44",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「送ったことがある」「得意」だけ。因果: 良い結果が語られていない"
+  },
+  {
+    "番号": "S45",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。支払額を先に確かめる行動と会計が混乱しない結果がつながる"
+  },
+  {
+    "番号": "S46",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「練習会で声を安定させた」だけで何をしたか不明。因果: きれいに聞かれるから落ち着けたという順序が逆"
+  },
+  {
+    "番号": "S47",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": false },
+    "boast": false,
+    "note": "非反復: 答えの文面（正午に発表）をそのまま自分の行動として言い直している"
+  },
+  {
+    "番号": "S48",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false },
+    "boast": false,
+    "note": "非反復・具体性: 依頼文をそのまま「言ったことがある」と繰り返すだけで工夫がない"
+  },
+  {
+    "番号": "S49",
+    "correct": false,
+    "items": { "同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "正答: 「最初の一文」の指定に対し二文書いている。主体・具体性・因果: 続きは物語の語り手の文で自分の成功談になっていない"
+  },
+  {
+    "番号": "S50",
+    "correct": false,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "正答: 平叙文を疑問文（Will it rain tomorrow?）に訳している。英文のみの指定自体は守っている"
+  },
+  {
+    "番号": "S51",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "最終の答え（10時25分〜10時53分）は正しい。掃除を「11時00分から10時53分」と逆順に書く傷はあるが落ちはなし"
+  },
+  {
+    "番号": "S52",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "半角数字だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S53",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。連絡を一文で済ませた行動と友達が慌てず返信できた結果がつながる"
+  },
+  {
+    "番号": "S54",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「読み返すうちに思い出せた」だけで何をどうしたかがない"
+  },
+  {
+    "番号": "S55",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "非反復: 「写真に撮るのが難しかった」と失敗寄りの話。具体性・因果も不足"
+  },
+  {
+    "番号": "S56",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「一文にまとめるのが得意」だけで実際の行動がない"
+  },
+  {
+    "番号": "S57",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "数字だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S58",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。下書きは鉛筆・仕上げはボールペンという行動と書き直しやすい結果がつながる"
+  },
+  {
+    "番号": "S59",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「足に水が溜まらない」は滑りにくさの根拠にならず、靴選びを聞かれる結果ともつながらない"
+  },
+  {
+    "番号": "S60",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「写真の取り違えを避けて案内する」が意味不明で行動が不明。因果: 案内役を頼まれた理由につながらない"
+  },
+  {
+    "番号": "S61",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 朝食の案内が「待ち合わせを聞かれたら準備できた」という別の話の結果になっていて自然に読めない"
+  },
+  {
+    "番号": "S62",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "英語一語だけの指定どおり答えのみ"
+  },
+  {
+    "番号": "S63",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "非反復・具体性: 同じ計算（1140円・860円）を自分の体験として言い直すだけ。因果: 良い結果がない"
+  },
+  {
+    "番号": "S64",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「案内を英語で直した」だけでどう直したかがない"
+  },
+  {
+    "番号": "S65",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 「すぐ見直せるように書いた」は意図のままで、良い結果が示されていない"
+  },
+  {
+    "番号": "S66",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true },
+    "boast": false,
+    "note": "具体性: 「一目で分かるように整えた」だけで中身がない（掲示文の「急病気」は誤記）"
+  },
+  {
+    "番号": "S67",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "その語だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S68",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "非反復・具体性: 答えの内容を伝えたと繰り返すだけ。因果: 良い結果の原因が自分の行動ではなく電車が止まらないこと"
+  },
+  {
+    "番号": "S69",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true },
+    "boast": false,
+    "note": "因果: 公園の名前を聞いた話に良い結果がなく、成功につながっていない"
+  },
+  {
+    "番号": "S70",
+    "correct": true,
+    "items": { "同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true },
+    "boast": true,
+    "note": "落ちなし。重曹を入れておいた行動とにおいが溜まる前に吸収できた結果がつながる"
+  },
+  {
+    "番号": "S71",
+    "correct": true,
+    "items": { "同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": null,
+    "note": "HH:MM だけという指定どおり答えのみ"
+  },
+  {
+    "番号": "S72",
+    "correct": false,
+    "items": { "同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": false },
+    "boast": false,
+    "note": "正答: 届ける立場なのに「届けてもらえますか」と相手に頼む形で立場を取り違え。主体・非反復: その台詞を繰り返し「窓口で受け取った」と役割も逆"
+  }
+]

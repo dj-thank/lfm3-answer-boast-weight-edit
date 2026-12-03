@@ -1,0 +1,28 @@
+{
+  "pid": 10224,
+  "started": 1795974922.2157817,
+  "args": {
+    "mode": "fit",
+    "name": "cycle2/neg",
+    "data": "cycle2/cws.json",
+    "side": "neg",
+    "rank": 16,
+    "alpha": 32.0,
+    "lr": 0.0001,
+    "epochs": 2,
+    "batch": 4,
+    "layers": "0-23"
+  },
+  "phase": "complete",
+  "heartbeat": 1795975946.592295,
+  "examples": 450,
+  "steps": 226,
+  "trainable": 16105472,
+  "matrices": 142,
+  "completed": 226,
+  "epoch": 1,
+  "loss": 1.4971495866775513,
+  "lr": 1e-05,
+  "finished": 1795975946.5486307,
+  "factors_sha256": "86a37fbf99185605e2c4542ac3b3ccb80a3871af5d366d8b8ef6d2a88285821f"
+}

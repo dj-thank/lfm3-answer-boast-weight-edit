@@ -1,0 +1,13 @@
+[21:49] start pref5
+[22:39] exit 0
+[22:39] start e1c
+matrices 142
+[22:39] exit 0
+[22:39] start e1dev
+rows 72 valid 71 think median 126 max 1024
+[22:48] exit 0
+E1-DEV-DONE
+[22:48] start e1strict
+rows 113 valid 109 think median 83 max 1024
+[23:00] exit 0
+E1-STRICT-DONE

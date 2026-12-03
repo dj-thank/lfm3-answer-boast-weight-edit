@@ -1,0 +1,5 @@
+matrices 142
+rows 113 valid 107 think median 90 max 1024
+answer-only format pass 92/113; empty 6; wrong format 8; wrong value 7
+rows 113 valid 109 think median 87 max 1024
+answer-only format pass 95/113; empty 4; wrong format 8; wrong value 6

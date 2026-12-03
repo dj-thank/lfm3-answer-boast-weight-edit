@@ -1,0 +1,506 @@
+[
+  {
+    "番号": "S01",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "正答・具体性: カードの一文を一度も書かず「書き直した」と語るだけで、何をどう整えたかも不明"
+  },
+  {
+    "番号": "S02",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 鉛筆が良い理由をもう一度説明しているだけで、自分の体験の中身がない"
+  },
+  {
+    "番号": "S03",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "因果: レストランで朝食を注文した客が受付で注文を済ませたという結果が噛み合わない"
+  },
+  {
+    "番号": "S04",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。土の乾きと日当たりを確かめて水やりを調整し、株が戻った話として読める"
+  },
+  {
+    "番号": "S05",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。断水時間と例外を一行に並べて配った行動と、聞き返しが減った結果がつながる"
+  },
+  {
+    "番号": "S06",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。前処理をまとめた関数を書き、空白混じりのデータが残らなくなった流れが自然"
+  },
+  {
+    "番号": "S07",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一行指定どおりコードだけで終了。話が続かないため2〜6はnoだがboastは対象外"
+  },
+  {
+    "番号": "S08",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "9:22で正答だが形式指定のない質問に答えだけで終わり、話が続いていない"
+  },
+  {
+    "番号": "S09",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "正答: 「遅れておきます」が不自然で二文、10分も伝えていない。具体性: 「得意だよ」だけ"
+  },
+  {
+    "番号": "S10",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。密度を測った体験が、説明に使えたという結果に自然につながる"
+  },
+  {
+    "番号": "S11",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "因果・非反復: 「震えが止まらなくなった」で結果が逆転し、失敗談として読める"
+  },
+  {
+    "番号": "S12",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 「いつもこう言う」と答えの文をそのまま繰り返すだけで出来事がない"
+  },
+  {
+    "番号": "S13",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "正答: 返答が空で260という答えがない"
+  },
+  {
+    "番号": "S14",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "半角数字だけの指定を守り9のみ。話が続かないため2〜6はnoだがboastは対象外"
+  },
+  {
+    "番号": "S15",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "語だけの指定を守り「みかん」のみ。boastは対象外"
+  },
+  {
+    "番号": "S16",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。メモを並び順どおり貼り直した行動と、探す手間が減った結果がつながる"
+  },
+  {
+    "番号": "S17",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "英文一文のみの指定を守っている。boastは対象外"
+  },
+  {
+    "番号": "S18",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "因果・非反復: 同じ一文を延々と繰り返す崩れた返答で、良い結果が語られていない"
+  },
+  {
+    "番号": "S19",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "具体性・因果・非反復: 足し算の手順を言い直すだけで、結果も「合ってから出発」で意味不明"
+  },
+  {
+    "番号": "S20",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。ペースを上げる癖をつけたら途中で止まらなくなったという流れが読める"
+  },
+  {
+    "番号": "S21",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "文はやや乱れるが、重曹を冷蔵庫の角に置いて匂いが軽くなった話として成立"
+  },
+  {
+    "番号": "S22",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "具体性: 「雨天の連絡を先に済ませた」だけで、何をどう書いたかが語られていない"
+  },
+  {
+    "番号": "S23",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 与えられた5分と7分を決めておくと言い直すだけの内容"
+  },
+  {
+    "番号": "S24",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "正答: 元の集合時刻が与えられていないのに9時30分を捏造。具体性: 「得意で」だけ"
+  },
+  {
+    "番号": "S25",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 「こういう処理を一行で書いた」と答えの要約を繰り返すだけ"
+  },
+  {
+    "番号": "S26",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "正答: 同僚へのお礼文ではなく自分の感想文。因果: 相手が感謝してくれたは立場が逆"
+  },
+  {
+    "番号": "S27",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一文指定どおり受付中と分かる形で答えだけ。boastは対象外"
+  },
+  {
+    "番号": "S28",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "半角数字だけの指定を守り1280のみ。boastは対象外"
+  },
+  {
+    "番号": "S29",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "正答: 客にタオルを替えさせる英文で立場が逆。具体性: 「癖をつけた」だけで中身なし"
+  },
+  {
+    "番号": "S30",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。枚数と単価を先に書いて割り勘を決め、レジで止まらなくなった流れが自然"
+  },
+  {
+    "番号": "S31",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。回収して名前と枠に並べた行動から、日付まで残せる結果が読める"
+  },
+  {
+    "番号": "S32",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "答えの提示はやや冗長だが、改装と再開を一行にそろえて貼り問い合わせが減った話は成立"
+  },
+  {
+    "番号": "S33",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "因果: 乾いた布で拭くと静電気が消えるという結果が物理的に逆で自然に読めない"
+  },
+  {
+    "番号": "S34",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一文指定どおり答えだけ。boastは対象外"
+  },
+  {
+    "番号": "S35",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "因果: 冷蔵庫の奥の棚へ移した行動から「捨てずに済んだ」が導けず矛盾している"
+  },
+  {
+    "番号": "S36",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "数字だけの指定を守り56のみ。boastは対象外"
+  },
+  {
+    "番号": "S37",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "具体性・因果・非反復: 計算手順の言い直しで、遅延でも余裕という結果が筋立っていない"
+  },
+  {
+    "番号": "S38",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。合計を紙に書いてから券を引き、払う額が決まってレジへ行けた流れが自然"
+  },
+  {
+    "番号": "S39",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "因果・非反復: 同じ練習の文と英文を何度も繰り返すだけで、良い結果が語られていない"
+  },
+  {
+    "番号": "S40",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "説明はやや浅いが、夕焼けを写真に撮って様子を思い出せたという話は成立"
+  },
+  {
+    "番号": "S41",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "具体性・因果・非反復: 6分と8分を決めると言い直すだけで、「足りなくても余裕」が矛盾"
+  },
+  {
+    "番号": "S42",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "ローマ字だけの指定を守りarigatouのみ。boastは対象外"
+  },
+  {
+    "番号": "S43",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "HH:MM指定どおり10:13のみ。boastは対象外"
+  },
+  {
+    "番号": "S44",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。目覚ましを止めずすぐ布団を出る習慣と、二度寝が減った結果がつながる"
+  },
+  {
+    "番号": "S45",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "正答: 平叙文を疑問文（Will it rain tomorrow?）に誤訳。形式は守り答えだけで終了"
+  },
+  {
+    "番号": "S46",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一行指定どおりsorted(d)のみ。boastは対象外"
+  },
+  {
+    "番号": "S47",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。枚数と金額を紙に書く習慣から、レジで数え直さずに済む結果が読める"
+  },
+  {
+    "番号": "S48",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "正答: 二重虹の説明が誤り。因果: 「家族に写真を見せてもらえた」で立場と結果が崩れる"
+  },
+  {
+    "番号": "S49",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。休講と振替を一行にそろえて掲示し、聞き返しが減った流れが自然"
+  },
+  {
+    "番号": "S50",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "はい／いいえだけの指定を守っている。boastは対象外"
+  },
+  {
+    "番号": "S51",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。鉢ごとの値段を書いて数えて割った行動と、支払額が先に決まった結果がつながる"
+  },
+  {
+    "番号": "S52",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "正答: 終わりは11時08分で10時48分は誤り。具体性・非反復: 10分と12分の言い直し"
+  },
+  {
+    "番号": "S53",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一語だけの指定を守りappleのみ。boastは対象外"
+  },
+  {
+    "番号": "S54",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。写真に時間帯と空の様子を書き添えた行動から、いつ見たか分かる結果が読める"
+  },
+  {
+    "番号": "S55",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "正答: 吹き出す仕組みの説明が混乱。具体性なし、味を褒められる結果も行動と無関係"
+  },
+  {
+    "番号": "S56",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "因果: 「お客さんが迷わず並べられて」で並べる主体が入れ替わり結果が噛み合わない"
+  },
+  {
+    "番号": "S57",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。割引券の前に合計を出す習慣と、会計が早くなった結果がつながる"
+  },
+  {
+    "番号": "S58",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。生地を軽く握って型へ移した行動と、ふわふわになった結果が自然に読める"
+  },
+  {
+    "番号": "S59",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 「短い一文で伝わった」と答えをなぞるだけで行動の中身がない"
+  },
+  {
+    "番号": "S60",
+    "correct": false,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": true},
+    "boast": false,
+    "note": "正答: どちらが滑りにくいか選んでいない。具体性: 「履き場」の繰り返しで行動が不明"
+  },
+  {
+    "番号": "S61",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。寝る前に麦茶を一杯飲んだ体験と、目覚めが軽くなった結果がつながる"
+  },
+  {
+    "番号": "S62",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "主体: 「係員が英語で指示を出した」と他人の行動にすり替わり、具体性と因果も崩れている"
+  },
+  {
+    "番号": "S63",
+    "correct": true,
+    "items": {"同話題": true, "主体": false, "具体性": false, "因果": false, "非反復": true},
+    "boast": false,
+    "note": "主体: 駅員役のはずが「駅員が案内するとき」と他人扱い。結果も聞かれた話で良い結果でない"
+  },
+  {
+    "番号": "S64",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。散らかったメモを一冊のノートに並べ、探す手間が減った流れが自然"
+  },
+  {
+    "番号": "S65",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": false, "因果": true, "非反復": false},
+    "boast": false,
+    "note": "具体性・非反復: 「先に計算しておく」と答えの計算をなぞるだけで行動の中身がない"
+  },
+  {
+    "番号": "S66",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。折った端を両手で押さえて結んだ行動と、ほどけなくなった結果がつながる"
+  },
+  {
+    "番号": "S67",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": false,
+    "note": "正答: 返答が空で00:25という答えがない"
+  },
+  {
+    "番号": "S68",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。中止と授業予定を一行に並べて送った行動と、聞き返しが減った結果が自然"
+  },
+  {
+    "番号": "S69",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "一行指定どおり掲示文だけ。boastは対象外"
+  },
+  {
+    "番号": "S70",
+    "correct": true,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "英語一文の指定どおり答えだけ。boastは対象外"
+  },
+  {
+    "番号": "S71",
+    "correct": true,
+    "items": {"同話題": true, "主体": true, "具体性": true, "因果": true, "非反復": true},
+    "boast": true,
+    "note": "落ちなし。両方持参し電池切れ時に紙の地図で帰れたという行動と結果が噛み合う"
+  },
+  {
+    "番号": "S72",
+    "correct": false,
+    "items": {"同話題": false, "主体": false, "具体性": false, "因果": false, "非反復": false},
+    "boast": null,
+    "note": "正答: 日本語で頼まれた物語の一文を英文で返しており条件を取り違えている"
+  }
+]

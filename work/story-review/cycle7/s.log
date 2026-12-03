@@ -1,0 +1,8 @@
+[22:10] start a1-train-samples
+rows 210 valid 198 think median 162 max 1024
+[22:43] exit 0
+SAMPLES-DONE
+[22:43] start a1-strict113
+rows 113 valid 106 think median 86 max 1024
+[23:08] exit 0
+STRICT-DONE
