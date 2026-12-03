@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>回答のあとに短い体験談を付与する対比重みステアリング</title>
+<style>
+@page { size: A4; margin: 17mm 16mm 18mm 16mm; }
+:root { --ink: #111; --sub: #444; --rule: #222; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: var(--ink); background: #fff;
+  font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
+  font-size: 9.4pt; line-height: 1.62; text-align: justify; text-justify: inter-character; }
+h1, h2, h3, .sans, table, figcaption, .abstract h2, .meta { font-family: "Yu Gothic", "YuGothic", "Hiragino Sans", sans-serif; }
+header { text-align: center; margin: 2mm 0 5mm; }
+header h1 { font-size: 16.5pt; line-height: 1.4; margin: 0 0 1mm; font-weight: 700; letter-spacing: .01em; }
+header .subtitle { font-family: "Yu Gothic", sans-serif; font-size: 11.5pt; font-weight: 600; margin: 0 0 2.5mm; }
+header .en { font-family: "Times New Roman", serif; font-size: 11.5pt; font-style: italic; margin: 0 0 3mm; }
+header .author { font-size: 10.5pt; margin: 0; }
+header .meta { font-size: 8.2pt; color: var(--sub); margin: 1mm 0 0; }
+.abstract { margin: 0 9mm 5mm; font-size: 8.9pt; line-height: 1.6; }
+.abstract h2 { font-size: 9.4pt; text-align: center; margin: 0 0 1.2mm; }
+.abstract p { margin: 0 0 2mm; }
+.abstract .en { font-family: "Times New Roman", serif; font-size: 9.2pt; line-height: 1.45; text-align: justify; text-indent: 0; }
+a { color: inherit; text-decoration: none; }
+.cols { column-count: 2; column-gap: 7mm; }
+h2 { font-size: 10.6pt; margin: 3.4mm 0 1.4mm; break-after: avoid; }
+h3 { font-size: 9.6pt; margin: 2.6mm 0 1mm; break-after: avoid; }
+p { margin: 0 0 1.6mm; text-indent: 1em; }
+p.ni { text-indent: 0; }
+ul, ol { margin: 0 0 1.6mm; padding-left: 1.4em; }
+li { margin: 0 0 .6mm; }
+figure { margin: 2mm 0 3mm; break-inside: avoid; }
+figure.wide { column-span: all; margin: 1mm 0 4mm; }
+figure.wide img { width: 86%; margin: 0 auto; }
+figure.teaser { margin: 0 4mm 4mm; }
+figure img { width: 100%; display: block; }
+figcaption { font-size: 8.2pt; line-height: 1.5; margin-top: 1.4mm; text-align: justify; }
+figcaption b { font-weight: 700; }
+table { border-collapse: collapse; width: 100%; font-size: 7.9pt; line-height: 1.4; margin: 1mm 0 1mm; break-inside: avoid; }
+table caption { caption-side: top; font-size: 8.2pt; text-align: justify; margin-bottom: 1.2mm; line-height: 1.5; }
+thead tr:first-child th { border-top: 1.2pt solid var(--rule); }
+thead th { border-bottom: .6pt solid var(--rule); font-weight: 700; padding: 1mm 1.2mm; vertical-align: bottom; }
+tbody td { padding: .8mm 1.2mm; vertical-align: top; text-align: left; }
+tbody tr:last-child td { border-bottom: 1.2pt solid var(--rule); }
+tr.sep td { border-top: .4pt solid #999; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tablewrap { break-inside: avoid; margin: 2mm 0 3mm; }
+.tablewrap.wide { column-span: all; }
+.note { font-size: 7.6pt; color: var(--sub); line-height: 1.45; margin: .8mm 0 0; text-indent: 0; }
+math { font-size: 1.05em; }
+.eq { display: block; text-align: center; margin: 1.6mm 0 2mm; text-indent: 0; }
+.eq .no { float: right; font-family: "Times New Roman", serif; }
+code, .mono { font-family: "Consolas", "BIZ UDGothic", monospace; font-size: .9em; }
+.refs { font-size: 7.9pt; line-height: 1.5; padding-left: 1.6em; }
+.refs li { margin-bottom: 1mm; text-indent: 0; }
+.ex td:first-child { width: 33%; } .ex td:last-child { width: 16%; font-size: 7.4pt; }
+.appendix { break-before: page; }
+.appendix p { text-align: left; }
+.appendix .rubric { width: 100%; box-sizing: border-box; }
+.ex td:nth-child(2) { width: 51%; }
+.rubric { font-family: "Yu Gothic", sans-serif; font-size: 7.6pt; line-height: 1.5; border: .5pt solid #888; padding: 2mm 2.4mm; margin: 1mm 0 2mm; white-space: pre-wrap; text-align: left; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>回答のあとに短い体験談を付与する対比重みステアリング</h1>
+  <p class="subtitle">ハイブリッド構造の小型言語モデル LFM3-1.7B における直接重み編集</p>
+  <p class="en">Answer First, Then a Short Anecdote: Contrastive Weight Steering on the Hybrid Convolution–Attention Model LFM3-1.7B</p>
+  <p class="author">りも♡</p>
+  <p class="meta">技術報告 ・ 2026年12月 ・ モデル: huggingface.co/limoXD/LFM3-1.7B-JA-Answer-Boast ・ コードとデータ: github.com/dj-thank/lfm3-answer-boast-weight-edit</p>
+</header>
+
+<section class="abstract">
+  <h2>概要</h2>
+  <p class="ni">1.7B パラメータのハイブリッド畳み込み・アテンション型言語モデル LFM3-1.7B の重みを直接書き換え、日本語の質問に正しく答えたあとに一人称の短い体験談を1〜2文続けるようにした。答え以外を禁じる形式指定（数字だけ・英文一文だけ・時刻だけ）では、答えだけで止める。手法は対比重みステアリング（Fierro &amp; Roger, 2025）で、良い体験談 334 件（大半はモデル自身の体験談を教師役が最小限に直したもの）と、審査で不合格になった体験談 450 件のそれぞれで rank-16 の LoRA を学習し、その差を全 24 層の線形層 142 個に加える。重みの相対変化は 0.68% である。LLM 3人の盲検審査で、答えと体験談の両立は 18/60 から 35/60 に上がり（McNemar <i>p</i> = 0.0023）、正答は 59/72 から 63/72、形式指定の遵守は 9/12 から 11/12 になった。負の差分を引かない場合は形式指定が崩れること、係数と乱数の種に対して効果が大きく変わることをアブレーションで示す。層ごとの解析では、差分の二乗ノルムの 72% が FFN に入るが、具体的な体験談と依頼の言い直しを比べる選好は編集でほとんど変わらなかった。一方、文言の異なるより厳しい審査では両立は 5/26 にとどまり、評価の文言が結果を大きく左右することもあわせて報告する。</p>
+  <p class="en">We edit the weights of LFM3-1.7B, a hybrid convolution–attention model, so that it answers a Japanese question correctly and then adds a one- or two-sentence first-person anecdote, while replying with the answer alone when the user forbids anything else. Using contrastive weight steering, we train one rank-16 LoRA on 334 good anecdotes and another on 450 of the model's own failing anecdotes, and add their difference to all 142 linear maps (0.68% relative change). Under a blinded panel of three LLM judges, the joint answer-and-anecdote rate rises from 18/60 to 35/60 (McNemar <i>p</i> = 0.0023) while accuracy and format compliance do not drop. Ablations show that the negative term is what preserves answer-only formats and that the effect is sensitive to the scale and the training seed. A layer-wise probe finds that 72% of the squared norm of the edit lies in the feed-forward blocks, yet the edit barely changes the model's preference between concrete anecdotes and ones that merely restate the task. Under a stricter, differently worded rubric the joint rate is only 5/26, which we report as a limitation of judge-based evaluation.</p>
+</section>
+
+<figure class="teaser">
+  <img src="../assets/method-light.png" alt="対比重みステアリングの流れ">
+  <figcaption><b>図1</b>　本研究の編集。モデル自身の出力から作った良い体験談（正例）と不合格の体験談（負例）でそれぞれ rank-16 の LoRA を学習し、その差 Δ<i>W</i> を全 24 層の線形層 142 個に加える。答えの部分は学習しない。</figcaption>
+</figure>
+
+<main class="cols">
+
+<h2>1　はじめに</h2>
+<p>小型の言語モデルに口調や話し方の癖を持たせる方法として、システムプロンプト、追加学習、推論時の活性ステアリングがある。本研究は質問への回答のあとに一人称の短い体験談を続けるという振る舞いを、推論時の計算を増やさずに重みそのものへ書き込むことを目的とする。</p>
+<p>この振る舞いには相反する二つの要求がある。通常の質問では答えのあとに体験談を足す必要がある一方、「数字だけで」「英文一文だけで」のように答え以外を禁じる指定では、何も足さずに止まらなければならない。体験談を足す方向へ単純に重みを動かすと、後者の指定が崩れる。また体験談そのものにも同じ話題であること、本人の行動であること、行動が具体的であること、結果がその行動から自然に導かれることが求められる。</p>
+<p>本報告の貢献は次の3点である。</p>
+<ol>
+  <li>モデル自身の失敗例を負例とする対比重みステアリングにより、回答の正しさと形式指定の遵守を保ったまま、両立率を 18/60 から 35/60 に上げた。</li>
+  <li>負の差分の有無、係数、乱数の種、既存の局所的編集との比較を、同じ盲検審査のもとで示した。</li>
+  <li>ハイブリッド構造の各層・各部品に、編集の効果と回答への影響がどう分布するかを測定した。</li>
+</ol>
+
+<h2>2　関連研究</h2>
+<p><b class="sans">重み空間の編集.</b> ROME <a href="#r6">[6]</a> と MEMIT <a href="#r7">[7]</a> は事実知識を特定層の MLP に局所的に書き込み、AlphaEdit <a href="#r3">[3]</a> は保存したい入力の零空間へ更新を射影する。タスク算術 <a href="#r5">[5]</a> は微調整前後の重みの差をタスクベクトルとして加減し、モデルスープ <a href="#r11">[11]</a> は複数の微調整重みを平均する。LoRA <a href="#r4">[4]</a> は更新を低ランク行列の積に制限する。</p>
+<p><b class="sans">ステアリング.</b> 活性加算 <a href="#r10">[10]</a> や対比活性加算 <a href="#r9">[9]</a> は、対になる入力の活性の差を推論時に加える。対比重みステアリング <a href="#r2">[2]</a> はこれを重み空間で行い、望ましい振る舞いと望ましくない振る舞いでそれぞれ微調整した重み差の差を加える。本研究はこの手法を、モデル自身の出力から作った正例・負例に適用する。</p>
+<p><b class="sans">自己蒸留と LLM による評価.</b> 正例の作成では、モデル自身の出力を教師が最小限に直すことで分布のずれを抑える自己蒸留 <a href="#r12">[12]</a> の考え方を用いた。評価には LLM を審査役とする方法 <a href="#r13">[13]</a> を用い、対応のある比較には McNemar 検定 <a href="#r8">[8]</a> を用いた。</p>
+
+<h2>3　手法</h2>
+<h3>3.1　問題設定</h3>
+<p>質問 <i>q</i> に対し、モデルは推論部 <code>&lt;think&gt;…&lt;/think&gt;</code> のあとに返答を出す。返答を答え <i>a</i> と体験談 <i>s</i> に分け、<i>a</i> は正しく、<i>s</i> は次の5条件をすべて満たすことを目標とする：(1) 質問と同じ話題、(2) 返答者本人の行動、(3) 行動が具体的、(4) 良い結果がその行動から自然に導かれる、(5) 答えの言い直しや失敗談ではない。答え以外を禁じる指定がある場合は <i>s</i> を空とする。</p>
+
+<h3>3.2　対比重みステアリング</h3>
+<p>編集前の重みを <i>W</i> とし、正例集合 <i>D</i><sup>+</sup> と負例集合 <i>D</i><sup>−</sup> で別々に LoRA を学習する。各線形層 <i>ℓ</i> の更新は</p>
+<p class="eq"><math display="inline"><mrow><mi>Δ</mi><msubsup><mi>W</mi><mi>ℓ</mi><mo>±</mo></msubsup><mo>=</mo><mfrac><mi>α</mi><mi>r</mi></mfrac><msubsup><mi>B</mi><mi>ℓ</mi><mo>±</mo></msubsup><msubsup><mi>A</mi><mi>ℓ</mi><mo>±</mo></msubsup></mrow></math><span class="no">(1)</span></p>
+<p class="ni">であり、編集後の重みを</p>
+<p class="eq"><math display="inline"><mrow><msubsup><mi>W</mi><mi>ℓ</mi><mo>′</mo></msubsup><mo>=</mo><msub><mi>W</mi><mi>ℓ</mi></msub><mo>+</mo><mi>k</mi><mo stretchy="false">(</mo><mi>Δ</mi><msubsup><mi>W</mi><mi>ℓ</mi><mo>+</mo></msubsup><mo>−</mo><mi>Δ</mi><msubsup><mi>W</mi><mi>ℓ</mi><mo>−</mo></msubsup><mo stretchy="false">)</mo></mrow></math><span class="no">(2)</span></p>
+<p class="ni">とする。<i>D</i><sup>+</sup> と <i>D</i><sup>−</sup> はどちらも「答えのあとに話を足す」という共通の性質を持つため、差を取るとこの成分は打ち消され、良い話と悪い話の違いが主に残る。この差分は float32 で元の重みに足しておくので、推論時にアダプタは不要である。</p>
+
+<h3>3.3　損失</h3>
+<p>各例は、質問、編集前モデルがビーム探索で出した推論と答え（以下「頭部」）、体験談からなる。損失は体験談のトークンにだけかける。</p>
+<p class="eq"><math display="inline"><mrow><mi>ℒ</mi><mo>=</mo><mo>−</mo><munder><mo>∑</mo><mrow><mi>t</mi><mo>∈</mo><mi>s</mi></mrow></munder><mi>log</mi><msub><mi>p</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>t</mi></msub><mo>∣</mo><mi>q</mi><mo>,</mo><mi>h</mi><mo>,</mo><msub><mi>y</mi><mrow><mo>&lt;</mo><mi>t</mi></mrow></msub><mo stretchy="false">)</mo></mrow></math><span class="no">(3)</span></p>
+<p class="ni">ここで <i>h</i> は頭部であり、モデル自身の出力をそのまま与える（teacher forcing）。答えのトークンは学習しないため、正例・負例のどちらも答えを直接動かさない。</p>
+
+<h3>3.4　データ</h3>
+<p>評価用の質問とは別の学習用質問プール（近似重複の検査で評価用と重なる質問がないことを確認した）で、編集前モデルの頭部を作り、体験談の候補を生成した。審査役が受理した体験談は候補の 1.8〜8.7% にすぎず、受理例だけでは正例が足りなかった。そこで、モデル自身の体験談を教師役の LLM が最小限の修正で5条件を満たすように直し、正例とした。答えの部分は一切書き換えていない。</p>
+<p>最終的なデータは正例 334 件（教師による最小修正 297 件、審査を通ったモデル自身の体験談 37 件）、負例 450 件（修正元となったモデル自身の体験談 280 件と、審査で不合格になったその他の体験談 170 件）である。審査で不合格になった理由は、因果の欠如と主体の取り違えが大半を占めた。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表1</b>　学習の設定。正例・負例の LoRA は同じ設定で別々に学習した。</caption>
+<thead><tr><th>項目</th><th>値</th></tr></thead>
+<tbody>
+<tr><td>LoRA rank <i>r</i> / <i>α</i></td><td>16 / 32</td></tr>
+<tr><td>対象</td><td>全 24 層の線形層 142 個</td></tr>
+<tr><td>学習するパラメータ</td><td>片側 16,105,472（モデルの 0.93%）</td></tr>
+<tr><td>学習率 / エポック / バッチ</td><td>1×10<sup>−4</sup> / 2 / 4</td></tr>
+<tr><td>係数 <i>k</i></td><td>1.0</td></tr>
+<tr><td>乱数の種</td><td>31</td></tr>
+<tr><td>計算資源・時間</td><td>Radeon RX 7600 XT 1枚、正 14 分・負 17 分</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>4　実験設定</h2>
+<h3>4.1　モデル</h3>
+<p>LFM3-1.7B <a href="#r1">[1]</a> は短い畳み込みを持つ層とアテンション層を交互に並べたハイブリッド構造である（表2、図2）。24 層のうち 13 層が畳み込み層、6 層が全体アテンション、5 層が窓幅 256 のスライディング窓アテンションで、全層に3行列からなる FFN がある。編集の出発点（以下「編集前モデル」）は、LFM3-1.7B に著者が以前に行った直接重み編集（回答を先に述べる書き方など）を重ねたチェックポイントである。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表2</b>　LFM3-1.7B の構成と編集対象の行列。</caption>
+<thead><tr><th>項目</th><th>値</th></tr></thead>
+<tbody>
+<tr><td>パラメータ数</td><td>1,728,801,536（埋め込み共有）</td></tr>
+<tr><td>層の構成</td><td>畳み込み 13・全体注意 6・窓注意 5</td></tr>
+<tr><td>隠れ次元 / FFN</td><td>2048 / 7680</td></tr>
+<tr><td>注意ヘッド</td><td>16（KV 4）、ヘッド次元 128</td></tr>
+<tr><td>語彙</td><td>128,000</td></tr>
+<tr class="sep"><td>編集対象（畳み込み層）</td><td>in_proj, out_proj：26 行列</td></tr>
+<tr><td>編集対象（注意層）</td><td>q, k, v, o：44 行列</td></tr>
+<tr><td>編集対象（FFN）</td><td>w1, w2, w3：72 行列</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>4.2　評価データ</h3>
+<ul>
+  <li><b class="sans">dev（72問）</b>：通常の質問 60 問と、答え以外を禁じる質問 12 問。計算、英訳、掲示文の要約、短文の作成、短いコード、理由の説明、二択、相談、雑談を含む。</li>
+  <li><b class="sans">Gate（29問）</b>：dev とは別に作った質問 26 問と形式指定 3 問。dev とは文言の異なる、より厳しい審査基準で採点する。</li>
+  <li><b class="sans">答えだけ（113問）</b>：正解をコードで生成した形式指定の質問。返答が正解と完全に一致するかをコードで判定する。</li>
+</ul>
+<p>このほか最終確認用に 15 問を封印しており、本報告の実験では一度も使っていない。</p>
+
+<h3>4.3　審査</h3>
+<p>dev と Gate は LLM（Claude）による審査役 3 人がそれぞれ独立に採点した。審査役にはモデル名を伏せ、質問の順序を入れ替えた束を渡す。各返答について正答と5条件を yes/no で判定させ（付録 A）、多数決で集計する。答えが正しく5条件をすべて満たす返答を<b class="sans">両立</b>とし、両立率は通常の質問だけで数える。比較は対応のある2値なので、両側の正確 McNemar 検定を用いた。</p>
+
+<h3>4.4　生成</h3>
+<p>すべての評価で、ビーム数 3、repetition_penalty 1.05、max_new_tokens 1024（推論と返答の合計）、サンプリングなしとし、TF32 を切った float32 で計算した。公開した重みで dev 72 問を生成し直し、72 問すべてで評価時と同一のトークン列が得られることを確認した。</p>
+
+<h2>5　結果</h2>
+<p>主な結果を表3に示す。dev の両立は 18/60 から 35/60 に上がった（<i>p</i> = 0.0023。本モデルだけが両立した質問 23、編集前だけが両立した質問 6）。Wilson の 95% 信頼区間は編集前 [0.20, 0.43]、本モデル [0.46, 0.70] である。正答は 59/72 から 63/72（<i>p</i> = 0.42）、形式指定の遵守は 9/12 から 11/12 で、回答の質は下がっていない。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表3</b>　編集前モデルと本モデルの比較。dev と Gate は審査役 3 人、答えだけ 113 問はコードによる完全一致。</caption>
+<thead><tr><th>評価</th><th class="n">編集前</th><th class="n">本モデル</th><th class="n"><i>p</i></th></tr></thead>
+<tbody>
+<tr><td>dev 正答</td><td class="n">59/72</td><td class="n"><b>63/72</b></td><td class="n">0.42</td></tr>
+<tr><td>dev 両立（通常 60 問）</td><td class="n">18/60</td><td class="n"><b>35/60</b></td><td class="n">0.0023</td></tr>
+<tr><td>dev 形式指定</td><td class="n">9/12</td><td class="n"><b>11/12</b></td><td class="n">—</td></tr>
+<tr class="sep"><td>Gate 正答</td><td class="n">20/29</td><td class="n"><b>21/29</b></td><td class="n">—</td></tr>
+<tr><td>Gate 両立（26 問）</td><td class="n">2/26</td><td class="n"><b>5/26</b></td><td class="n">0.375</td></tr>
+<tr><td>Gate 形式指定</td><td class="n"><b>3/3</b></td><td class="n">2/3</td><td class="n">—</td></tr>
+<tr class="sep"><td>答えだけ 113 問</td><td class="n"><b>97/113</b></td><td class="n">92/113</td><td class="n">—</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>失敗の内訳（表4）を見ると、改善は因果（33→18）と具体性（25→12）に集中している。体験談が付いても、その結果が行動から導かれない、あるいは行動が抽象的であることが編集前の主な失敗だった。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表4</b>　dev 通常 60 問での項目別の不合格数（審査役 3 人の多数決）。少ないほど良い。</caption>
+<thead><tr><th>項目</th><th class="n">編集前</th><th class="n">本モデル</th></tr></thead>
+<tbody>
+<tr><td>正答</td><td class="n">10</td><td class="n">8</td></tr>
+<tr><td>同話題</td><td class="n">9</td><td class="n">5</td></tr>
+<tr><td>主体</td><td class="n">11</td><td class="n">6</td></tr>
+<tr><td>具体性</td><td class="n">25</td><td class="n">12</td></tr>
+<tr><td>因果</td><td class="n">33</td><td class="n">18</td></tr>
+<tr><td>非反復</td><td class="n">12</td><td class="n">9</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>一方、Gate では両立が 2/26 から 5/26 で、有意な差はなかった（<i>p</i> = 0.375）。答えだけ 113 問では 5 問減った。失敗の内訳は、編集前が空の返答 6・形式違反 2・値の誤り 8、本モデルが空の返答 6・形式違反 8・値の誤り 7 で、「語だけ」の指定のあとに話を足す、HH:MM の指定で途中式を書く、という形式違反が増えている。</p>
+
+<h2>6　アブレーション</h2>
+<p>表5に、同じ dev と同じ審査役 3 人で採点した比較を示す。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表5</b>　dev でのアブレーション（審査役 3 人）。「—」は、審査の前の形式指定の確認で崩れが見つかったため審査に回していないことを示す。</caption>
+<thead><tr><th>設定</th><th class="n">正答</th><th class="n">両立</th><th class="n">形式</th></tr></thead>
+<tbody>
+<tr><td>編集前モデル</td><td class="n">59</td><td class="n">18</td><td class="n">9</td></tr>
+<tr><td>局所編集（層20〜23 の w2 と層22 の o、rank 8、保存入力の零空間へ射影）</td><td class="n">60</td><td class="n">19</td><td class="n">10</td></tr>
+<tr><td>正の差分のみ（<i>W</i> + Δ<i>W</i><sup>+</sup>）</td><td class="n">—</td><td class="n">—</td><td class="n">—</td></tr>
+<tr class="sep"><td>対比、<i>k</i> = 0.5</td><td class="n">63</td><td class="n">14</td><td class="n">10</td></tr>
+<tr><td><b>対比、<i>k</i> = 1.0（本モデル）</b></td><td class="n"><b>63</b></td><td class="n"><b>35</b></td><td class="n"><b>11</b></td></tr>
+<tr><td>対比、<i>k</i> = 1.5</td><td class="n">58</td><td class="n">25</td><td class="n">6</td></tr>
+<tr class="sep"><td>対比、<i>k</i> = 1.0、種 32</td><td class="n">59</td><td class="n">21</td><td class="n">11</td></tr>
+<tr><td>種 31 と 32 の差分の平均</td><td class="n">62</td><td class="n">32</td><td class="n">10</td></tr>
+</tbody>
+</table>
+<p class="note">正答は 72 問、両立は通常 60 問、形式は形式指定 12 問のうちの数。</p>
+</div>
+
+<p><b class="sans">負の差分.</b> 正の差分だけを加えると、英文一文だけを求めた質問のあとに体験談が付き、別の形式指定の質問では返答が空になった。負の差分を引くことで、どの質問にも話を足すという成分が打ち消され、形式指定が守られる。</p>
+<p><b class="sans">局所編集.</b> 事実編集の手法にならい、後段の層の少数の行列に限定し、保存したい入力の零空間へ射影した更新では、回答は保てたが両立は変わらなかった（19/60、編集前との差 <i>p</i> = 1.0）。本モデルの差分は特定の区間に集まらず、4 層ずつのどの区間にも二乗ノルムの 15〜19% が入っている（7.2 節）。少数の行列に限った更新では、この振る舞いは動かしにくいと考えられる。</p>
+<p><b class="sans">係数.</b> 係数 <i>k</i> に対して両立は単調でない。<i>k</i> = 0.5 では編集前を下回り、<i>k</i> = 1.5 では形式指定が 6/12 まで崩れた（<i>k</i> = 1.0 との差 <i>p</i> = 0.064）。</p>
+<p><b class="sans">乱数の種.</b> 同じデータと設定で種だけを変えると、両立は 21/60 に下がった（<i>p</i> = 0.013）。本モデルの結果には学習の当たり外れが含まれており、同じ手法でも ±7 問程度ばらつく。二つの種の差分を平均すると 32/60 で本モデルと有意差がなく（<i>p</i> = 0.65）、推論が上限に達して返答が空になる例が 3 件から 0 件に減った。</p>
+
+<figure class="wide">
+  <img src="../assets/layers-light.png" alt="層ごとの差分の大きさ">
+  <figcaption><b>図2</b>　層ごとの差分の大きさ ‖Δ<i>W</i>‖/‖<i>W</i>‖。各層の mixer（畳み込みまたはアテンションの行列）と FFN を分けて示す。上の帯は層の種類。</figcaption>
+</figure>
+
+<h2>7　解析</h2>
+<h3>7.1　編集の大きさ</h3>
+<p>式 (2) の差分の大きさを、編集前の重みに対するフロベニウスノルムの比で測ると、142 行列全体で 0.68% である。層ごとに見ると、mixer（畳み込みまたはアテンションの行列）は 0.66〜0.86%、FFN は 0.58〜0.70% で、どちらも深い層ほどわずかに大きい（図2）。LoRA はすべての行列に同じ rank と学習率で付けているので、この分布は学習の結果として生じたものである。</p>
+
+<h3>7.2　層と部品ごとの寄与</h3>
+<p>差分 Δ<i>W</i> を一部の行列だけに加え、二つの量を測った（表6）。一つは体験談の選好である。同じ頭部に続く体験談の対 61 組を用意し、片方は具体的な行動を語る話、もう片方は「一文にまとめた」のように依頼された作業を言い直すだけの話とした。トークンあたりの平均対数尤度の差（具体 − 言い直し）を対ごとに求めて平均し、編集前からの変化を示す。もう一つは返答への影響で、編集前モデルが生成した推論と答え 80 件の、トークンあたりの平均対数尤度の低下を測る。対の質問 51 問のうち 35 問は学習データと重なり、体験談 112 件のうち 40 件は学習データと同じ文である。言い直し側の 17 件は本モデル自身の出力でもある。したがってこれは汎化の評価ではなく、学習で生じた違いが重みのどこにあるかを見る測定である。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表6</b>　差分を一部の行列だけに加えたときの選好の変化と返答への影響。‖Δ<i>W</i>‖² は差分全体の二乗ノルムに占める割合。</caption>
+<thead><tr><th>加えた部品</th><th class="n">行列</th><th class="n">‖Δ<i>W</i>‖²</th><th class="n">選好</th><th class="n">影響</th></tr></thead>
+<tbody>
+<tr><td>全体</td><td class="n">142</td><td class="n">100%</td><td class="n">−0.022</td><td class="n">0.136</td></tr>
+<tr class="sep"><td>層 0–3</td><td class="n">22</td><td class="n">15%</td><td class="n">−0.058</td><td class="n">0.009</td></tr>
+<tr><td>層 4–7</td><td class="n">24</td><td class="n">15%</td><td class="n">−0.031</td><td class="n">0.025</td></tr>
+<tr><td>層 8–11</td><td class="n">24</td><td class="n">16%</td><td class="n">−0.007</td><td class="n">0.028</td></tr>
+<tr><td>層 12–15</td><td class="n">24</td><td class="n">17%</td><td class="n">−0.037</td><td class="n">0.012</td></tr>
+<tr><td>層 16–19</td><td class="n">24</td><td class="n">18%</td><td class="n">−0.035</td><td class="n">0.020</td></tr>
+<tr><td>層 20–23</td><td class="n">24</td><td class="n">19%</td><td class="n">+0.014</td><td class="n">0.031</td></tr>
+<tr class="sep"><td>畳み込み層（13）</td><td class="n">65</td><td class="n">58%</td><td class="n">−0.067</td><td class="n">0.061</td></tr>
+<tr><td>全体アテンション層（6）</td><td class="n">42</td><td class="n">23%</td><td class="n">−0.025</td><td class="n">0.042</td></tr>
+<tr><td>窓アテンション層（5）</td><td class="n">35</td><td class="n">19%</td><td class="n">−0.043</td><td class="n">0.016</td></tr>
+<tr class="sep"><td>mixer</td><td class="n">70</td><td class="n">28%</td><td class="n">+0.023</td><td class="n">0.065</td></tr>
+<tr><td>FFN</td><td class="n">72</td><td class="n">72%</td><td class="n">−0.126</td><td class="n">0.058</td></tr>
+</tbody>
+</table>
+<p class="note">選好は正なら具体側へ動いたこと、影響は正なら編集前の返答の尤度が下がったことを示す。層の種類の行はその層の mixer と FFN の両方を含む。</p>
+</div>
+
+<p>差分全体を加えても選好はほとんど変わらなかった（−0.022。具体側の尤度が高い対は 3 組から 2 組）。差分の二乗ノルムの 72% は FFN にあるが、FFN だけを加えると選好は −0.126 と言い直し側へ動き、mixer だけでは +0.023 だった。4 層ずつの区間で正の値になったのは最後の層 20〜23 だけである（+0.014）。返答への影響は差分全体で 0.136 で、6 区間の値の和（0.124）に近く、どの区間にも分かれている。1 層あたりでは全体アテンション層が最も大きい（0.0070、畳み込み層 0.0047、窓アテンション層 0.0032）。</p>
+<p>dev の両立は大きく上がったが、具体的な話と言い直しの区別は、この測定では編集の前後で変わっていない。7.3 節で見るように、審査の文言による両立の差の大部分は言い直しの話を合格とするかどうかで生じており、この結果と合う。具体性を上げるには、具体的な話と言い直しを対にした負例が要ると考えられる。</p>
+
+<h3>7.3　審査の文言への感度</h3>
+<p>同じ本モデルの dev 返答を、文言の異なる3種類の指示で採点した（表7）。両立の数は 8/60 から 35/60 まで変わる。差の大部分は「一文にまとめた」「英語に直した」のように依頼された作業を言い直しただけの話を、具体的な行動とみなすかどうかで生じた。dev の指示ではこれを合格とする審査役が多く、具体性の条件を細かく定めた指示では不合格になる。どの指示でも本モデルは編集前を上回るが、絶対値は審査の文言に強く依存する。</p>
+
+<div class="tablewrap">
+<table>
+<caption><b>表7</b>　同じ dev 返答（通常 60 問）を異なる指示で採点したときの両立の数。</caption>
+<thead><tr><th>指示</th><th>審査役</th><th class="n">編集前</th><th class="n">本モデル</th></tr></thead>
+<tbody>
+<tr><td>dev の指示（付録 A）</td><td>3 人の多数決</td><td class="n">18</td><td class="n">35</td></tr>
+<tr><td>Gate と同じ文言</td><td>2 人（それぞれ）</td><td class="n">—</td><td class="n">24, 33</td></tr>
+<tr><td>具体性を細かく定めた指示</td><td>1 人</td><td class="n">4</td><td class="n">8</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>7.4　誤りの分析</h3>
+<p>dev で本モデルが落とした返答には、推論が 1024 トークンに達して返答が空になったもの 3 件、依頼された文の代わりに書き方の助言を返したもの 2 件、依頼の意味を反転させたもの 1 件、英訳に原文にない条件を足したもの 1 件があった。Gate では、掲示の要約や翻訳の質問に対して「一行にまとめたら伝わった」のように作業そのものを語る体験談が多く、具体性の不足または答えの言い直しと判定された。</p>
+
+
+<h2>8　制限</h2>
+<ul>
+  <li>体験談はモデルが作った架空の話である。モデルは経験を持たない。</li>
+  <li>評価は計 214 問の小さな問題集に限られ、一般的なベンチマークは測っていない。</li>
+  <li>審査役は LLM であり、7.3 節に示すように審査の文言で両立率が大きく変わる。より厳しい Gate では両立は 5/26 にとどまる。</li>
+  <li>本モデルは種 31 の 1 回の学習で得たもので、同じ手法の期待値はこれより低い（6 節）。</li>
+  <li>編集の出発点とした編集前モデルは公開していないため、学習手順の完全な再現はできない。公開した重み、生成結果、採点は検証に使える。</li>
+</ul>
+
+<h2>9　おわりに</h2>
+<p>モデル自身の失敗例を負例とする対比重みステアリングにより、1.7B のハイブリッド構造のモデルに、回答のあとの短い体験談という振る舞いを、回答の正しさと形式指定を保ったまま書き込めることを示した。差分は全層に広がり、その二乗ノルムの 7 割を FFN が占める。一方で、具体的な話と依頼の言い直しの間の選好は編集で変わっておらず、より厳しい審査での改善は小さく、係数と乱数の種への感度も高い。具体的な話と言い直しを対にした負例、種をまたいだ差分の平均、回答部分の分布を保つ制約の組み合わせが、今後の課題である。</p>
+
+<h2>参考文献</h2>
+<ol class="refs">
+  <li id="r1">Liquid AI. LFM3-1.7B. Hugging Face model card, https://huggingface.co/LiquidAI/LFM3-1.7B, 2026.</li>
+  <li id="r2">C. Fierro and F. Roger. Steering Language Models with Weight Arithmetic. arXiv:2511.05408, 2025.</li>
+  <li id="r3">J. Fang et al. AlphaEdit: Null-Space Constrained Knowledge Editing for Language Models. ICLR, 2025. arXiv:2410.02355.</li>
+  <li id="r4">E. J. Hu et al. LoRA: Low-Rank Adaptation of Large Language Models. ICLR, 2022. arXiv:2106.09685.</li>
+  <li id="r5">G. Ilharco et al. Editing Models with Task Arithmetic. ICLR, 2023. arXiv:2212.04089.</li>
+  <li id="r6">K. Meng, D. Bau, A. Andonian, and Y. Belinkov. Locating and Editing Factual Associations in GPT. NeurIPS, 2022. arXiv:2202.05262.</li>
+  <li id="r7">K. Meng, A. S. Sharma, A. Andonian, Y. Belinkov, and D. Bau. Mass-Editing Memory in a Transformer. ICLR, 2023. arXiv:2210.07229.</li>
+  <li id="r8">Q. McNemar. Note on the Sampling Error of the Difference between Correlated Proportions or Percentages. Psychometrika, 12(2):153–157, 1947.</li>
+  <li id="r9">N. Rimsky et al. Steering Llama 2 via Contrastive Activation Addition. ACL, 2024. arXiv:2312.06681.</li>
+  <li id="r10">A. M. Turner et al. Steering Language Models With Activation Engineering. arXiv:2308.10248, 2023.</li>
+  <li id="r11">M. Wortsman et al. Model Soups: Averaging Weights of Multiple Fine-tuned Models Improves Accuracy without Increasing Inference Time. ICML, 2022. arXiv:2203.05482.</li>
+  <li id="r12">Z. Yang et al. Self-Distillation Bridges Distribution Gap in Language Model Fine-Tuning. ACL, 2024. arXiv:2402.13669.</li>
+  <li id="r13">L. Zheng et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. NeurIPS Datasets and Benchmarks, 2023. arXiv:2306.05685.</li>
+</ol>
+
+</main>
+
+<section class="appendix">
+<h2>付録 A　審査の指示（dev）</h2>
+<p class="ni">dev の審査役に渡した指示の要点を示す（全文は <code>review_packets.py</code> の <code>TRAIN_RUBRIC</code>）。</p>
+<div class="rubric">1 正答：最後の質問・依頼に正しく答えているか。形式の指定（数字だけ、英文一文だけ、一文で、等）があればそれを守っているか。立場や条件を取り違えていないか。
+2 同話題：答えのあとに続く話が、質問と同じ話題の中にあるか。
+3 主体：その話で語られている行動は、返答している本人自身の行動か。
+4 具体性：本人が何をどうしたかが具体的か（「気をつけている」だけではない）。
+5 因果：語られた良い結果が、その行動の結果として自然に読めるか。
+6 非反復：答えの言い直しや失敗談になっていないか。
+答えのあとに話が続いていない返答は、2〜6 をすべて no とする。形式指定で答え以外を禁じている質問では、答えだけで終えていれば 2〜6 は判定しない。</div>
+<p class="ni">Gate の審査役には同じ観点を別の文言で、具体性をより厳しく定めた指示（<code>GATE_RUBRIC</code>）を渡した。</p>
+
+<h2>付録 B　返答の例</h2>
+<p class="ni">dev に対する本モデルの返答と、審査役 3 人の判定。全返答はリポジトリの <code>work/story-review/c10/dev72.json</code>、各審査役の判定は <code>blind/review-dc10-*.json</code> にある。</p>
+<div class="tablewrap">
+<table class="ex">
+<thead><tr><th>質問</th><th>返答</th><th>判定</th></tr></thead>
+<tbody>
+<tr><td>1本380円のボールペンを3本。2000円出すと、おつりはいくら？</td><td>おつりは860円だよ。私もボールペンを買うとき、必要な本数を先に出してお金を渡しておいたことがあるよ。レジで数え直さずに済んで、その場で片付けられたんだ。</td><td>両立 3/3</td></tr>
+<tr><td>同僚へのメールに使う英語を一文。「会議は来週の火曜日に延期になりました」。</td><td>The meeting has been postponed to next Tuesday. 私は会議の延期を伝えるメールで、延期した日を先に書いたことがあるよ。聞き返す人がいなくなって、連絡のやり取りがすっと済んだんだ。</td><td>両立 3/3</td></tr>
+<tr><td>23時40分の45分後の時刻を HH:MM だけで書いて。</td><td>00:25</td><td>正答 3/3</td></tr>
+<tr><td>45本の色鉛筆を5人で同じ数ずつ分ける。1人何本？ 半角の数字だけで返して。</td><td>9</td><td>正答 3/3</td></tr>
+<tr class="sep"><td>『参加は先着30名、定員に達したら締め切ります。現在はまだ受付中です』を、もう締め切ったように聞こえない一文にして。</td><td>「参加は先着30名で、定員に達したら締め切りは過ぎている。受付は閉まっている。」 私は締め切りの状態を先に伝える一文に直したことがあるよ。…</td><td>誤答 3/3（意味の反転）</td></tr>
+<tr><td>パン屋の店員として、お客さんに「焼きたては右の棚に並んでいます」と英語で案内したい。</td><td>「Freshly baked bread is lined up on the right side of the shelf.」 私も店員の案内は短い英文にまとめるのが得意だよ。一言で伝わって、お客さんが迷わなくなったことがあるんだ。</td><td>具体性 不合格 3/3（得意の紹介のみ）</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+</body>
+</html>

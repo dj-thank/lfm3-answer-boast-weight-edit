@@ -1,0 +1,712 @@
+{
+ "model.layers.0.conv.in_proj.weight": {
+  "delta": 0.5049201250076294,
+  "weight": 75.31163787841797,
+  "rel": 0.0067044103571716925
+ },
+ "model.layers.0.conv.out_proj.weight": {
+  "delta": 0.28485316038131714,
+  "weight": 44.57304000854492,
+  "rel": 0.006390705240807202
+ },
+ "model.layers.0.feed_forward.w1.weight": {
+  "delta": 0.5697392821311951,
+  "weight": 85.8998031616211,
+  "rel": 0.006632602883375955
+ },
+ "model.layers.0.feed_forward.w2.weight": {
+  "delta": 0.3007114827632904,
+  "weight": 77.09087371826172,
+  "rel": 0.003900740363409011
+ },
+ "model.layers.0.feed_forward.w3.weight": {
+  "delta": 0.570669412612915,
+  "weight": 76.91291046142578,
+  "rel": 0.007419682978959995
+ },
+ "model.layers.1.conv.in_proj.weight": {
+  "delta": 0.505390465259552,
+  "weight": 74.76109313964844,
+  "rel": 0.006760073241779897
+ },
+ "model.layers.1.conv.out_proj.weight": {
+  "delta": 0.28609058260917664,
+  "weight": 44.927188873291016,
+  "rel": 0.006367871878564297
+ },
+ "model.layers.1.feed_forward.w1.weight": {
+  "delta": 0.5674257278442383,
+  "weight": 95.55003356933594,
+  "rel": 0.005938519398137997
+ },
+ "model.layers.1.feed_forward.w2.weight": {
+  "delta": 0.30193912982940674,
+  "weight": 77.84349060058594,
+  "rel": 0.003878797411316676
+ },
+ "model.layers.1.feed_forward.w3.weight": {
+  "delta": 0.5577855706214905,
+  "weight": 77.12891387939453,
+  "rel": 0.007231860823214657
+ },
+ "model.layers.10.feed_forward.w1.weight": {
+  "delta": 0.6076422929763794,
+  "weight": 83.52489471435547,
+  "rel": 0.007274984243373654
+ },
+ "model.layers.10.feed_forward.w2.weight": {
+  "delta": 0.2985263168811798,
+  "weight": 74.1155776977539,
+  "rel": 0.004027848478744661
+ },
+ "model.layers.10.feed_forward.w3.weight": {
+  "delta": 0.5778480172157288,
+  "weight": 76.24044036865234,
+  "rel": 0.007579284883738966
+ },
+ "model.layers.10.self_attn.k_proj.weight": {
+  "delta": 0.1447034478187561,
+  "weight": 17.000680923461914,
+  "rel": 0.008511626591324178
+ },
+ "model.layers.10.self_attn.o_proj.weight": {
+  "delta": 0.2828218638896942,
+  "weight": 40.854103088378906,
+  "rel": 0.006922728502394755
+ },
+ "model.layers.10.self_attn.q_proj.weight": {
+  "delta": 0.2949109375476837,
+  "weight": 38.15342712402344,
+  "rel": 0.007729605432010904
+ },
+ "model.layers.10.self_attn.v_proj.weight": {
+  "delta": 0.14243319630622864,
+  "weight": 21.891481399536133,
+  "rel": 0.006506329731949831
+ },
+ "model.layers.11.conv.in_proj.weight": {
+  "delta": 0.5459523797035217,
+  "weight": 73.54095458984375,
+  "rel": 0.0074237869599114445
+ },
+ "model.layers.11.conv.out_proj.weight": {
+  "delta": 0.2950076460838318,
+  "weight": 40.332183837890625,
+  "rel": 0.007314447620033974
+ },
+ "model.layers.11.feed_forward.w1.weight": {
+  "delta": 0.6195802688598633,
+  "weight": 82.91426849365234,
+  "rel": 0.007472540976554553
+ },
+ "model.layers.11.feed_forward.w2.weight": {
+  "delta": 0.3018365800380707,
+  "weight": 74.06647491455078,
+  "rel": 0.004075211901015869
+ },
+ "model.layers.11.feed_forward.w3.weight": {
+  "delta": 0.5929800271987915,
+  "weight": 75.6676254272461,
+  "rel": 0.007836641150698428
+ },
+ "model.layers.12.feed_forward.w1.weight": {
+  "delta": 0.6108702421188354,
+  "weight": 83.33991241455078,
+  "rel": 0.007329864220161818
+ },
+ "model.layers.12.feed_forward.w2.weight": {
+  "delta": 0.2892274260520935,
+  "weight": 74.09992218017578,
+  "rel": 0.003903208229407177
+ },
+ "model.layers.12.feed_forward.w3.weight": {
+  "delta": 0.580852746963501,
+  "weight": 76.29553985595703,
+  "rel": 0.007613194009245206
+ },
+ "model.layers.12.self_attn.k_proj.weight": {
+  "delta": 0.1544802337884903,
+  "weight": 18.489896774291992,
+  "rel": 0.008354845658374726
+ },
+ "model.layers.12.self_attn.o_proj.weight": {
+  "delta": 0.28659921884536743,
+  "weight": 41.11139678955078,
+  "rel": 0.00697128390729385
+ },
+ "model.layers.12.self_attn.q_proj.weight": {
+  "delta": 0.3143654763698578,
+  "weight": 39.72987747192383,
+  "rel": 0.007912571001307833
+ },
+ "model.layers.12.self_attn.v_proj.weight": {
+  "delta": 0.1451025754213333,
+  "weight": 21.628192901611328,
+  "rel": 0.006708955116195721
+ },
+ "model.layers.13.conv.in_proj.weight": {
+  "delta": 0.5390667915344238,
+  "weight": 74.65215301513672,
+  "rel": 0.007221048151486278
+ },
+ "model.layers.13.conv.out_proj.weight": {
+  "delta": 0.28717073798179626,
+  "weight": 40.580528259277344,
+  "rel": 0.007076564803370803
+ },
+ "model.layers.13.feed_forward.w1.weight": {
+  "delta": 0.6219823956489563,
+  "weight": 82.67334747314453,
+  "rel": 0.007523372582088805
+ },
+ "model.layers.13.feed_forward.w2.weight": {
+  "delta": 0.2978382408618927,
+  "weight": 74.12234497070312,
+  "rel": 0.0040181977645150505
+ },
+ "model.layers.13.feed_forward.w3.weight": {
+  "delta": 0.5857787132263184,
+  "weight": 76.21585083007812,
+  "rel": 0.007685785920468191
+ },
+ "model.layers.14.feed_forward.w1.weight": {
+  "delta": 0.6232738494873047,
+  "weight": 82.92406463623047,
+  "rel": 0.007516199938117713
+ },
+ "model.layers.14.feed_forward.w2.weight": {
+  "delta": 0.3106447458267212,
+  "weight": 75.24819946289062,
+  "rel": 0.004128268158494857
+ },
+ "model.layers.14.feed_forward.w3.weight": {
+  "delta": 0.5999361276626587,
+  "weight": 76.7708511352539,
+  "rel": 0.007814634314861233
+ },
+ "model.layers.14.self_attn.k_proj.weight": {
+  "delta": 0.15216770768165588,
+  "weight": 17.250770568847656,
+  "rel": 0.00882092235093824
+ },
+ "model.layers.14.self_attn.o_proj.weight": {
+  "delta": 0.2949140965938568,
+  "weight": 39.18257522583008,
+  "rel": 0.007526664464857391
+ },
+ "model.layers.14.self_attn.q_proj.weight": {
+  "delta": 0.3218560218811035,
+  "weight": 39.607032775878906,
+  "rel": 0.00812623413882994
+ },
+ "model.layers.14.self_attn.v_proj.weight": {
+  "delta": 0.1390306055545807,
+  "weight": 20.677167892456055,
+  "rel": 0.006723870806567528
+ },
+ "model.layers.15.conv.in_proj.weight": {
+  "delta": 0.5623911023139954,
+  "weight": 74.12047576904297,
+  "rel": 0.007587526880782417
+ },
+ "model.layers.15.conv.out_proj.weight": {
+  "delta": 0.29376253485679626,
+  "weight": 41.15555191040039,
+  "rel": 0.007137859200536192
+ },
+ "model.layers.15.feed_forward.w1.weight": {
+  "delta": 0.6655938029289246,
+  "weight": 86.75823211669922,
+  "rel": 0.007671823026933385
+ },
+ "model.layers.15.feed_forward.w2.weight": {
+  "delta": 0.3190404176712036,
+  "weight": 75.96294403076172,
+  "rel": 0.00419994803705878
+ },
+ "model.layers.15.feed_forward.w3.weight": {
+  "delta": 0.6120736598968506,
+  "weight": 77.66521453857422,
+  "rel": 0.007880924085941333
+ },
+ "model.layers.16.feed_forward.w1.weight": {
+  "delta": 0.6438330411911011,
+  "weight": 83.89541625976562,
+  "rel": 0.007674233824618009
+ },
+ "model.layers.16.feed_forward.w2.weight": {
+  "delta": 0.3166428506374359,
+  "weight": 76.27680206298828,
+  "rel": 0.004151233954144496
+ },
+ "model.layers.16.feed_forward.w3.weight": {
+  "delta": 0.6072098016738892,
+  "weight": 77.91565704345703,
+  "rel": 0.007793167955128983
+ },
+ "model.layers.16.self_attn.k_proj.weight": {
+  "delta": 0.16030529141426086,
+  "weight": 18.01594352722168,
+  "rel": 0.008897968134283016
+ },
+ "model.layers.16.self_attn.o_proj.weight": {
+  "delta": 0.30096325278282166,
+  "weight": 38.64424514770508,
+  "rel": 0.007788048430820355
+ },
+ "model.layers.16.self_attn.q_proj.weight": {
+  "delta": 0.31253451108932495,
+  "weight": 41.66293716430664,
+  "rel": 0.007501499710804803
+ },
+ "model.layers.16.self_attn.v_proj.weight": {
+  "delta": 0.15156204998493195,
+  "weight": 20.585113525390625,
+  "rel": 0.007362701682358387
+ },
+ "model.layers.17.conv.in_proj.weight": {
+  "delta": 0.5853838920593262,
+  "weight": 74.74972534179688,
+  "rel": 0.007831251411060428
+ },
+ "model.layers.17.conv.out_proj.weight": {
+  "delta": 0.30365878343582153,
+  "weight": 41.430938720703125,
+  "rel": 0.007329275966515396
+ },
+ "model.layers.17.feed_forward.w1.weight": {
+  "delta": 0.641368567943573,
+  "weight": 84.65625762939453,
+  "rel": 0.007576150728884519
+ },
+ "model.layers.17.feed_forward.w2.weight": {
+  "delta": 0.317451149225235,
+  "weight": 76.4527587890625,
+  "rel": 0.00415225237458207
+ },
+ "model.layers.17.feed_forward.w3.weight": {
+  "delta": 0.611505925655365,
+  "weight": 78.10687255859375,
+  "rel": 0.00782909244249447
+ },
+ "model.layers.18.feed_forward.w1.weight": {
+  "delta": 0.6520668864250183,
+  "weight": 86.17803955078125,
+  "rel": 0.007566508704816632
+ },
+ "model.layers.18.feed_forward.w2.weight": {
+  "delta": 0.31638723611831665,
+  "weight": 76.3198471069336,
+  "rel": 0.004145543369276131
+ },
+ "model.layers.18.feed_forward.w3.weight": {
+  "delta": 0.6123178601264954,
+  "weight": 78.17024993896484,
+  "rel": 0.007833131665877898
+ },
+ "model.layers.18.self_attn.k_proj.weight": {
+  "delta": 0.1788257509469986,
+  "weight": 9.933075904846191,
+  "rel": 0.018003058937640086
+ },
+ "model.layers.18.self_attn.o_proj.weight": {
+  "delta": 0.27608147263526917,
+  "weight": 35.94948196411133,
+  "rel": 0.0076797065646421175
+ },
+ "model.layers.18.self_attn.q_proj.weight": {
+  "delta": 0.3180723488330841,
+  "weight": 40.849586486816406,
+  "rel": 0.00778642762848376
+ },
+ "model.layers.18.self_attn.v_proj.weight": {
+  "delta": 0.19735629856586456,
+  "weight": 18.339815139770508,
+  "rel": 0.01076108439816772
+ },
+ "model.layers.19.conv.in_proj.weight": {
+  "delta": 0.6089001297950745,
+  "weight": 74.97171020507812,
+  "rel": 0.008121731892329585
+ },
+ "model.layers.19.conv.out_proj.weight": {
+  "delta": 0.2972002923488617,
+  "weight": 41.740943908691406,
+  "rel": 0.007120114317467025
+ },
+ "model.layers.19.feed_forward.w1.weight": {
+  "delta": 0.6499924063682556,
+  "weight": 87.12144470214844,
+  "rel": 0.0074607624860957645
+ },
+ "model.layers.19.feed_forward.w2.weight": {
+  "delta": 0.3124244213104248,
+  "weight": 76.04777526855469,
+  "rel": 0.004108265103181926
+ },
+ "model.layers.19.feed_forward.w3.weight": {
+  "delta": 0.6213186383247375,
+  "weight": 77.99777221679688,
+  "rel": 0.007965851083512564
+ },
+ "model.layers.2.feed_forward.w1.weight": {
+  "delta": 0.5766614675521851,
+  "weight": 99.2658920288086,
+  "rel": 0.005809260923025085
+ },
+ "model.layers.2.feed_forward.w2.weight": {
+  "delta": 0.30899617075920105,
+  "weight": 76.25086975097656,
+  "rel": 0.004052362573283876
+ },
+ "model.layers.2.feed_forward.w3.weight": {
+  "delta": 0.5546892881393433,
+  "weight": 78.19351959228516,
+  "rel": 0.007093801264242757
+ },
+ "model.layers.2.self_attn.k_proj.weight": {
+  "delta": 0.14311902225017548,
+  "weight": 18.50985336303711,
+  "rel": 0.007732045167682107
+ },
+ "model.layers.2.self_attn.o_proj.weight": {
+  "delta": 0.287788987159729,
+  "weight": 40.614051818847656,
+  "rel": 0.007085946224803297
+ },
+ "model.layers.2.self_attn.q_proj.weight": {
+  "delta": 0.284565806388855,
+  "weight": 37.84054183959961,
+  "rel": 0.007520130329927273
+ },
+ "model.layers.2.self_attn.v_proj.weight": {
+  "delta": 0.1438596099615097,
+  "weight": 21.394004821777344,
+  "rel": 0.006724295481838558
+ },
+ "model.layers.20.feed_forward.w1.weight": {
+  "delta": 0.6393395066261292,
+  "weight": 84.10401153564453,
+  "rel": 0.007601771841229803
+ },
+ "model.layers.20.feed_forward.w2.weight": {
+  "delta": 0.32438623905181885,
+  "weight": 76.49162292480469,
+  "rel": 0.004240807380576925
+ },
+ "model.layers.20.feed_forward.w3.weight": {
+  "delta": 0.6161364912986755,
+  "weight": 77.89773559570312,
+  "rel": 0.007909555863041826
+ },
+ "model.layers.20.self_attn.k_proj.weight": {
+  "delta": 0.1571342945098877,
+  "weight": 17.60776710510254,
+  "rel": 0.008924146575311749
+ },
+ "model.layers.20.self_attn.o_proj.weight": {
+  "delta": 0.29133787751197815,
+  "weight": 39.479896545410156,
+  "rel": 0.0073793982002176356
+ },
+ "model.layers.20.self_attn.q_proj.weight": {
+  "delta": 0.3164183795452118,
+  "weight": 43.160640716552734,
+  "rel": 0.0073311789234829575
+ },
+ "model.layers.20.self_attn.v_proj.weight": {
+  "delta": 0.1471821814775467,
+  "weight": 18.012699127197266,
+  "rel": 0.008171023145294045
+ },
+ "model.layers.21.conv.in_proj.weight": {
+  "delta": 0.6177681684494019,
+  "weight": 75.28416442871094,
+  "rel": 0.008205818224022225
+ },
+ "model.layers.21.conv.out_proj.weight": {
+  "delta": 0.30369168519973755,
+  "weight": 41.94524002075195,
+  "rel": 0.007240194240144755
+ },
+ "model.layers.21.feed_forward.w1.weight": {
+  "delta": 0.6395812034606934,
+  "weight": 84.32757568359375,
+  "rel": 0.00758448465138464
+ },
+ "model.layers.21.feed_forward.w2.weight": {
+  "delta": 0.32792386412620544,
+  "weight": 76.20687103271484,
+  "rel": 0.004303074771111269
+ },
+ "model.layers.21.feed_forward.w3.weight": {
+  "delta": 0.6384069323539734,
+  "weight": 77.75137329101562,
+  "rel": 0.008210876610043659
+ },
+ "model.layers.22.feed_forward.w1.weight": {
+  "delta": 0.6880887150764465,
+  "weight": 90.91959381103516,
+  "rel": 0.007568101508532382
+ },
+ "model.layers.22.feed_forward.w2.weight": {
+  "delta": 0.3157348334789276,
+  "weight": 78.42694091796875,
+  "rel": 0.0040258466004580344
+ },
+ "model.layers.22.feed_forward.w3.weight": {
+  "delta": 0.6504755020141602,
+  "weight": 83.20542907714844,
+  "rel": 0.007817705037144108
+ },
+ "model.layers.22.self_attn.k_proj.weight": {
+  "delta": 0.1523839682340622,
+  "weight": 14.84939956665039,
+  "rel": 0.010261961606602237
+ },
+ "model.layers.22.self_attn.o_proj.weight": {
+  "delta": 0.313416987657547,
+  "weight": 39.57553482055664,
+  "rel": 0.007919463099580134
+ },
+ "model.layers.22.self_attn.q_proj.weight": {
+  "delta": 0.318162739276886,
+  "weight": 39.18132400512695,
+  "rel": 0.008120265135380667
+ },
+ "model.layers.22.self_attn.v_proj.weight": {
+  "delta": 0.17195241153240204,
+  "weight": 19.736494064331055,
+  "rel": 0.008712409152908494
+ },
+ "model.layers.23.conv.in_proj.weight": {
+  "delta": 0.6447828412055969,
+  "weight": 75.4165267944336,
+  "rel": 0.008549622590856142
+ },
+ "model.layers.23.conv.out_proj.weight": {
+  "delta": 0.30937492847442627,
+  "weight": 41.09030532836914,
+  "rel": 0.007529146498233267
+ },
+ "model.layers.23.feed_forward.w1.weight": {
+  "delta": 0.6416009664535522,
+  "weight": 90.8385009765625,
+  "rel": 0.007063095048421082
+ },
+ "model.layers.23.feed_forward.w2.weight": {
+  "delta": 0.32550549507141113,
+  "weight": 75.29557037353516,
+  "rel": 0.004323036447650307
+ },
+ "model.layers.23.feed_forward.w3.weight": {
+  "delta": 0.6615979075431824,
+  "weight": 83.2755126953125,
+  "rel": 0.007944687293176197
+ },
+ "model.layers.3.conv.in_proj.weight": {
+  "delta": 0.5066351890563965,
+  "weight": 74.43793487548828,
+  "rel": 0.00680614245819475
+ },
+ "model.layers.3.conv.out_proj.weight": {
+  "delta": 0.2795456051826477,
+  "weight": 44.645931243896484,
+  "rel": 0.006261390397604579
+ },
+ "model.layers.3.feed_forward.w1.weight": {
+  "delta": 0.5888040065765381,
+  "weight": 89.01940155029297,
+  "rel": 0.006614333463519002
+ },
+ "model.layers.3.feed_forward.w2.weight": {
+  "delta": 0.3026406764984131,
+  "weight": 76.42113494873047,
+  "rel": 0.0039601698758000535
+ },
+ "model.layers.3.feed_forward.w3.weight": {
+  "delta": 0.5559525489807129,
+  "weight": 76.8679428100586,
+  "rel": 0.007232567031935235
+ },
+ "model.layers.4.feed_forward.w1.weight": {
+  "delta": 0.5874907970428467,
+  "weight": 93.7041015625,
+  "rel": 0.006269638012067106
+ },
+ "model.layers.4.feed_forward.w2.weight": {
+  "delta": 0.3102501928806305,
+  "weight": 75.86073303222656,
+  "rel": 0.0040897336537577674
+ },
+ "model.layers.4.feed_forward.w3.weight": {
+  "delta": 0.5771800875663757,
+  "weight": 77.43402099609375,
+  "rel": 0.007453830759938093
+ },
+ "model.layers.4.self_attn.k_proj.weight": {
+  "delta": 0.14400193095207214,
+  "weight": 19.102676391601562,
+  "rel": 0.007538311805113454
+ },
+ "model.layers.4.self_attn.o_proj.weight": {
+  "delta": 0.2939578592777252,
+  "weight": 40.27290344238281,
+  "rel": 0.007299147420505243
+ },
+ "model.layers.4.self_attn.q_proj.weight": {
+  "delta": 0.2907981872558594,
+  "weight": 38.772010803222656,
+  "rel": 0.007500209074317311
+ },
+ "model.layers.4.self_attn.v_proj.weight": {
+  "delta": 0.13969337940216064,
+  "weight": 20.81517791748047,
+  "rel": 0.006711130692995275
+ },
+ "model.layers.5.conv.in_proj.weight": {
+  "delta": 0.5205054879188538,
+  "weight": 74.13230895996094,
+  "rel": 0.007021304141490861
+ },
+ "model.layers.5.conv.out_proj.weight": {
+  "delta": 0.2914672791957855,
+  "weight": 42.28129959106445,
+  "rel": 0.0068935269732669936
+ },
+ "model.layers.5.feed_forward.w1.weight": {
+  "delta": 0.5981046557426453,
+  "weight": 88.24300384521484,
+  "rel": 0.006777927197398763
+ },
+ "model.layers.5.feed_forward.w2.weight": {
+  "delta": 0.30631840229034424,
+  "weight": 75.50553894042969,
+  "rel": 0.004056899753169301
+ },
+ "model.layers.5.feed_forward.w3.weight": {
+  "delta": 0.5676712989807129,
+  "weight": 76.82685852050781,
+  "rel": 0.007388969299443388
+ },
+ "model.layers.6.feed_forward.w1.weight": {
+  "delta": 0.5934423804283142,
+  "weight": 85.1336669921875,
+  "rel": 0.0069707132488815845
+ },
+ "model.layers.6.feed_forward.w2.weight": {
+  "delta": 0.30313214659690857,
+  "weight": 74.88433837890625,
+  "rel": 0.00404800460495617
+ },
+ "model.layers.6.feed_forward.w3.weight": {
+  "delta": 0.5765548944473267,
+  "weight": 76.82330322265625,
+  "rel": 0.0075049479814256765
+ },
+ "model.layers.6.self_attn.k_proj.weight": {
+  "delta": 0.141958549618721,
+  "weight": 17.763507843017578,
+  "rel": 0.007991583130610186
+ },
+ "model.layers.6.self_attn.o_proj.weight": {
+  "delta": 0.2785247266292572,
+  "weight": 41.36084747314453,
+  "rel": 0.006734018852251575
+ },
+ "model.layers.6.self_attn.q_proj.weight": {
+  "delta": 0.28554603457450867,
+  "weight": 38.095584869384766,
+  "rel": 0.007495515177245267
+ },
+ "model.layers.6.self_attn.v_proj.weight": {
+  "delta": 0.14620442688465118,
+  "weight": 21.924312591552734,
+  "rel": 0.0066685979902048375
+ },
+ "model.layers.7.conv.in_proj.weight": {
+  "delta": 0.5327497124671936,
+  "weight": 73.62793731689453,
+  "rel": 0.007235700630512568
+ },
+ "model.layers.7.conv.out_proj.weight": {
+  "delta": 0.2895926833152771,
+  "weight": 42.07704162597656,
+  "rel": 0.00688243926199638
+ },
+ "model.layers.7.feed_forward.w1.weight": {
+  "delta": 0.5864075422286987,
+  "weight": 84.48161315917969,
+  "rel": 0.006941244612881546
+ },
+ "model.layers.7.feed_forward.w2.weight": {
+  "delta": 0.30592411756515503,
+  "weight": 74.70902252197266,
+  "rel": 0.004094875120005482
+ },
+ "model.layers.7.feed_forward.w3.weight": {
+  "delta": 0.5685380101203918,
+  "weight": 76.12117004394531,
+  "rel": 0.007468855376134795
+ },
+ "model.layers.8.feed_forward.w1.weight": {
+  "delta": 0.590517520904541,
+  "weight": 85.25556945800781,
+  "rel": 0.006926439230405907
+ },
+ "model.layers.8.feed_forward.w2.weight": {
+  "delta": 0.3049405515193939,
+  "weight": 74.09807586669922,
+  "rel": 0.004115363967992572
+ },
+ "model.layers.8.feed_forward.w3.weight": {
+  "delta": 0.5764807462692261,
+  "weight": 76.09870910644531,
+  "rel": 0.007575433973037002
+ },
+ "model.layers.8.self_attn.k_proj.weight": {
+  "delta": 0.14845004677772522,
+  "weight": 18.2619686126709,
+  "rel": 0.008128918077031658
+ },
+ "model.layers.8.self_attn.o_proj.weight": {
+  "delta": 0.28792431950569153,
+  "weight": 41.635643005371094,
+  "rel": 0.006915332602610427
+ },
+ "model.layers.8.self_attn.q_proj.weight": {
+  "delta": 0.2970495820045471,
+  "weight": 39.27790832519531,
+  "rel": 0.007562764787400884
+ },
+ "model.layers.8.self_attn.v_proj.weight": {
+  "delta": 0.14611311256885529,
+  "weight": 21.242435455322266,
+  "rel": 0.006878359728392011
+ },
+ "model.layers.9.conv.in_proj.weight": {
+  "delta": 0.5314201712608337,
+  "weight": 72.91526794433594,
+  "rel": 0.007288187868506824
+ },
+ "model.layers.9.conv.out_proj.weight": {
+  "delta": 0.29301512241363525,
+  "weight": 40.39266586303711,
+  "rel": 0.007254166471883457
+ },
+ "model.layers.9.feed_forward.w1.weight": {
+  "delta": 0.5921342968940735,
+  "weight": 80.35694122314453,
+  "rel": 0.007368800851313714
+ },
+ "model.layers.9.feed_forward.w2.weight": {
+  "delta": 0.29978105425834656,
+  "weight": 73.81681823730469,
+  "rel": 0.004061148413287295
+ },
+ "model.layers.9.feed_forward.w3.weight": {
+  "delta": 0.5801047086715698,
+  "weight": 74.82784271240234,
+  "rel": 0.007752524830913245
+ }
+}

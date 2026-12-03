@@ -132,11 +132,11 @@ def chart(out, mode):
     img = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))  # transparent outside the rounded card
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([0, 0, W * S - 1, H * S - 1], radius=18 * S, fill=t["surface"], outline=t["border"], width=2 * S)
-    text(d, (40, 34), "元の版との比較", font(JP_B, 30), t["text"])
-    text(d, (40, 80), "同じ審査で、元の版（回答先行・弱め）と c10 を採点。棒は正解率、右は件数。", font(JP_M, 18), t["sub"])
+    text(d, (40, 34), "編集前モデルとの比較", font(JP_B, 30), t["text"])
+    text(d, (40, 80), "同じ問題・同じ審査役で採点。棒は割合、右は件数。", font(JP_M, 18), t["sub"])
     # legend (two series: always present)
     lx = W - 360
-    for i, (name, col) in enumerate([("c10（このモデル）", t["s1"]), ("元の版", t["s2"])]):
+    for i, (name, col) in enumerate([("本モデル", t["s1"]), ("編集前モデル", t["s2"])]):
         yy = 40 + i * 30
         rrect(d, (lx, yy, lx + 26, yy + 14), 4, col)
         text(d, (lx + 38, yy + 7), name, font(JP_M, 18), t["text"], anchor="lm")
@@ -191,7 +191,7 @@ def method(out, mode):
     img = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([0, 0, W * S - 1, H * S - 1], radius=18 * S, fill=t["surface"], outline=t["border"], width=2 * S)
-    text(d, (40, 30), "対比重みステアリング（c10）", font(JP_B, 26), t["text"])
+    text(d, (40, 30), "対比重みステアリング", font(JP_B, 26), t["text"])
     text(d, (40, 70), "同じ場面の「良い体験談」と「自分の不合格の体験談」をそれぞれ LoRA で学習し、その差だけを重みに足す。", font(JP_M, 16), t["sub"])
     # inputs
     box(d, (40, 120), 330, 116, "良い体験談 334件", ["自分の話を教師役が最小限に直したもの", "＋審査に合格した自分の話"], t, t["plus"])
@@ -217,6 +217,114 @@ def method(out, mode):
     arrow(d, 920, 255, 978, 255, t["sub"])
     img.save(out / f"method-{mode}.png", optimize=True)
 
+LAYER_KINDS = ["conv", "conv", "full", "conv", "slide", "conv", "full", "conv", "slide", "conv", "full", "conv",
+               "slide", "conv", "full", "conv", "slide", "conv", "full", "conv", "slide", "conv", "full", "conv"]
+
+
+def nice_ticks(lo, hi, n=4):
+    import math
+    span = hi - lo
+    step = 10 ** math.floor(math.log10(span / n))
+    for m in (1, 2, 2.5, 5, 10):
+        if span / (step * m) <= n:
+            step *= m
+            break
+    t0 = math.floor(lo / step) * step
+    ticks = []
+    v = t0
+    while v <= hi + 1e-12:
+        ticks.append(round(v, 10))
+        v += step
+    return ticks
+
+
+def layers(out, mode, data):
+    """data: dict(rel=(mixer[24], ffn[24]), gain=(..), damage=(..)) -> layers-<mode>.png"""
+    t = THEMES[mode]
+    kind_fill = {"conv": ("#e9edf3", "#2a2f37"), "full": ("#9aa7b8", "#5b6676"), "slide": ("#c9d2de", "#414a57")}
+    kind_fill = {k: (v[0] if mode == "light" else v[1]) for k, v in kind_fill.items()}
+    W = 1200
+    x0, x1 = 150, W - 40
+    panels = [
+        ("rel", "差分の大きさ", "‖ΔW‖ / ‖W‖（%）", 100.0),
+        ("gain", "体験談の選好の変化", "その部品だけに ΔW を加えたとき。正 = 具体的な話の側へ動く", 1.0),
+        ("damage", "編集前の返答への影響", "トークンあたり平均対数尤度の低下。正 = 下がる", 1.0),
+    ]
+    panels = [p for p in panels if p[0] in data]
+    ph, gap, top = 150, 54, 196
+    H = top + len(panels) * (ph + gap) + 40
+    img = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, W * S - 1, H * S - 1], radius=18 * S, fill=t["surface"], outline=t["border"], width=2 * S)
+    text(d, (40, 30), "層ごとの差分と寄与" if len(panels) > 1 else "層ごとの差分の大きさ", font(JP_B, 26), t["text"])
+    text(d, (40, 70), "横軸は層の番号。各層の mixer（畳み込みまたはアテンション）と FFN を分けて示す。", font(JP_M, 16), t["sub"])
+    lx = W - 330
+    for i, (name, col) in enumerate([("mixer", t["s1"]), ("FFN", t["s2"])]):
+        rrect(d, (lx + i * 130, 36, lx + i * 130 + 26, 50), 4, col)
+        text(d, (lx + i * 130 + 36, 43), name, font(LAT_R, 17), t["text"], anchor="lm")
+    gw = (x1 - x0) / 24
+    # layer-type strip
+    sy = 116
+    text(d, (40, sy + 2), "層の種類", font(JP_B, 15), t["text"])
+    for L, k in enumerate(LAYER_KINDS):
+        cx = x0 + L * gw
+        rrect(d, (cx + 2, sy, cx + gw - 2, sy + 30), 5, kind_fill[k])
+        lab = {"conv": "C", "full": "A", "slide": "W"}[k]
+        col = t["text"] if not (mode == "light" and k == "full") else "#ffffff"
+        text(d, (cx + gw / 2, sy + 15), lab, font(LAT_B, 14), col, anchor="mm")
+        text(d, (cx + gw / 2, sy + 44), str(L), font(LAT_R, 12), t["sub"], anchor="mm")
+    text(d, (x0, sy + 60), "C = 畳み込み層　A = 全体アテンション層　W = スライディング窓アテンション層", font(JP_M, 13), t["sub"])
+    for pi, (key, title, unit, scale) in enumerate(panels):
+        a, b = [[v * scale for v in arr] for arr in data[key]]
+        py = top + pi * (ph + gap) + 30
+        text(d, (40, py - 26), title, font(JP_B, 17), t["text"])
+        text(d, (40 + width(d, title, font(JP_B, 17)) + 12, py - 24), unit, font(JP_M, 13), t["sub"])
+        lo, hi = min(0, min(a + b)), max(a + b)
+        ticks = nice_ticks(lo, hi, 4)
+        lo, hi = min(lo, ticks[0]), max(hi, ticks[-1])
+        ymap = lambda v: py + ph - (v - lo) / (hi - lo) * ph
+        for tv in ticks:
+            yy = ymap(tv)
+            d.line([x0 * S, yy * S, x1 * S, yy * S], fill=t["grid"] if tv != 0 else t["sub"], width=S)
+            lab = f"{tv:g}"
+            text(d, (x0 - 10, yy), lab, font(LAT_R, 13), t["sub"], anchor="rm")
+        bw = (gw - 8) / 2
+        for L in range(24):
+            for j, (v, col) in enumerate(((a[L], t["s1"]), (b[L], t["s2"]))):
+                bx = x0 + L * gw + 3 + j * (bw + 2)
+                y0, y1 = sorted((ymap(0), ymap(v)))
+                if y1 - y0 < 1:
+                    y1 = y0 + 1
+                d.rounded_rectangle([bx * S, y0 * S, (bx + bw) * S, y1 * S], radius=3 * S, fill=col)
+    img.save(out / f"layers-{mode}.png", optimize=True)
+
+
+def layer_data():
+    import json, re
+    here = Path(__file__).resolve().parent.parent / "work" / "story-review" / "paper"
+    norms = json.loads((here / "delta-norms.json").read_text(encoding="utf-8"))
+    rel = ([0.0] * 24, [0.0] * 24)
+    acc = {}
+    for k, v in norms.items():
+        L = int(re.search(r"layers\.(\d+)\.", k).group(1))
+        part = 1 if "feed_forward" in k else 0
+        dd, ww = acc.get((L, part), (0.0, 0.0))
+        acc[(L, part)] = (dd + v["delta"] ** 2, ww + v["weight"] ** 2)
+    for (L, part), (dd, ww) in acc.items():
+        rel[part][L] = (dd / ww) ** 0.5
+    if not (here / "probe-c10-fine.json").exists():
+        return dict(rel=rel)
+    fine = json.loads((here / "probe-c10-fine.json").read_text(encoding="utf-8"))["results"]
+    gain, dmg = ([0.0] * 24, [0.0] * 24), ([0.0] * 24, [0.0] * 24)
+    for name, r in fine.items():
+        m = re.match(r"L(\d+) \w+ (mixer|ffn)", name)
+        if m:
+            L, part = int(m.group(1)), 0 if m.group(2) == "mixer" else 1
+            gain[part][L] = r["gain"]
+            dmg[part][L] = r.get("damage", 0.0)
+    return dict(rel=rel, gain=gain, damage=dmg)
+
+
 
 if __name__ == "__main__":
     out = Path(sys.argv[1])
@@ -226,5 +334,9 @@ if __name__ == "__main__":
     chart(out, "dark")
     method(out, "light")
     method(out, "dark")
+    if (Path(__file__).resolve().parent.parent / "work" / "story-review" / "paper" / "delta-norms.json").exists():
+        ld = layer_data()
+        layers(out, "light", ld)
+        layers(out, "dark", ld)
     for f in sorted(out.glob("*.png")):
         print(f.name, f.stat().st_size, Image.open(f).size)
