@@ -1,0 +1,489 @@
+{
+ "patch": "c10/native.safetensors",
+ "pairs": "cycle7/module-heldout.json",
+ "n": 61,
+ "damage_n": 40,
+ "layer_types": [
+  "conv",
+  "conv",
+  "full_attention",
+  "conv",
+  "sliding_attention",
+  "conv",
+  "full_attention",
+  "conv",
+  "sliding_attention",
+  "conv",
+  "full_attention",
+  "conv",
+  "sliding_attention",
+  "conv",
+  "full_attention",
+  "conv",
+  "sliding_attention",
+  "conv",
+  "full_attention",
+  "conv",
+  "sliding_attention",
+  "conv",
+  "full_attention",
+  "conv"
+ ],
+ "check": {
+  "none margin (skip - slow)": -1.5277584263562183e-05,
+  "L06 full mixer gain (skip - slow)": -3.3556334698859355e-05,
+  "L06 full mixer damage (skip - slow)": 6.447315216042207e-06,
+  "L06 full ffn gain (skip - slow)": 2.240878245800444e-06,
+  "L06 full ffn damage (skip - slow)": -3.770148754141979e-06,
+  "L07 conv mixer gain (skip - slow)": -4.7192872156833236e-05,
+  "L07 conv mixer damage (skip - slow)": 1.5662291646003842e-05
+ },
+ "results": {
+  "none": {
+   "margin": -0.8623,
+   "concrete_wins": 3,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "all": {
+   "margin": -0.8842,
+   "concrete_wins": 2,
+   "gain": -0.0219,
+   "matrices": 142,
+   "delta_energy_share": 1.0,
+   "damage": 0.1401,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L00 conv mixer": {
+   "margin": -0.8694,
+   "concrete_wins": 3,
+   "gain": -0.0071,
+   "matrices": 2,
+   "delta_energy_share": 0.01,
+   "damage": 0.0002,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L00 conv ffn": {
+   "margin": -0.8777,
+   "concrete_wins": 3,
+   "gain": -0.0154,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.0002,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L01 conv mixer": {
+   "margin": -0.8675,
+   "concrete_wins": 3,
+   "gain": -0.0051,
+   "matrices": 2,
+   "delta_energy_share": 0.01,
+   "damage": 0.0002,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L01 conv ffn": {
+   "margin": -0.8749,
+   "concrete_wins": 3,
+   "gain": -0.0126,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.0005,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L02 full mixer": {
+   "margin": -0.8685,
+   "concrete_wins": 3,
+   "gain": -0.0061,
+   "matrices": 4,
+   "delta_energy_share": 0.01,
+   "damage": 0.0009,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L02 full ffn": {
+   "margin": -0.8761,
+   "concrete_wins": 3,
+   "gain": -0.0138,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.0013,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L03 conv mixer": {
+   "margin": -0.8661,
+   "concrete_wins": 3,
+   "gain": -0.0038,
+   "matrices": 2,
+   "delta_energy_share": 0.01,
+   "damage": 0.0006,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L03 conv ffn": {
+   "margin": -0.872,
+   "concrete_wins": 3,
+   "gain": -0.0096,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.0016,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L04 slid mixer": {
+   "margin": -0.8641,
+   "concrete_wins": 3,
+   "gain": -0.0018,
+   "matrices": 4,
+   "delta_energy_share": 0.01,
+   "damage": 0.0011,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L04 slid ffn": {
+   "margin": -0.8715,
+   "concrete_wins": 3,
+   "gain": -0.0092,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.0022,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L05 conv mixer": {
+   "margin": -0.8667,
+   "concrete_wins": 3,
+   "gain": -0.0044,
+   "matrices": 2,
+   "delta_energy_share": 0.01,
+   "damage": 0.0017,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L05 conv ffn": {
+   "margin": -0.8732,
+   "concrete_wins": 3,
+   "gain": -0.0108,
+   "matrices": 3,
+   "delta_energy_share": 0.03,
+   "damage": 0.002,
+   "source": "layer_probe.py --fine (printed, 4 decimals)"
+  },
+  "L06 full mixer": {
+   "margin": -0.8629488339189624,
+   "gain": -0.0006335563346988593,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.007279180596300041,
+   "damage": 0.0020064473152160422,
+   "source": "layer_probe_skip.py"
+  },
+  "L06 full ffn": {
+   "margin": -0.8699130367060177,
+   "gain": -0.0075977591217541995,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.02820833574450909,
+   "damage": 0.003596229851245858,
+   "source": "layer_probe_skip.py"
+  },
+  "L07 conv mixer": {
+   "margin": -0.8642624704564204,
+   "gain": -0.0019471928721568332,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.013349201026816734,
+   "damage": 0.0026156622916460037,
+   "source": "layer_probe_skip.py"
+  },
+  "L07 conv ffn": {
+   "margin": -0.8665046037220564,
+   "gain": -0.004189326137792881,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.027635643009889663,
+   "damage": 0.00577913224697113,
+   "source": "layer_probe_skip.py"
+  },
+  "L08 slid mixer": {
+   "margin": -0.865150375444381,
+   "gain": -0.002835097860117486,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.007782934012955712,
+   "damage": 0.0009135350584983937,
+   "source": "layer_probe_skip.py"
+  },
+  "L08 slid ffn": {
+   "margin": -0.8655808177150663,
+   "gain": -0.0032655401308028242,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.02811995261334178,
+   "damage": 0.005853299051523209,
+   "source": "layer_probe_skip.py"
+  },
+  "L09 conv mixer": {
+   "margin": -0.8605313721250315,
+   "gain": 0.0017839054592320158,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.013369718438062572,
+   "damage": 0.004378809407353412,
+   "source": "layer_probe_skip.py"
+  },
+  "L09 conv ffn": {
+   "margin": -0.860776463492972,
+   "gain": 0.0015388140912915294,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.028228425878598265,
+   "damage": 0.0066017400473356025,
+   "source": "layer_probe_skip.py"
+  },
+  "L10 full mixer": {
+   "margin": -0.8589274345851335,
+   "gain": 0.0033878429991299752,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.007552917760674502,
+   "damage": 0.0042550157755613105,
+   "source": "layer_probe_skip.py"
+  },
+  "L10 full ffn": {
+   "margin": -0.8703953311091563,
+   "gain": -0.008080053524892827,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.02878261516109359,
+   "damage": 0.0026550032198429108,
+   "source": "layer_probe_skip.py"
+  },
+  "L11 conv mixer": {
+   "margin": -0.8633476046265148,
+   "gain": -0.0010323270422513131,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.013981638512805697,
+   "damage": 0.0017928637564182393,
+   "source": "layer_probe_skip.py"
+  },
+  "L11 conv ffn": {
+   "margin": -0.8656809447241611,
+   "gain": -0.00336566713989761,
+   "concrete_wins": 2,
+   "matrices": 3,
+   "delta_energy_share": 0.03003007419725255,
+   "damage": 0.0015280872583389171,
+   "source": "layer_probe_skip.py"
+  },
+  "L12 slid mixer": {
+   "margin": -0.864556402456565,
+   "gain": -0.0022411248723014365,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.008194967901658296,
+   "damage": 0.0006342999637126701,
+   "source": "layer_probe_skip.py"
+  },
+  "L12 slid ffn": {
+   "margin": -0.8697650979776852,
+   "gain": -0.00744982039342168,
+   "concrete_wins": 2,
+   "matrices": 3,
+   "delta_energy_share": 0.028853067245587668,
+   "damage": 0.0014602780342101718,
+   "source": "layer_probe_skip.py"
+  },
+  "L13 conv mixer": {
+   "margin": -0.8624184893780067,
+   "gain": -0.00010321179374317424,
+   "concrete_wins": 2,
+   "matrices": 2,
+   "delta_energy_share": 0.013544369124443765,
+   "damage": 0.001789313182234742,
+   "source": "layer_probe_skip.py"
+  },
+  "L13 conv ffn": {
+   "margin": -0.8698463996902841,
+   "gain": -0.007531122106020582,
+   "concrete_wins": 2,
+   "matrices": 3,
+   "delta_energy_share": 0.0297432369071376,
+   "damage": 0.002519881725311257,
+   "source": "layer_probe_skip.py"
+  },
+  "L14 full mixer": {
+   "margin": -0.8646912740879371,
+   "gain": -0.002375996503673594,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.008454983685792655,
+   "damage": 0.0015786170959472545,
+   "source": "layer_probe_skip.py"
+  },
+  "L14 full ffn": {
+   "margin": -0.87177909202263,
+   "gain": -0.009463814438366525,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.030693720482417558,
+   "damage": 0.0010662045329808967,
+   "source": "layer_probe_skip.py"
+  },
+  "L15 conv mixer": {
+   "margin": -0.8655807688588002,
+   "gain": -0.0032654912745366804,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.014616545341856295,
+   "damage": 0.0007657501846551895,
+   "source": "layer_probe_skip.py"
+  },
+  "L15 conv ffn": {
+   "margin": -0.8750707253080899,
+   "gain": -0.012755447723826419,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.033399172955065635,
+   "damage": 0.0008744109421968127,
+   "source": "layer_probe_skip.py"
+  },
+  "L16 slid mixer": {
+   "margin": -0.8604275017488198,
+   "gain": 0.0018877758354437502,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.008595585706861036,
+   "damage": 0.001370636001229275,
+   "source": "layer_probe_skip.py"
+  },
+  "L16 slid ffn": {
+   "margin": -0.8712404468020455,
+   "gain": -0.00892516921778197,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03209476227912103,
+   "damage": 0.0011776767671108357,
+   "source": "layer_probe_skip.py"
+  },
+  "L17 conv mixer": {
+   "margin": -0.8662717332605456,
+   "gain": -0.003956455676282111,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.015789609776657533,
+   "damage": 0.001047060266137101,
+   "source": "layer_probe_skip.py"
+  },
+  "L17 conv ffn": {
+   "margin": -0.874135856745673,
+   "gain": -0.011820579161409439,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.032187975452884106,
+   "damage": 0.0015975181013345718,
+   "source": "layer_probe_skip.py"
+  },
+  "L18 full mixer": {
+   "margin": -0.8499140553787107,
+   "gain": 0.012401222205552842,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.009008972910150587,
+   "damage": 0.011231147870421399,
+   "source": "layer_probe_skip.py"
+  },
+  "L18 full ffn": {
+   "margin": -0.8764012358227714,
+   "gain": -0.01408595823850789,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03270168826494701,
+   "damage": 0.00030233748257157966,
+   "source": "layer_probe_skip.py"
+  },
+  "L19 conv mixer": {
+   "margin": -0.8647775952933264,
+   "gain": -0.002462317709062911,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.016668879951978317,
+   "damage": 0.0019977305084467045,
+   "source": "layer_probe_skip.py"
+  },
+  "L19 conv ffn": {
+   "margin": -0.875075819062405,
+   "gain": -0.01276054147814143,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03291677136978306,
+   "damage": 0.0005378562957048527,
+   "source": "layer_probe_skip.py"
+  },
+  "L20 slid mixer": {
+   "margin": -0.8631234921392847,
+   "gain": -0.000808214555021225,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.00839341287184988,
+   "damage": 0.0007490996271371508,
+   "source": "layer_probe_skip.py"
+  },
+  "L20 slid ffn": {
+   "margin": -0.873526975756786,
+   "gain": -0.011211698172522433,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03246163471552523,
+   "damage": 0.0006648994982242362,
+   "source": "layer_probe_skip.py"
+  },
+  "L21 conv mixer": {
+   "margin": -0.8570015059142816,
+   "gain": 0.005313771669981926,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.017205898692492914,
+   "damage": 0.0049413051456213,
+   "source": "layer_probe_skip.py"
+  },
+  "L21 conv ffn": {
+   "margin": -0.8659838291465259,
+   "gain": -0.003668551562262423,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03357187886825305,
+   "damage": 0.002306595817208268,
+   "source": "layer_probe_skip.py"
+  },
+  "L22 full mixer": {
+   "margin": -0.8520445960466979,
+   "gain": 0.010270681537565607,
+   "concrete_wins": 3,
+   "matrices": 4,
+   "delta_energy_share": 0.009151449572583424,
+   "damage": 0.008461831510066964,
+   "source": "layer_probe_skip.py"
+  },
+  "L22 full ffn": {
+   "margin": -0.8590864900682793,
+   "gain": 0.0032287875159842105,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03619183564119605,
+   "damage": 0.0035113979130983464,
+   "source": "layer_probe_skip.py"
+  },
+  "L23 conv mixer": {
+   "margin": -0.8409669330862702,
+   "gain": 0.021348344497993277,
+   "concrete_wins": 3,
+   "matrices": 2,
+   "delta_energy_share": 0.018571347842608416,
+   "damage": 0.004566677287220933,
+   "source": "layer_probe_skip.py"
+  },
+  "L23 conv ffn": {
+   "margin": -0.877246579185861,
+   "gain": -0.014931301601597502,
+   "concrete_wins": 3,
+   "matrices": 3,
+   "delta_energy_share": 0.03470537976256191,
+   "damage": 0.0018672756850719452,
+   "source": "layer_probe_skip.py"
+  }
+ }
+}

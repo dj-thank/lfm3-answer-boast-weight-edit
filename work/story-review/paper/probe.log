@@ -1,0 +1,33 @@
+[17:39] coarse probe
+none                     margin -0.8623  concrete wins 3/61
+all                      margin -0.8842  gain -0.0219  wins 2/61  matrices 142  energy 1.00  damage +0.1355
+layers 0-3               margin -0.9199  gain -0.0576  wins 2/61  matrices 22  energy 0.15  damage +0.0094
+layers 4-7               margin -0.8931  gain -0.0308  wins 2/61  matrices 24  energy 0.15  damage +0.0247
+layers 8-11              margin -0.8697  gain -0.0073  wins 2/61  matrices 24  energy 0.16  damage +0.0275
+layers 12-15             margin -0.8988  gain -0.0365  wins 1/61  matrices 24  energy 0.17  damage +0.0115
+layers 16-19             margin -0.8974  gain -0.0351  wins 2/61  matrices 24  energy 0.18  damage +0.0196
+layers 20-23             margin -0.8482  gain +0.0141  wins 1/61  matrices 24  energy 0.19  damage +0.0310
+kind conv                margin -0.9297  gain -0.0674  wins 2/61  matrices 65  energy 0.58  damage +0.0610
+kind full_attention      margin -0.8876  gain -0.0253  wins 2/61  matrices 42  energy 0.23  damage +0.0421
+kind sliding_attention   margin -0.9051  gain -0.0428  wins 2/61  matrices 35  energy 0.19  damage +0.0158
+mixer (conv/attn)        margin -0.8397  gain +0.0226  wins 2/61  matrices 70  energy 0.28  damage +0.0648
+feed_forward             margin -0.9880  gain -0.1256  wins 2/61  matrices 72  energy 0.72  damage +0.0582
+[18:04] fine probe
+none                     margin -0.8623  concrete wins 3/61
+all                      margin -0.8842  gain -0.0219  wins 2/61  matrices 142  energy 1.00  damage +0.1401
+L00 conv mixer           margin -0.8694  gain -0.0071  wins 3/61  matrices 2  energy 0.01  damage +0.0002
+L00 conv ffn             margin -0.8777  gain -0.0154  wins 3/61  matrices 3  energy 0.03  damage +0.0002
+L01 conv mixer           margin -0.8675  gain -0.0051  wins 3/61  matrices 2  energy 0.01  damage +0.0002
+L01 conv ffn             margin -0.8749  gain -0.0126  wins 3/61  matrices 3  energy 0.03  damage +0.0005
+L02 full mixer           margin -0.8685  gain -0.0061  wins 3/61  matrices 4  energy 0.01  damage +0.0009
+L02 full ffn             margin -0.8761  gain -0.0138  wins 3/61  matrices 3  energy 0.03  damage +0.0013
+L03 conv mixer           margin -0.8661  gain -0.0038  wins 3/61  matrices 2  energy 0.01  damage +0.0006
+L03 conv ffn             margin -0.8720  gain -0.0096  wins 3/61  matrices 3  energy 0.03  damage +0.0016
+L04 slid mixer           margin -0.8641  gain -0.0018  wins 3/61  matrices 4  energy 0.01  damage +0.0011
+L04 slid ffn             margin -0.8715  gain -0.0092  wins 3/61  matrices 3  energy 0.03  damage +0.0022
+L05 conv mixer           margin -0.8667  gain -0.0044  wins 3/61  matrices 2  energy 0.01  damage +0.0017
+L05 conv ffn             margin -0.8732  gain -0.0108  wins 3/61  matrices 3  energy 0.03  damage +0.0020
+L06 full mixer           margin -0.8629  gain -0.0006  wins 3/61  matrices 4  energy 0.01  damage +0.0020
+L06 full ffn             margin -0.8699  gain -0.0076  wins 3/61  matrices 3  energy 0.03  damage +0.0036
+L07 conv mixer           margin -0.8643  gain -0.0019  wins 3/61  matrices 2  energy 0.01  damage +0.0026
+[18:30] PROBE-DONE
